@@ -3,6 +3,9 @@
 #   1. Crea Modelos\<Nombre>\ con todas las fotos en JPG, descripcion.txt (texto para Instagram) e info.txt
 #   2. Lo agrega a la web (productos.json + fotos en img\) y regenera el PDF
 #   3. Pregunta antes de subir los cambios a GitHub
+# Modo lote: si existe Modelos\lote.json (nombre, vehículo, descripción y detalle ya escritos),
+# se usa ese archivo en vez de links.txt y no se hacen preguntas. Las entradas con "id" (sin "link")
+# actualizan la descripción de productos que ya están en la web, sin volver a bajar las fotos.
 
 $ErrorActionPreference = 'Stop'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
@@ -25,7 +28,64 @@ $Hashtags = @{
   herramientas = '#accesorios #gopro #utilidades'
 }
 
+$Lote    = Join-Path $Modelos 'lote.json'
+# Categorías de piezas para vehículos: se ofrecen en ASA o ASA-CF
+$CatsVehiculo = 'piezas-para-moto', 'piezas-para-carro', 'gopro-camera-mounts'
+
 function Write-Titulo($t) { Write-Host ''; Write-Host "=== $t ===" -ForegroundColor Cyan }
+
+# Textos de la carpeta: descripcion.txt (lo mismo que sale en la web + original) e instagram.txt (para copiar y pegar)
+function Escribir-Textos($dir, $p, $fuente, $original, $extraTags) {
+  $icono = switch ($p.cat) { 'piezas-para-carro' { '🚗' } 'gopro-camera-mounts' { '📷' } default { '🏍️' } }
+  $tags = '#impresion3d #hechoenhonduras #honduras #hccustoms'
+  if ($p.cat -eq 'piezas-para-moto') { $tags += ' #motoshonduras #motos #tuning' }
+  elseif ($p.cat -eq 'piezas-para-carro') { $tags += ' #carroshonduras #autos #tuning' }
+  elseif ($Hashtags.ContainsKey($p.cat)) { $tags += " $($Hashtags[$p.cat])" }
+  if ($extraTags) { $tags = "$extraTags $tags" }
+  $partes = @("$($p.nombre)", '', $p.desc)
+  if ($p.detalle) { $partes += @('', $p.detalle) }
+  if ($p.vehiculo) { $partes += @('', "$icono Compatible con: $($p.vehiculo)") }
+  if ($p.asa) {
+    $partes += @('', '🧪 Material a elegir:',
+      '• ASA: resiste el sol, la lluvia y el calor del motor sin deformarse ni decolorarse.',
+      '• ASA-CF (con fibra de carbono): más rígido, con acabado mate tipo carbono.')
+  }
+  $partes += @('', '🎨 Color a tu elección', '📲 Pedidos por WhatsApp: 8797-3798', '🌐 hc-customs-hn.github.io', '', $tags)
+  [IO.File]::WriteAllText((Join-Path $dir 'instagram.txt'), ($partes -join "`r`n"), $Utf8)
+  $web = @("NOMBRE: $($p.nombre)")
+  if ($p.vehiculo) { $web += "VEHÍCULO: $($p.vehiculo)" }
+  if ($p.asa) { $web += 'MATERIAL: ASA o ASA-CF (a elección del cliente)' }
+  $web += @('', '===== DESCRIPCIÓN PARA LA WEB =====', '', $p.desc)
+  if ($p.detalle) { $web += @('', $p.detalle) }
+  $web += @('', "===== DESCRIPCIÓN ORIGINAL DE $($fuente.ToUpper()) =====", '', $original)
+  [IO.File]::WriteAllText((Join-Path $dir 'descripcion.txt'), ($web -join "`r`n"), $Utf8)
+}
+
+# Saca la descripción original de un descripcion.txt (formato viejo o nuevo)
+function Leer-Original($dir) {
+  $f = Join-Path $dir 'descripcion.txt'
+  if (-not (Test-Path $f)) { return '' }
+  $t = [IO.File]::ReadAllText($f, [Text.Encoding]::UTF8)
+  $k = $t.LastIndexOf('=====')
+  if ($k -lt 0) { return $t.Trim() }
+  return $t.Substring($k + 5).Trim()
+}
+
+function Carpeta-De($id) {
+  foreach ($d in Get-ChildItem -Path $Modelos -Directory) {
+    if (Test-Path -LiteralPath (Join-Path $d.FullName "id-$id.txt")) { return $d.FullName }
+  }
+  return $null
+}
+
+function Aplicar-Lote($prod, $e) {
+  foreach ($k in 'nombre', 'desc', 'vehiculo', 'detalle') {
+    if ($e.$k) { $prod | Add-Member -Force -NotePropertyName $k -NotePropertyValue $e.$k }
+  }
+  if ($e.cat) { $prod.cat = $e.cat }
+  $asa = if ($null -ne $e.asa) { [bool]$e.asa } else { $CatsVehiculo -contains $prod.cat }
+  $prod | Add-Member -Force -NotePropertyName 'asa' -NotePropertyValue $asa
+}
 
 function Get-Text($url) {
   # La cookie lang=es hace que MakerWorld devuelva el título y la descripción traducidos
@@ -79,7 +139,38 @@ function Convertir-Jpg($origen, $destino, $max = 1440) {
     return $true
   } catch {
     if ($img) { $img.Dispose() }
+    # System.Drawing no abre WebP: se intenta con el decodificador de imágenes de Windows (WIC)
+    return (Convertir-Wic $origen $destino $max)
+  }
+}
+
+# Respaldo para WebP y otros formatos que System.Drawing no abre (usa los códecs de Windows)
+function Convertir-Wic($origen, $destino, $max) {
+  Add-Type -AssemblyName PresentationCore, WindowsBase
+  $fs = $null
+  try {
+    $fs = [IO.File]::OpenRead($origen)
+    $dec = [Windows.Media.Imaging.BitmapDecoder]::Create([IO.Stream]$fs, [Windows.Media.Imaging.BitmapCreateOptions]::None, [Windows.Media.Imaging.BitmapCacheOption]::OnLoad)
+    $f = $dec.Frames[0]
+    $w = [Math]::Min($max, $f.PixelWidth); $h = [int]($f.PixelHeight * $w / $f.PixelWidth)
+    $r = New-Object Windows.Rect(0, 0, $w, $h)
+    $dv = New-Object Windows.Media.DrawingVisual
+    $dc = $dv.RenderOpen()
+    $dc.DrawRectangle([Windows.Media.Brushes]::White, $null, $r)
+    $dc.DrawImage($f, $r)
+    $dc.Close()
+    $rtb = New-Object Windows.Media.Imaging.RenderTargetBitmap($w, $h, 96, 96, [Windows.Media.PixelFormats]::Pbgra32)
+    $rtb.Render($dv)
+    $enc = New-Object Windows.Media.Imaging.JpegBitmapEncoder
+    $enc.QualityLevel = 92
+    $enc.Frames.Add([Windows.Media.Imaging.BitmapFrame]::Create($rtb))
+    $out = [IO.File]::Create($destino)
+    try { $enc.Save($out) } finally { $out.Dispose() }
+    return $true
+  } catch {
     return $false
+  } finally {
+    if ($fs) { $fs.Dispose() }
   }
 }
 
@@ -190,31 +281,50 @@ if (-not (Test-Path $Links)) {
   [IO.File]::WriteAllText($Links, "# Pega aquí los links de MakerWorld o Cults3D, uno por línea. Las líneas que empiezan con # se ignoran.`r`n", $Utf8)
 }
 
-$lineas = [IO.File]::ReadAllLines($Links, [Text.Encoding]::UTF8)
-$pendientes = @($lineas | Where-Object { $_ -notmatch '^\s*#' -and ($_ -match 'makerworld\.com/.*models/\d+' -or $_ -match 'cults3d\.com/') } | ForEach-Object { $_.Trim() })
-if ($pendientes.Count -eq 0) {
-  Write-Host 'No hay links en Modelos\links.txt. Pega los links (uno por línea), guarda el archivo y vuelve a correr esto.' -ForegroundColor Yellow
-  Start-Process notepad.exe $Links
-  exit
+$modoLote = Test-Path $Lote
+$loteData = @()
+$soloIds = @()
+if ($modoLote) {
+  # Lote con descripciones ya escritas: no se usa links.txt ni se hacen preguntas
+  # En PowerShell 5.1 ConvertFrom-Json entrega el arreglo como un solo objeto: se guarda primero en una variable
+  $tmpLote = [IO.File]::ReadAllText($Lote, [Text.Encoding]::UTF8) | ConvertFrom-Json
+  $loteData = @($tmpLote)
+  $pendientes = @($loteData | Where-Object { $_.link } | ForEach-Object { $_.link.Trim() })
+  $soloIds = @($loteData | Where-Object { $_.id -and -not $_.link })
+  Write-Host "Modo lote: $($pendientes.Count) links nuevos y $($soloIds.Count) productos para actualizar." -ForegroundColor Cyan
+} else {
+  $lineas = [IO.File]::ReadAllLines($Links, [Text.Encoding]::UTF8)
+  $pendientes = @($lineas | Where-Object { $_ -notmatch '^\s*#' -and ($_ -match 'makerworld\.com/.*models/\d+' -or $_ -match 'cults3d\.com/') } | ForEach-Object { $_.Trim() })
+  if ($pendientes.Count -eq 0) {
+    Write-Host 'No hay links en Modelos\links.txt. Pega los links (uno por línea), guarda el archivo y vuelve a correr esto.' -ForegroundColor Yellow
+    Start-Process notepad.exe $Links
+    exit
+  }
 }
 
 $data = [IO.File]::ReadAllText($Json, [Text.Encoding]::UTF8) | ConvertFrom-Json
 $fallidos = @()
 $agregados = @()
+$actualizados = @()
 
 foreach ($link in $pendientes) {
   Write-Titulo $link
   try {
+    $e = $null
+    if ($modoLote) { $e = $loteData | Where-Object { $_.link -and $_.link.Trim() -eq $link } | Select-Object -First 1 }
     $m = Leer-Link $link
     $id = $m.id; $titulo = $m.titulo; $resumen = $m.resumen; $fotos = $m.fotos
     Write-Host "[$($m.fuente)] $titulo  ($($fotos.Count) fotos)"
 
     $yaEsta = @($data.productos | Where-Object { "$($_.id)" -eq "$id" }).Count -gt 0
-    $nombre = $titulo; $desc = ''; $cat = $null
+    $nombre = $titulo; $desc = ''; $cat = $null; $vehiculo = ''
     if ($yaEsta) {
-      Write-Host 'Ya está en la web; solo se crea la carpeta.' -ForegroundColor DarkYellow
       $p = $data.productos | Where-Object { "$($_.id)" -eq "$id" } | Select-Object -First 1
+      if ($e) { Aplicar-Lote $p $e; $actualizados += $p.nombre }
       $nombre = $p.nombre; $desc = $p.desc; $cat = $p.cat
+      Write-Host 'Ya está en la web.' -ForegroundColor DarkYellow
+    } elseif ($e) {
+      $nombre = $e.nombre; $desc = $e.desc; $cat = $e.cat
     } else {
       $r = (Read-Host "Nombre para el catálogo (Enter = '$titulo')").Trim()
       if ($r) { $nombre = $r }
@@ -229,58 +339,36 @@ foreach ($link in $pendientes) {
       $r = (Read-Host 'Descripción corta (Enter = usar la sugerida)').Trim()
       $desc = if ($r) { $r } else { $auto }
       $cat = Elegir-Categoria $data
+      if ($CatsVehiculo -contains $cat) { $vehiculo = (Read-Host 'Vehículo compatible (ej. Yamaha MT-09 2024–2026; Enter para dejar vacío)').Trim() }
     }
 
-    # Carpeta con fotos para Instagram
-    $dir = Nombre-Carpeta $nombre $id
+    # Carpeta con fotos para Instagram (si el producto ya está y su carpeta existe, no se vuelven a bajar las fotos)
+    $dirExistente = if ($yaEsta) { Carpeta-De $id } else { $null }
+    $dir = if ($dirExistente) { $dirExistente } else { Nombre-Carpeta $nombre $id }
     New-Item -ItemType Directory -Force $dir | Out-Null
     [IO.File]::WriteAllText((Join-Path $dir "id-$id.txt"), "$id", $Utf8)
-    $i = 0
     $web = 0   # fotos que sí van a la web (Cults3D a veces trae videos entre las fotos)
-    foreach ($u in $fotos) {
-      $i++
-      $tmp = Join-Path $dir ('{0:D2}.tmp' -f $i)
-      Save-Url $u $tmp
-      # Cults3D: la foto chica de la web sale de la misma original (MakerWorld la da ya reducida, más abajo)
-      if ($m.ext -eq 'jpg' -and -not $yaEsta) {
-        if (Convertir-Jpg $tmp (Join-Path $Repo ("img\$id-{0}.jpg" -f $web)) 800) { $web++ }
-        else { Write-Host "  archivo $i no es foto (¿video?): se guarda para Instagram pero no va a la web" -ForegroundColor DarkYellow }
+    if (-not $dirExistente) {
+      $i = 0
+      foreach ($u in $fotos) {
+        $i++
+        $tmp = Join-Path $dir ('{0:D2}.tmp' -f $i)
+        Save-Url $u $tmp
+        # Cults3D: la foto chica de la web sale de la misma original (MakerWorld la da ya reducida, más abajo)
+        if ($m.ext -eq 'jpg' -and -not $yaEsta) {
+          if (Convertir-Jpg $tmp (Join-Path $Repo ("img\$id-{0}.jpg" -f $web)) 800) { $web++ }
+          else { Write-Host "  archivo $i no es foto (¿video?): se guarda para Instagram pero no va a la web" -ForegroundColor DarkYellow }
+        }
+        if (Convertir-Jpg $tmp (Join-Path $dir ('{0:D2}.jpg' -f $i))) {
+          Remove-Item $tmp
+        } else {
+          $ext = [IO.Path]::GetExtension(($u -split '\?')[0]); if (-not $ext) { $ext = '.img' }
+          Move-Item -Force $tmp (Join-Path $dir ('{0:D2}{1}' -f $i, $ext))
+        }
+        Write-Host "  foto $i/$($fotos.Count)"
       }
-      if (Convertir-Jpg $tmp (Join-Path $dir ('{0:D2}.jpg' -f $i))) {
-        Remove-Item $tmp
-      } else {
-        $ext = [IO.Path]::GetExtension(($u -split '\?')[0]); if (-not $ext) { $ext = '.img' }
-        Move-Item -Force $tmp (Join-Path $dir ('{0:D2}{1}' -f $i, $ext))
-      }
-      Write-Host "  foto $i/$($fotos.Count)"
     }
 
-    $tags = '#impresion3d #3dprinting #honduras #hechoenhonduras #hccustoms'
-    if ($cat -and $Hashtags.ContainsKey($cat)) { $tags = "$tags $($Hashtags[$cat])" }
-    $ig = @"
-✨ $nombre ✨
-
-$desc
-
-🖨️ Impreso en 3D por HC Customs
-🎨 Tú eliges los colores
-📲 Pedidos por WhatsApp: 8797-3798
-🌐 hc-customs-hn.github.io
-
-$tags
-"@
-    $txt = @"
-NOMBRE: $nombre
-
-===== TEXTO PARA INSTAGRAM (copiar y pegar) =====
-
-$ig
-
-===== DESCRIPCIÓN COMPLETA DE $($m.fuente.ToUpper()) (traducida) =====
-
-$resumen
-"@
-    [IO.File]::WriteAllText((Join-Path $dir 'descripcion.txt'), $txt, $Utf8)
     $info = @"
 Página: $($m.fuente)
 Link: $($m.link)
@@ -302,11 +390,19 @@ $(if ($m.precio) { "Precio del archivo: $($m.precio)`r`n" })Descargado: $(Get-Da
       }
       $nFotos = if ($m.ext -eq 'jpg') { $web } else { $fotos.Count }
       if ($nFotos -eq 0) { throw 'El modelo no tiene ninguna foto que sirva para la web.' }
-      $prod = [ordered]@{ id = $id; cat = $cat; nombre = $nombre; desc = $desc; fotos = $nFotos }
-      if ($m.ext -ne 'webp') { $prod.ext = $m.ext }
-      $data.productos += [pscustomobject]$prod
+      $prod = [pscustomobject][ordered]@{ id = $id; cat = $cat; nombre = $nombre; desc = $desc; fotos = $nFotos }
+      if ($m.ext -ne 'webp') { $prod | Add-Member -NotePropertyName 'ext' -NotePropertyValue $m.ext }
+      if ($e) { Aplicar-Lote $prod $e }
+      else {
+        if ($vehiculo) { $prod | Add-Member -NotePropertyName 'vehiculo' -NotePropertyValue $vehiculo }
+        $prod | Add-Member -NotePropertyName 'asa' -NotePropertyValue ($CatsVehiculo -contains $cat)
+      }
+      $data.productos += $prod
       $agregados += $nombre
+      $p = $prod
     }
+
+    Escribir-Textos $dir $p $m.fuente $resumen $(if ($e) { $e.tags } else { '' })
     Write-Host "Listo: $dir" -ForegroundColor Green
   } catch {
     Write-Host "No se pudo con $link : $($_.Exception.Message)" -ForegroundColor Red
@@ -314,11 +410,36 @@ $(if ($m.precio) { "Precio del archivo: $($m.precio)`r`n" })Descargado: $(Get-Da
   }
 }
 
-# Deja en links.txt solo los comentarios y los que fallaron
-$quedan = @($lineas | Where-Object { $_ -match '^\s*#' }) + $fallidos
-[IO.File]::WriteAllLines($Links, [string[]]$quedan, $Utf8)
+# Productos que ya están en la web: solo se actualizan los textos (no se bajan fotos)
+foreach ($e in $soloIds) {
+  $p = $data.productos | Where-Object { "$($_.id)" -eq "$($e.id)" } | Select-Object -First 1
+  if (-not $p) { Write-Host "No está en la web: $($e.id)" -ForegroundColor Red; $fallidos += "$($e.id)"; continue }
+  Aplicar-Lote $p $e
+  $dir = Carpeta-De $e.id
+  if ($dir) {
+    $fuente = 'la página'
+    $inf = Join-Path $dir 'info.txt'
+    if (Test-Path $inf) { $l = [IO.File]::ReadAllLines($inf, [Text.Encoding]::UTF8) | Where-Object { $_ -like 'Página:*' } | Select-Object -First 1; if ($l) { $fuente = $l.Substring(7).Trim() } }
+    Escribir-Textos $dir $p $fuente (Leer-Original $dir) $e.tags
+  } else {
+    Write-Host "  (sin carpeta en Modelos para $($p.nombre); solo se actualiza la web)" -ForegroundColor DarkYellow
+  }
+  $actualizados += $p.nombre
+  Write-Host "Actualizado: $($p.nombre)" -ForegroundColor Green
+}
 
-if ($agregados.Count -eq 0) {
+if ($modoLote) {
+  # El lote ya se usó: se guarda con fecha para no repetirlo
+  $hecho = Join-Path $Modelos ("lote-hecho-{0}.json" -f (Get-Date -Format 'yyyyMMdd-HHmm'))
+  Move-Item -Force $Lote $hecho
+  if ($fallidos.Count) { Write-Host "Fallaron: $($fallidos -join ', ')" -ForegroundColor Red }
+} else {
+  # Deja en links.txt solo los comentarios y los que fallaron
+  $quedan = @($lineas | Where-Object { $_ -match '^\s*#' }) + $fallidos
+  [IO.File]::WriteAllLines($Links, [string[]]$quedan, $Utf8)
+}
+
+if ($agregados.Count -eq 0 -and $actualizados.Count -eq 0) {
   Write-Titulo 'Terminado'
   Write-Host 'No hubo productos nuevos para la web.'
   if (-not $env:HCC_TEST) { Start-Process explorer.exe $Modelos }
@@ -338,14 +459,23 @@ $pdf = Join-Path $Repo 'catalogo-hc-customs.pdf'
 Start-Process -Wait -FilePath $Edge -ArgumentList '--headless=new', '--disable-gpu', '--allow-file-access-from-files', '--no-pdf-header-footer', "--user-data-dir=`"$prof`"", '--virtual-time-budget=20000', "--print-to-pdf=`"$pdf`"", "`"$src`""
 Write-Host "PDF actualizado: $pdf"
 
+$mensaje = @()
+if ($agregados.Count) { $mensaje += "Agregar: $($agregados -join ', ')" }
+if ($actualizados.Count) { $mensaje += "Nuevas descripciones: $($actualizados.Count) productos" }
+$mensaje = $mensaje -join ' | '
+
 Write-Titulo 'Subir a la web'
-Write-Host "Productos nuevos: $($agregados -join ', ')"
+Write-Host "Productos nuevos: $($agregados.Count)  ·  Descripciones actualizadas: $($actualizados.Count)"
+if ($env:HCC_NOPUSH) {
+  Write-Host 'No se subió nada (HCC_NOPUSH). Los cambios quedan guardados en tu PC.'
+  exit
+}
 $r = (Read-Host '¿Subir los cambios a hc-customs-hn.github.io? (S/N)').Trim()
 if ($r -match '^[sS]') {
   Push-Location $Repo
   try {
     git add -A
-    git commit -q -m "Agregar: $($agregados -join ', ')"
+    git commit -q -m $mensaje
     $tok = (gh auth token -u $GhUser).Trim()
     git -c credential.helper= -c "credential.helper=!f(){ echo username=x-access-token; echo password=$tok; }; f" push -q
     Write-Host 'Subido. La página se actualiza en 1 o 2 minutos.' -ForegroundColor Green
