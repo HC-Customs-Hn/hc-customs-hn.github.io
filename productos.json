@@ -1157,6 +1157,14 @@
                           "desc":  "✔ MotoGP-inspired aerodynamic design",
                           "fotos":  5,
                           "ext":  "jpg"
+                      },
+                      {
+                          "id":  "c3281955",
+                          "cat":  "piezas-para-moto",
+                          "nombre":  "Winglet / Spoiler CFMOTO 250 SR",
+                          "desc":  "Alerón lateral compatible con la CFMOTO 250 SR.",
+                          "fotos":  3,
+                          "ext":  "jpg"
                       }
                   ]
 }

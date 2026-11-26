@@ -225,13 +225,15 @@ foreach ($link in $pendientes) {
     New-Item -ItemType Directory -Force $dir | Out-Null
     [IO.File]::WriteAllText((Join-Path $dir "id-$id.txt"), "$id", $Utf8)
     $i = 0
+    $web = 0   # fotos que sí van a la web (Cults3D a veces trae videos entre las fotos)
     foreach ($u in $fotos) {
       $i++
       $tmp = Join-Path $dir ('{0:D2}.tmp' -f $i)
       Save-Url $u $tmp
       # Cults3D: la foto chica de la web sale de la misma original (MakerWorld la da ya reducida, más abajo)
       if ($m.ext -eq 'jpg' -and -not $yaEsta) {
-        if (-not (Convertir-Jpg $tmp (Join-Path $Repo ("img\$id-{0}.jpg" -f ($i - 1))) 800)) { throw "No se pudo convertir la foto $i para la web." }
+        if (Convertir-Jpg $tmp (Join-Path $Repo ("img\$id-{0}.jpg" -f $web)) 800) { $web++ }
+        else { Write-Host "  archivo $i no es foto (¿video?): se guarda para Instagram pero no va a la web" -ForegroundColor DarkYellow }
       }
       if (Convertir-Jpg $tmp (Join-Path $dir ('{0:D2}.jpg' -f $i))) {
         Remove-Item $tmp
@@ -287,7 +289,9 @@ $(if ($m.precio) { "Precio del archivo: $($m.precio)`r`n" })Descargado: $(Get-Da
           $i++
         }
       }
-      $prod = [ordered]@{ id = $id; cat = $cat; nombre = $nombre; desc = $desc; fotos = $fotos.Count }
+      $nFotos = if ($m.ext -eq 'jpg') { $web } else { $fotos.Count }
+      if ($nFotos -eq 0) { throw 'El modelo no tiene ninguna foto que sirva para la web.' }
+      $prod = [ordered]@{ id = $id; cat = $cat; nombre = $nombre; desc = $desc; fotos = $nFotos }
       if ($m.ext -ne 'webp') { $prod.ext = $m.ext }
       $data.productos += [pscustomobject]$prod
       $agregados += $nombre
