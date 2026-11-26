@@ -164,10 +164,21 @@ function Elegir-Categoria($data) {
       if (-not $id) { $id = 'categoria' }
       # El código interno no se puede repetir (si no, los productos salen en dos categorías)
       $base = $id; $k = 2
-      while (@($data.categorias | Where-Object { $_.id -eq $id }).Count) { $id = "$base-$k"; $k++ }
+      # Tampoco puede llamarse igual que un área de la web
+      while (@($data.categorias | Where-Object { $_.id -eq $id }).Count -or @($data.areas | Where-Object { $_.id -eq $id }).Count) { $id = "$base-$k"; $k++ }
       $colores = '#6b4e16', '#0f6b6b', '#7a2e4d', '#3d5a1f', '#5a3d8a'
       $color = $colores[$data.categorias.Count % $colores.Count]
-      $data.categorias += [pscustomobject]@{ id = $id; nombre = $nombre; sub = $sub; color = $color }
+      # Área de la web donde sale la categoría (Automotriz e Ingeniería / Hogar y Regalos)
+      $area = ''
+      if ($data.areas) {
+        Write-Host '¿En qué área de la web va?' -ForegroundColor Yellow
+        $k = 1; foreach ($a in $data.areas) { Write-Host "  $k) $($a.nombre)"; $k++ }
+        while (-not $area) {
+          $r = (Read-Host 'Elige el número').Trim()
+          if ($r -match '^\d+$' -and [int]$r -ge 1 -and [int]$r -le $data.areas.Count) { $area = $data.areas[[int]$r - 1].id }
+        }
+      }
+      $data.categorias += [pscustomobject]@{ id = $id; nombre = $nombre; sub = $sub; color = $color; area = $area }
       return $id
     }
   }

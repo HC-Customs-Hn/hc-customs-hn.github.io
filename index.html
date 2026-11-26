@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Piezas impresas en 3D en Honduras: adornos navideños, cortadores de galletas, regalos personalizados y accesorios. Pedidos por WhatsApp 8797-3798.">
-<meta property="og:title" content="HC Customs · Catálogo de impresión 3D">
-<meta property="og:description" content="Adornos, cortadores de galletas, regalos personalizados y accesorios. Pedidos por WhatsApp.">
+<meta name="description" content="Piezas automotrices impresas en 3D en Honduras: winglets, tomas de aire, soportes y repuestos para carro y moto. También regalos y decoración. Pedidos por WhatsApp 8797-3798.">
+<meta property="og:title" content="HC Customs · Piezas automotrices e impresión 3D">
+<meta property="og:description" content="Winglets, tomas de aire, soportes y repuestos para carro y moto, impresos a medida. Pedidos por WhatsApp.">
 <meta property="og:image" content="https://hc-customs-hn.github.io/img/og.png">
 <meta property="og:url" content="https://hc-customs-hn.github.io/">
 <style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
@@ -54,6 +54,20 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .mosaic { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .mosaic img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px; display: block; }
 .mosaic img:nth-child(1) { grid-row: span 2; aspect-ratio: auto; height: 100%; }
+
+/* Selector de área (Automotriz / Hogar y Regalos) */
+.areas { display: flex; gap: 4px; padding: 4px; background: #1c1c1a; border: 1px solid #2c2c29; border-radius: 999px; width: fit-content; max-width: 100%; }
+.area { border: 0; background: transparent; color: var(--on-ink-muted); font: 700 15px var(--body); padding: 10px 20px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
+.area:hover { color: var(--on-ink); }
+.area[aria-pressed="true"] { background: var(--on-ink); color: var(--ink); }
+.area:focus-visible { outline: 3px solid #7aa7ff; outline-offset: 2px; }
+.area .s { display: none; }
+.band .hero { padding-top: 28px; }
+@media (max-width: 520px) {
+  .areas { width: 100%; }
+  .area { flex: 1; padding: 10px 12px; font-size: 14px; }
+  .area .l { display: none; } .area .s { display: inline; }
+}
 
 /* Filter chips */
 .filters { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--paper); border-bottom: 1px solid var(--line); }
@@ -138,20 +152,21 @@ footer .wrap { padding-block: 20px; display: flex; justify-content: space-betwee
       8797-3798
     </a>
   </div>
+  <div class="wrap"><div class="areas" id="areas" role="group" aria-label="Área del catálogo"></div></div>
   <div class="wrap hero">
     <div>
       <div class="layers">Impresión 3D · Hecho en Honduras</div>
-      <h1>Piezas impresas capa por capa, a tu gusto.</h1>
-      <p>Adornos navideños, cortadores de galletas, regalos personalizados y accesorios. Tú eliges el color.</p>
+      <h1 id="heroTitle">Piezas para tu carro y tu moto, impresas a medida.</h1>
+      <p id="heroText">Winglets, tomas de aire, soportes y repuestos que ya no se consiguen. En materiales que aguantan sol y calor.</p>
       <a class="wa" id="waHero" href="#">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>
         Pedir por WhatsApp
       </a>
     </div>
-    <div class="mosaic">
-      <img src="img/1938885.webp" alt="Set de adornos de Snoopy">
-      <img src="img/1951493.webp" alt="Cortadores para casita de jengibre">
-      <img src="img/1102140.webp" alt="Marco de foto con canción de Spotify">
+    <div class="mosaic" id="mosaic">
+      <img src="img/c5112086-0.jpg" alt="">
+      <img src="img/2522459-0.webp" alt="">
+      <img src="img/3431853-0.webp" alt="">
     </div>
   </div>
 </div>
@@ -186,7 +201,9 @@ const WA = "50487973798";
 const wa = t => `https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
 // Los productos viven en productos.json (productos.js se genera de ahí con el script)
 const D = window.HCC;
-const cats = D.categorias.map(c => ({ id: c.id, name: c.nombre, sub: c.sub, items: [] }));
+// Áreas del catálogo: la primera (Automotriz) es la que se abre siempre
+const AREAS = D.areas && D.areas.length ? D.areas : [{ id: "todo", nombre: "Catálogo", corto: "Catálogo" }];
+const cats = D.categorias.map(c => ({ id: c.id, name: c.nombre, sub: c.sub || "", area: AREAS.some(a => a.id === c.area) ? c.area : AREAS[0].id, items: [] }));
 const PICS = {}, EXT = {};
 let n = 0;
 cats.forEach(c => D.productos.filter(p => p.cat === c.id).forEach(p => { PICS[p.id] = p.fotos; EXT[p.id] = p.ext || "webp"; c.items.push({ id: p.id, name: p.nombre, desc: p.desc, n: ++n }); }));
@@ -197,7 +214,7 @@ const general = wa("Hola HC Customs, vi su catálogo y quiero hacer un pedido.")
 ["waTop", "waHero", "waBottom"].forEach(id => document.getElementById(id).href = general);
 
 document.getElementById("catalog").innerHTML = cats.map(c => `
-  <section class="cat" data-cat="${c.id}">
+  <section class="cat" data-cat="${c.id}" data-area="${c.area}">
     <h2>${c.name}</h2><p class="sub">${c.sub}</p>
     <div class="grid">${c.items.map(it => `
       <article class="item">
@@ -218,20 +235,47 @@ document.getElementById("catalog").innerHTML = cats.map(c => `
   </section>`).join("");
 
 const chips = document.getElementById("chips");
-chips.innerHTML = `<button class="chip" type="button" data-f="todo">Todo<small>${n}</small></button>` +
-  cats.map(c => `<button class="chip" type="button" data-f="${c.id}">${c.name}<small>${c.items.length}</small></button>`).join("");
+const areasEl = document.getElementById("areas");
+const areasConItems = AREAS.filter(a => cats.some(c => c.area === a.id));
+areasEl.hidden = areasConItems.length < 2;
+areasEl.innerHTML = areasConItems.map(a => `<button class="area" type="button" data-a="${a.id}"><span class="l">${esc(a.nombre)}</span><span class="s">${esc(a.corto || a.nombre)}</span></button>`).join("");
 
-function show(f) {
-  if (!cats.some(c => c.id === f)) f = "todo";
-  chips.querySelectorAll(".chip").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.f === f)));
-  document.querySelectorAll(".cat").forEach(s => s.hidden = f !== "todo" && s.dataset.cat !== f);
+let area = null;
+function setArea(a) {
+  if (a === area) return;
+  area = a;
+  const A = AREAS.find(x => x.id === a);
+  areasEl.querySelectorAll(".area").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.a === a)));
+  if (A.titulo) document.getElementById("heroTitle").textContent = A.titulo;
+  if (A.texto) document.getElementById("heroText").textContent = A.texto;
+  if (A.mosaico) document.getElementById("mosaic").innerHTML = A.mosaico.map(src => `<img src="${esc(src)}" alt="">`).join("");
+  const mine = cats.filter(c => c.area === a);
+  chips.innerHTML = `<button class="chip" type="button" data-f="todo">Todo<small>${mine.reduce((s, c) => s + c.items.length, 0)}</small></button>` +
+    mine.map(c => `<button class="chip" type="button" data-f="${c.id}">${c.name}<small>${c.items.length}</small></button>`).join("");
 }
+
+// El enlace (#) puede ser un área o una categoría; sin nada se abre Automotriz
+function show(h) {
+  let a = areasConItems.find(x => x.id === h)?.id, f = "todo";
+  const c = cats.find(x => x.id === h);
+  if (c) { a = c.area; f = c.id; }
+  if (!a) a = areasConItems[0]?.id || AREAS[0].id;
+  setArea(a);
+  chips.querySelectorAll(".chip").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.f === f)));
+  document.querySelectorAll(".cat").forEach(s => s.hidden = s.dataset.area !== a || (f !== "todo" && s.dataset.cat !== f));
+}
+const setHash = h => history.replaceState(null, "", h ? "#" + h : location.pathname + location.search);
 chips.addEventListener("click", e => {
   const b = e.target.closest(".chip"); if (!b) return;
   const f = b.dataset.f;
-  history.replaceState(null, "", f === "todo" ? location.pathname + location.search : "#" + f);
-  show(f);
+  setHash(f === "todo" ? (area === areasConItems[0]?.id ? "" : area) : f);
+  show(f === "todo" ? area : f);
   document.querySelector(".filters").scrollIntoView({ block: "start" });
+});
+areasEl.addEventListener("click", e => {
+  const b = e.target.closest(".area"); if (!b) return;
+  setHash(b.dataset.a === areasConItems[0]?.id ? "" : b.dataset.a);
+  show(b.dataset.a);
 });
 window.addEventListener("hashchange", () => show(location.hash.slice(1)));
 show(location.hash.slice(1));
