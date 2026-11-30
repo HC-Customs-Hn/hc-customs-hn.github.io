@@ -113,7 +113,7 @@ function Limpiar-Html($html) {
 
 function Nombre-Carpeta($nombre, $id) {
   $n = ($nombre -replace '[<>:"/\\|?*]', '' -replace '\s+', ' ').Trim().TrimEnd('.')
-  if ($n.Length -gt 60) { $n = $n.Substring(0, 60).Trim() }
+  if ($n.Length -gt 60) { $n = $n.Substring(0, 60).Trim().TrimEnd('.', ' ') }
   if (-not $n) { $n = "Modelo $id" }
   $dir = Join-Path $Modelos $n
   if ((Test-Path $dir) -and -not (Test-Path (Join-Path $dir "id-$id.txt"))) { $dir = Join-Path $Modelos "$n ($id)" }
