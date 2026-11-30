@@ -106,7 +106,7 @@ const collage = [1938885, 1951493, 802982, 1102140];
 html += `<section class="page cover">
   <div class="cover-collage">${collage.map(id => `<img src="../img/${id}.webp">`).join("")}</div>
   <div class="cover-body">
-    <div style="display:flex;align-items:center;gap:7mm"><div class="logo" style="margin:0">HCC</div><div class="brand">HC <span>Customs</span></div></div>
+    <img class="keep" src="../img/logo-horizontal.png" alt="HC Customs – Impresión 3D" style="height:26mm;width:auto;max-width:100%;align-self:flex-start;object-fit:contain;display:block">
     <div class="tagline">Catálogo de piezas impresas en 3D</div>
     <a class="cover-hint" href="#indice">Ver el índice →</a>
     <div class="cover-meta">
@@ -162,7 +162,7 @@ document.getElementById("root").innerHTML = html;
 }
 
 // Convierte las fotos (WebP) a JPEG comprimido para que el PDF pese poco
-document.querySelectorAll("img").forEach(img => {
+document.querySelectorAll("img:not(.keep)").forEach(img => {
   const go = () => {
     try {
       const max = img.closest(".thumbs") ? 280 : 900, s = Math.min(1, max / img.naturalWidth);
