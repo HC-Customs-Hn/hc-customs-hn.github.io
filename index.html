@@ -76,6 +76,21 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .chip { flex: none; border: 1px solid var(--line); background: var(--card); color: var(--ink); font: 500 14px var(--body); padding: 8px 14px; border-radius: 999px; cursor: pointer; }
 .chip[aria-pressed="true"] { background: var(--ink); color: var(--on-ink); border-color: var(--ink); }
 .chip small { color: inherit; opacity: .6; margin-left: 4px; font-variant-numeric: tabular-nums; }
+/* Buscador y marcas */
+.search-row { display: flex; align-items: center; gap: 10px; padding-top: 12px; }
+.search { flex: 1; min-width: 0; display: flex; align-items: center; gap: 8px; border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 0 14px; }
+.search:focus-within { outline: 3px solid #7aa7ff; outline-offset: 1px; }
+.search svg { width: 18px; height: 18px; flex: none; fill: none; stroke: var(--muted); stroke-width: 2; stroke-linecap: round; }
+.search input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--ink); font: 500 16px var(--body); padding: 10px 0; }
+.qinfo { flex: none; color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+.clear { flex: none; border: 1px solid var(--line); background: var(--card); color: var(--ink); font: 600 13px var(--body); padding: 8px 12px; border-radius: 999px; cursor: pointer; }
+.brands { padding-top: 0; }
+.brands .lbl { flex: none; align-self: center; font: 700 11px var(--body); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); padding-left: 2px; }
+.brands .sep { flex: none; width: 1px; background: var(--line); margin: 4px 2px; }
+.brands .chip { padding: 6px 12px; font-size: 13px; }
+.item[hidden], .cat[hidden] { display: none; }
+.empty { text-align: center; color: var(--muted); padding: 48px 16px; }
+@media (max-width: 520px) { .qinfo { display: none; } }
 
 /* Catalog */
 main { padding-block: 32px 64px; }
@@ -200,8 +215,17 @@ footer .wrap { padding-block: 20px; display: flex; justify-content: space-betwee
   </div>
 </div>
 
-<nav class="filters" aria-label="Categorías">
+<nav class="filters" aria-label="Buscar y filtrar">
+  <div class="wrap search-row">
+    <div class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Buscar: Hilux, MT-09, rejilla, GoPro…" aria-label="Buscar en el catálogo" autocomplete="off">
+    </div>
+    <span class="qinfo" id="qinfo" aria-live="polite"></span>
+    <button class="clear" id="clearBtn" type="button" hidden>Limpiar</button>
+  </div>
   <div class="wrap chips" id="chips"></div>
+  <div class="wrap chips brands" id="brands" role="group" aria-label="Filtrar por marca"></div>
 </nav>
 
 <main class="wrap" id="catalog"></main>
@@ -252,7 +276,7 @@ document.getElementById("catalog").innerHTML = cats.map(c => `
   <section class="cat" data-cat="${c.id}" data-area="${c.area}">
     <h2>${c.name}</h2><p class="sub">${c.sub}</p>
     <div class="grid">${c.items.map(it => `
-      <article class="item">
+      <article class="item" data-n="${it.n}">
         <div class="ph">
           <div class="slides" data-n="${it.n}">${Array.from({ length: PICS[it.id] }, (_, i) => `<img src="img/${it.id}-${i}.${EXT[it.id]}" alt="${esc(it.name)}, foto ${i + 1}" loading="lazy" data-i="${i}">`).join("")}</div>
           <span class="no">#${it.n}</span>
@@ -294,6 +318,110 @@ function setArea(a) {
     mine.map(c => `<button class="chip" type="button" data-f="${c.id}">${c.name}<small>${c.items.length}</small></button>`).join("");
 }
 
+// ---------- Marcas y buscador ----------
+// Marcas de vehículos: se buscan en "vehículo" (o en el nombre si no hay) y solo en piezas de vehículo,
+// para que "alerón estilo BMW para Suzuki" cuente como Suzuki y no como BMW.
+const VEHICAT = new Set(["piezas-para-moto", "piezas-para-carro", "gopro-camera-mounts"]);
+const BRANDS = [
+  ["Vehículos", "Toyota", /toyota|hilux|corolla|prado|land ?cruiser|tacoma|tundra|4runner|rav4|gr86/i],
+  ["Vehículos", "Honda", /honda|\bcivic\b|cr-?v|s2000|crf|\bxr\d|tornado|\bnavi\b/i],
+  ["Vehículos", "Yamaha", /yamaha|\bmt-?\d|\byzf|\br[1367]\b|tracer|\bfz-?\d/i],
+  ["Vehículos", "Nissan", /nissan|frontier|navara|patrol|x-?trail|hardbody/i],
+  ["Vehículos", "Mitsubishi", /mitsubishi|montero|pajero|l200|triton|lancer/i],
+  ["Vehículos", "Suzuki", /suzuki|jimny|vitara|gixxer|samurai/i],
+  ["Vehículos", "Kawasaki", /kawasaki|ninja|zx-?\d/i],
+  ["Vehículos", "Bajaj", /bajaj|pulsar|dominar/i],
+  ["Vehículos", "BMW", /\bbmw\b/i],
+  ["Vehículos", "CFMOTO", /cfmoto|cflite/i],
+  ["Vehículos", "Ford", /\bford\b|focus|ranger|f-?150/i],
+  ["Vehículos", "Chevrolet", /chevrolet|corvette/i],
+  ["Vehículos", "Isuzu", /isuzu|d-?max/i],
+  ["Vehículos", "Jeep", /\bjeep\b|wrangler/i],
+  ["Vehículos", "Volkswagen", /volkswagen|\bvw\b/i],
+  ["Vehículos", "Mercedes-Benz", /mercedes/i],
+  ["Vehículos", "Audi", /\baudi\b/i],
+  ["Vehículos", "Subaru", /subaru|\bbrz\b/i],
+  ["Vehículos", "Ducati", /ducati panigale|^ducati/i],
+  ["Vehículos", "Vespa / Piaggio", /vespa|piaggio/i],
+  ["Marcas", "GoPro", /gopro/i],
+  ["Marcas", "Insta360", /insta360/i],
+  ["Marcas", "DJI", /\bdji\b/i],
+  ["Marcas", "Logitech", /logitech|\bg29\b|\bg920\b/i],
+  ["Marcas", "PlayStation", /playstation|\bps5\b/i],
+  ["Marcas", "Nintendo", /nintendo|switch 2|joy-?con|mario/i],
+  ["Marcas", "IKEA", /ikea/i],
+  ["Marcas", "Spotify", /spotify/i],
+  ["Marcas", "Instagram", /instagram/i],
+  ["Marcas", "Polaroid", /polaroid/i],
+  ["Marcas", "Stanley", /stanley/i],
+  ["Marcas", "Apple AirTag", /airtag/i],
+  ["Personajes", "Snoopy", /snoopy/i],
+  ["Personajes", "Pokémon", /pok[eé]mon|pokeball/i],
+  ["Personajes", "Harry Potter", /harry potter|hogwarts/i],
+  ["Personajes", "Star Wars", /star wars/i],
+  ["Personajes", "Grinch", /grinch/i],
+  ["Personajes", "Oreo", /oreo/i],
+  ["Personajes", "Fortnite", /fortnite/i],
+  ["Personajes", "Transformers", /transformers|autobots/i],
+  ["Personajes", "Flork", /flork/i],
+];
+// Texto normalizado (sin tildes) y "compacto" (sin espacios ni guiones) para que MT09 = MT-09 = mt 09
+const norm = s => String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+const compact = s => norm(s).replace(/[^a-z0-9]/g, "");
+const ITEMS = cats.flatMap(c => c.items.map(it => {
+  const vehText = VEHICAT.has(c.id) ? (it.veh || it.name) : "";
+  it.brands = BRANDS.filter(([g, , re]) => g === "Vehículos" ? vehText && re.test(vehText) : re.test(it.name + " " + it.veh)).map(b => b[1]);
+  it.hay = compact([it.name, it.veh, it.desc, it.det, c.name, it.brands.join(" ")].join(" "));
+  it.cat = c.id;
+  return it;
+}));
+const BYN = Object.fromEntries(ITEMS.map(it => [it.n, it]));
+const brandsEl = document.getElementById("brands");
+const qEl = document.getElementById("q"), qinfo = document.getElementById("qinfo"), clearBtn = document.getElementById("clearBtn");
+const count = b => ITEMS.filter(it => it.brands.includes(b)).length;
+let lastGroup = "";
+brandsEl.innerHTML = `<span class="lbl">Marca</span>` + BRANDS.filter(b => count(b[1])).map(([g, name]) => {
+  const sep = lastGroup && g !== lastGroup ? `<span class="sep" aria-hidden="true"></span>` : "";
+  lastGroup = g;
+  return `${sep}<button class="chip" type="button" data-b="${esc(name)}" aria-pressed="false">${esc(name)}<small>${count(name)}</small></button>`;
+}).join("");
+
+let brand = "", query = "", viewArea = null, viewCat = "todo";
+// Aplica área/categoría o, si hay búsqueda o marca, busca en TODO el catálogo
+function applyFilters() {
+  const tokens = norm(query).split(/\s+/).map(compact).filter(Boolean);
+  const searching = !!(brand || tokens.length);
+  let shown = 0;
+  document.querySelectorAll(".item").forEach(el => {
+    const it = BYN[el.dataset.n];
+    const ok = !searching || ((!brand || it.brands.includes(brand)) && tokens.every(t => it.hay.includes(t)));
+    el.hidden = !ok; if (ok) shown++;
+  });
+  document.querySelectorAll(".cat").forEach(s => {
+    const inView = s.dataset.area === viewArea && (viewCat === "todo" || s.dataset.cat === viewCat);
+    s.hidden = searching ? !s.querySelector(".item:not([hidden])") : !inView;
+  });
+  chips.hidden = searching;
+  clearBtn.hidden = !searching;
+  qinfo.textContent = searching ? `${shown} resultado${shown === 1 ? "" : "s"}` : "";
+  let empty = document.getElementById("empty");
+  if (searching && !shown) {
+    if (!empty) { empty = document.createElement("p"); empty.id = "empty"; empty.className = "empty"; document.getElementById("catalog").appendChild(empty); }
+    empty.innerHTML = `No encontramos piezas con esa búsqueda.<br>Escríbenos por WhatsApp: si existe el modelo de tu vehículo, te la podemos hacer.`;
+    empty.hidden = false;
+  } else if (empty) empty.hidden = true;
+  brandsEl.querySelectorAll(".chip").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.b === brand)));
+}
+let qTimer;
+qEl.addEventListener("input", () => { clearTimeout(qTimer); qTimer = setTimeout(() => { query = qEl.value; applyFilters(); }, 150); });
+brandsEl.addEventListener("click", e => {
+  const b = e.target.closest(".chip"); if (!b) return;
+  brand = brand === b.dataset.b ? "" : b.dataset.b;
+  applyFilters();
+  document.querySelector(".filters").scrollIntoView({ block: "start" });
+});
+clearBtn.addEventListener("click", () => { brand = ""; query = ""; qEl.value = ""; applyFilters(); qEl.focus(); });
+
 // El enlace (#) puede ser un área o una categoría; sin nada se abre Automotriz
 function show(h) {
   let a = areasConItems.find(x => x.id === h)?.id, f = "todo";
@@ -301,8 +429,11 @@ function show(h) {
   if (c) { a = c.area; f = c.id; }
   if (!a) a = areasConItems[0]?.id || AREAS[0].id;
   setArea(a);
+  viewArea = a; viewCat = f;
+  // Cambiar de área o categoría limpia la búsqueda
+  brand = ""; query = ""; qEl.value = "";
   chips.querySelectorAll(".chip").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.f === f)));
-  document.querySelectorAll(".cat").forEach(s => s.hidden = s.dataset.area !== a || (f !== "todo" && s.dataset.cat !== f));
+  applyFilters();
 }
 const setHash = h => history.replaceState(null, "", h ? "#" + h : location.pathname + location.search);
 chips.addEventListener("click", e => {
