@@ -16,6 +16,16 @@
   const S = { area: AREAS[0].id, cat: "todo", q: "", tema: "", marca: "", modelo: "", anio: "", n: POR_PAGINA };
   const filtrando = () => !!(S.q.trim() || S.tema || S.marca);
 
+  // ---------- Precios ----------
+  // Solo llegan los que están activados en el panel privado; si no hay, la página se ve sin precios
+  let PRECIOS = {};
+  const textoPrecio = x => `${x.desde ? "Desde " : ""}<b>L ${Number(x.precio).toLocaleString("en-US")}</b>${x.unidad ? " " + esc(x.unidad) : ""}`;
+  const precio = p => { const x = PRECIOS[p.codigo]; return `<p class="precio" data-precio="${p.codigo}"${x ? "" : " hidden"}>${x ? textoPrecio(x) : ""}</p>`; };
+  fetch("/api/precios").then(r => r.ok ? r.json() : {}).then(d => {
+    PRECIOS = d;
+    document.querySelectorAll("[data-precio]").forEach(e => { const x = d[e.dataset.precio]; if (x) { e.innerHTML = textoPrecio(x); e.hidden = false; } });
+  }).catch(() => {});
+
   // ---------- Tarjetas ----------
   const tarjeta = p => `<article class="item" data-c="${p.codigo}">
       <div class="ph">
@@ -25,7 +35,7 @@
       <div class="body">
         <span class="cod">${p.codigo}</span>
         <h3><button type="button" class="abrir">${esc(p.nombre)}</button></h3>
-        ${p.vehiculo ? `<p class="veh">Para ${esc(p.vehiculo)}</p>` : ""}
+        ${p.vehiculo ? `<p class="veh">Para ${esc(p.vehiculo)}</p>` : ""}${precio(p)}
         <div class="acts"><a class="wa" href="${esc(wa(mensaje(p)))}" target="_blank" rel="noopener">Pedir</a><button class="btn abrir" type="button">Ver detalles</button></div>
       </div>
     </article>`;
@@ -175,7 +185,7 @@
           ${p.fs.length > 1 ? `<span class="count">${desde + 1} / ${p.fs.length}</span><button class="nav prev" type="button" aria-label="Foto anterior">‹</button><button class="nav next" type="button" aria-label="Foto siguiente">›</button>` : ""}</div>
         <div class="info">
           <h2>${esc(p.nombre)}</h2>
-          ${p.vehiculo ? `<p class="veh"><span>Para:</span> ${esc(p.vehiculo)}</p>` : ""}
+          ${p.vehiculo ? `<p class="veh"><span>Para:</span> ${esc(p.vehiculo)}</p>` : ""}${precio(p)}
           ${p.desc ? `<p>${esc(p.desc)}</p>` : ""}${p.detalle ? `<p>${esc(p.detalle)}</p>` : ""}
           ${p.asa ? `<div class="mat" role="radiogroup" aria-label="Material"><p>Elige el material</p><div class="op">
             <label><input type="radio" name="mat" value="ASA" checked><b>ASA</b>Resiste el sol, la lluvia y el calor del motor.</label>

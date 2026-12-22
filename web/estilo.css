@@ -106,6 +106,10 @@ main { padding-block: 8px 56px; }
 .item h3 button { all: unset; cursor: pointer; }
 .item h3 button:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 .veh { font-size: 14px; line-height: 1.4; font-weight: 500; color: var(--muted); margin: 0; }
+.precio { margin: 0; font-size: 14px; color: var(--muted); }
+.precio b { font: 700 18px var(--display); color: var(--ink); font-variant-numeric: tabular-nums; }
+.ficha .precio { font-size: 16px; }
+.ficha .precio b { font-size: 26px; font-weight: 900; }
 .item .acts { display: flex; gap: 8px; margin-top: auto; padding-top: 10px; }
 .item .acts > * { flex: 1; min-height: 42px; padding: 8px 10px; font-size: 14px; }
 .vermas { display: flex; justify-content: center; margin-top: 22px; }

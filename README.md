@@ -14,6 +14,13 @@ Página: https://hccustomshn.com
 - `web/`: código y estilos de la página. `web/trabajos.js` es la lista de «Trabajos realizados» (fotos en `img/trabajos/`).
 - `fuente/`: diseño de los PDF y de la imagen que sale al compartir el link.
 
+## Precios
+
+- Panel privado: https://hccustomshn.com/admin (carpeta `admin/`). Entra solo el correo autorizado en Cloudflare Access.
+- Los precios, costos y ajustes viven en una base de datos de Cloudflare (D1), nunca en este repositorio, que es público. Su estructura está en `scripts/base-precios.sql`.
+- `functions/` corre en Cloudflare: `functions/admin/` es la parte privada y `functions/api/precios.js` entrega a la página solo los precios activados.
+- En Cloudflare Pages van: el enlace `DB` a la base de datos y las variables `ACCESO_EQUIPO`, `ACCESO_AUD` y `ACCESO_CORREOS`. Si falta una, el panel queda cerrado.
+
 ## Códigos
 
 Cada pieza tiene un código fijo (`MOTO-001`, `CARRO-027`…). No cambia ni se reutiliza, aunque se borre la pieza.

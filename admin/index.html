@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es-HN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Precios · HC Customs</title>
+<link rel="icon" href="/img/favicon.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=DM+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="/web/estilo.css?v=1">
+<link rel="stylesheet" href="/admin/panel.css">
+</head>
+<body>
+<header class="band"><div class="wrap top">
+  <a class="mark" href="/admin/" aria-label="Panel de precios"><img class="logo-h" src="/img/logo-horizontal.png" alt="HC Customs"></a>
+  <nav class="menu" aria-label="Panel"><button class="btn" type="button" id="bAjustes">Ajustes</button><a class="btn" href="/" target="_blank" rel="noopener">Ver página</a><a class="btn" href="/cdn-cgi/access/logout">Salir</a></nav>
+</div></header>
+<main class="wrap">
+  <div class="titulo"><div><h1>Precios</h1><p id="resumen">Cargando…</p></div><button class="btn" type="button" id="bRespaldo" hidden>Descargar respaldo</button></div>
+  <p class="aviso" id="aviso" role="alert" hidden></p>
+  <div id="panel" hidden>
+    <div class="buscar">
+      <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><span class="sr">Buscar pieza</span><input id="q" type="search" placeholder="Código, pieza o vehículo" autocomplete="off"></label>
+      <label class="cats"><span class="sr">Categoría</span><select id="cat"></select></label>
+    </div>
+    <div class="chips" id="filtros" role="group" aria-label="Filtrar"></div>
+    <ul class="lista" id="lista"></ul>
+    <p class="vacio" id="vacio" hidden>No hay piezas con ese filtro.</p>
+  </div>
+</main>
+<dialog id="ficha" aria-labelledby="fTitulo"></dialog>
+<dialog id="ajustes" aria-labelledby="aTitulo"></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/productos.js" defer></script>
+<script src="/web/comun.js" defer></script>
+<script type="module" src="/admin/panel.js"></script>
+</body>
+</html>
