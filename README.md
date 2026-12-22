@@ -2,7 +2,7 @@
 
 Catálogo web de piezas impresas en 3D. Pedidos por WhatsApp: 8797-3798.
 
-Página: https://hc-customs-hn.github.io
+Página: https://hccustomshn.com
 
 ## Archivos
 

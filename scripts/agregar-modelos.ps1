@@ -49,7 +49,7 @@ function Escribir-Textos($dir, $p, $fuente, $original, $extraTags) {
       '• ASA: resiste el sol, la lluvia y el calor del motor sin deformarse ni decolorarse.',
       '• ASA-CF (con fibra de carbono): más rígido, con acabado mate tipo carbono.')
   }
-  $partes += @('', '🎨 Color a tu elección', '📲 Pedidos por WhatsApp: 8797-3798', '🌐 hc-customs-hn.github.io', '', $tags)
+  $partes += @('', '🎨 Color a tu elección', '📲 Pedidos por WhatsApp: 8797-3798', '🌐 hccustomshn.com', '', $tags)
   [IO.File]::WriteAllText((Join-Path $dir 'instagram.txt'), ($partes -join "`r`n"), $Utf8)
   $web = @("NOMBRE: $($p.nombre)")
   if ($p.vehiculo) { $web += "VEHÍCULO: $($p.vehiculo)" }
@@ -418,7 +418,7 @@ if ($env:HCC_NOPUSH) {
   Write-Host 'No se subió nada (HCC_NOPUSH). Los cambios quedan guardados en tu PC.'
   exit
 }
-$r = (Read-Host '¿Subir los cambios a hc-customs-hn.github.io? (S/N)').Trim()
+$r = (Read-Host '¿Subir los cambios a hccustomshn.com? (S/N)').Trim()
 if ($r -match '^[sS]') {
   Push-Location $Repo
   try {

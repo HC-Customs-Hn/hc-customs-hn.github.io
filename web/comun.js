@@ -2,7 +2,7 @@
    marcas, modelos y años de cada pieza, sinónimos del buscador y mensajes de WhatsApp. */
 (function () {
   const WA = "50487973798";
-  const SITIO = "https://hc-customs-hn.github.io/";
+  const SITIO = "https://hccustomshn.com/";
   const wa = t => `https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
   const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
   const norm = s => String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
@@ -81,7 +81,7 @@
 
   // Fotos de una pieza: primero las nuestras ("propias", en img/trabajos/) y luego las del diseñador
   const fotos = p => (p.propias || []).map(f => `img/trabajos/${f}`).concat(Array.from({ length: p.fotos }, (_, i) => `img/${p.id}-${i}.${p.ext || "webp"}`));
-  const link = p => `${SITIO}p/${p.codigo}.html`;
+  const link = p => `${SITIO}p/${p.codigo}`;
   const mensaje = (p, material) => `Hola HC Customs, me interesa la pieza ${p.codigo}: ${p.nombre}` +
     (p.vehiculo ? `\nVehículo: ${p.vehiculo}` : "") + (p.asa ? `\nMaterial: ${material || "ASA"}` : "") + `\n${link(p)}`;
 

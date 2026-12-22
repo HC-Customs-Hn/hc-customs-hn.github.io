@@ -67,7 +67,7 @@ let pag = 1;
 const foot = () => `<div class="foot"><span>HC Customs · WhatsApp 8797-3798</span><a href="#indice">Volver al índice</a><span>${++pag}</span></div>`;
 let h = `<section class="page cover"><div class="collage">${g.f.map(f => `<img src="../img/trabajos/${f}.jpg">`).join("")}</div>
   <div class="in"><img class="keep" src="../img/logo-horizontal.png"><h1>${g.t}</h1><p>${g.s}</p>
-  <div class="b"><a class="btn" href="${wa("Hola HC Customs, vi su catálogo y quiero hacer un pedido.")}">WhatsApp 8797-3798</a><a href="${SITIO}#${g.h}">hc-customs-hn.github.io</a></div></div></section>`;
+  <div class="b"><a class="btn" href="${wa("Hola HC Customs, vi su catálogo y quiero hacer un pedido.")}">WhatsApp 8797-3798</a><a href="${SITIO}#${g.h}">hccustomshn.com</a></div></div></section>`;
 
 // Índice (en las páginas que haga falta)
 const filas = cats.flatMap(c => [{ c }, ...c.items.map(p => ({ p }))]);

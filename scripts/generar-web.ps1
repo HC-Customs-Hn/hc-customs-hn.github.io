@@ -10,7 +10,7 @@ $Repo  = Split-Path $PSScriptRoot -Parent
 $Json  = Join-Path $Repo 'productos.json'
 $Utf8  = New-Object System.Text.UTF8Encoding($false)
 $Edge  = 'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe'
-$Sitio = 'https://hc-customs-hn.github.io/'
+$Sitio = 'https://hccustomshn.com/'
 $WaNum = '50487973798'
 
 $data = [IO.File]::ReadAllText($Json, [Text.Encoding]::UTF8) | ConvertFrom-Json
@@ -44,7 +44,7 @@ $vivas = New-Object System.Collections.Generic.HashSet[string]
 $urls = New-Object System.Collections.Generic.List[string]
 $sinVista = @()
 foreach ($x in $data.productos) {
-  $c = $x.codigo; [void]$vivas.Add("$c.html"); $url = "${Sitio}p/$c.html"; $urls.Add($url)
+  $c = $x.codigo; [void]$vivas.Add("$c.html"); $url = "${Sitio}p/$c"; $urls.Add($url)
   $ext = if ($x.ext) { $x.ext } else { 'webp' }
   $fotos = @(@($x.propias) | Where-Object { $_ } | ForEach-Object { "img/trabajos/$_" }) + @(for ($i = 0; $i -lt $x.fotos; $i++) { "img/$($x.id)-$i.$ext" })
 
