@@ -1,7 +1,7 @@
 ﻿# HC Customs - Agregar modelos de MakerWorld y Cults3D
 # Lee los links de Modelos\links.txt y por cada uno:
 #   1. Crea Modelos\<Nombre>\ con todas las fotos en JPG, descripcion.txt (texto para Instagram) e info.txt
-#   2. Lo agrega a la web (productos.json + fotos en img\) y regenera el PDF
+#   2. Lo agrega a la web (productos.json + fotos en img\), le da su código fijo y regenera la página de la pieza y el PDF
 #   3. Pregunta antes de subir los cambios a GitHub
 # Modo lote: si existe Modelos\lote.json (nombre, vehículo, descripción y detalle ya escritos),
 # se usa ese archivo en vez de links.txt y no se hacen preguntas. Las entradas con "id" (sin "link")
@@ -17,7 +17,6 @@ $Links   = Join-Path $Modelos 'links.txt'
 $Json    = Join-Path $Repo 'productos.json'
 $UA      = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36'
 $Utf8    = New-Object System.Text.UTF8Encoding($false)
-$Edge    = 'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe'
 $GhUser  = 'josuecastro230801-stack'
 
 $Hashtags = @{
@@ -72,7 +71,8 @@ function Leer-Original($dir) {
 }
 
 function Carpeta-De($id) {
-  foreach ($d in Get-ChildItem -Path $Modelos -Directory) {
+  # Busca también dentro de Carro\Marca, Moto\Marca, etc. (la carpeta Modelos está ordenada por categoría)
+  foreach ($d in Get-ChildItem -Path $Modelos -Directory -Recurse -Depth 2) {
     if (Test-Path -LiteralPath (Join-Path $d.FullName "id-$id.txt")) { return $d.FullName }
   }
   return $null
@@ -120,59 +120,7 @@ function Nombre-Carpeta($nombre, $id) {
   return $dir
 }
 
-# Convierte cualquier foto a JPG con fondo blanco (1440 px para Instagram, 800 px para la web)
-function Convertir-Jpg($origen, $destino, $max = 1440) {
-  $img = $null
-  try {
-    $img = [System.Drawing.Image]::FromFile($origen)
-    $w = [Math]::Min($max, $img.Width); $h = [int]($img.Height * $w / $img.Width)
-    $bmp = New-Object System.Drawing.Bitmap($w, $h)
-    $g = [System.Drawing.Graphics]::FromImage($bmp)
-    $g.Clear([System.Drawing.Color]::White)
-    $g.InterpolationMode = [System.Drawing.Drawing2D.InterpolationMode]::HighQualityBicubic
-    $g.DrawImage($img, 0, 0, $w, $h)
-    $codec = [System.Drawing.Imaging.ImageCodecInfo]::GetImageEncoders() | Where-Object { $_.MimeType -eq 'image/jpeg' }
-    $p = New-Object System.Drawing.Imaging.EncoderParameters(1)
-    $p.Param[0] = New-Object System.Drawing.Imaging.EncoderParameter([System.Drawing.Imaging.Encoder]::Quality, [long]92)
-    $bmp.Save($destino, $codec, $p)
-    $g.Dispose(); $bmp.Dispose(); $img.Dispose()
-    return $true
-  } catch {
-    if ($img) { $img.Dispose() }
-    # System.Drawing no abre WebP: se intenta con el decodificador de imágenes de Windows (WIC)
-    return (Convertir-Wic $origen $destino $max)
-  }
-}
-
-# Respaldo para WebP y otros formatos que System.Drawing no abre (usa los códecs de Windows)
-function Convertir-Wic($origen, $destino, $max) {
-  Add-Type -AssemblyName PresentationCore, WindowsBase
-  $fs = $null
-  try {
-    $fs = [IO.File]::OpenRead($origen)
-    $dec = [Windows.Media.Imaging.BitmapDecoder]::Create([IO.Stream]$fs, [Windows.Media.Imaging.BitmapCreateOptions]::None, [Windows.Media.Imaging.BitmapCacheOption]::OnLoad)
-    $f = $dec.Frames[0]
-    $w = [Math]::Min($max, $f.PixelWidth); $h = [int]($f.PixelHeight * $w / $f.PixelWidth)
-    $r = New-Object Windows.Rect(0, 0, $w, $h)
-    $dv = New-Object Windows.Media.DrawingVisual
-    $dc = $dv.RenderOpen()
-    $dc.DrawRectangle([Windows.Media.Brushes]::White, $null, $r)
-    $dc.DrawImage($f, $r)
-    $dc.Close()
-    $rtb = New-Object Windows.Media.Imaging.RenderTargetBitmap($w, $h, 96, 96, [Windows.Media.PixelFormats]::Pbgra32)
-    $rtb.Render($dv)
-    $enc = New-Object Windows.Media.Imaging.JpegBitmapEncoder
-    $enc.QualityLevel = 92
-    $enc.Frames.Add([Windows.Media.Imaging.BitmapFrame]::Create($rtb))
-    $out = [IO.File]::Create($destino)
-    try { $enc.Save($out) } finally { $out.Dispose() }
-    return $true
-  } catch {
-    return $false
-  } finally {
-    if ($fs) { $fs.Dispose() }
-  }
-}
+. (Join-Path $PSScriptRoot 'imagenes.ps1')
 
 # ---------- MakerWorld ----------
 function Get-ModeloMakerWorld($id) {
@@ -269,7 +217,12 @@ function Elegir-Categoria($data) {
           if ($r -match '^\d+$' -and [int]$r -ge 1 -and [int]$r -le $data.areas.Count) { $area = $data.areas[[int]$r - 1].id }
         }
       }
-      $data.categorias += [pscustomobject]@{ id = $id; nombre = $nombre; sub = $sub; color = $color; area = $area }
+      # Letras del código de las piezas (ej. MOTO-014) y PDF donde sale la categoría
+      $cod = ($id.ToUpper() -replace '[^A-Z]', ''); if ($cod.Length -gt 5) { $cod = $cod.Substring(0, 5) }; if (-not $cod) { $cod = 'OTRO' }
+      $baseCod = $cod; $k = 65
+      while (@($data.categorias | Where-Object { $_.codigo -eq $cod }).Count) { $cod = "$baseCod$([char]$k)"; $k++ }
+      $pdf = if ($area -eq 'hogar-regalos') { 'regalos' } else { 'carros' }
+      $data.categorias += [pscustomobject]@{ id = $id; nombre = $nombre; sub = $sub; color = $color; area = $area; codigo = $cod; pdf = $pdf }
       return $id
     }
   }
@@ -446,18 +399,13 @@ if ($agregados.Count -eq 0 -and $actualizados.Count -eq 0) {
   exit
 }
 
-# Guardar productos y regenerar productos.js
+# Guardar productos y regenerar la web: códigos, productos.js, páginas de cada pieza, vistas previas, sitemap y PDF
 $out = $data | ConvertTo-Json -Depth 6
 [IO.File]::WriteAllText($Json, $out, $Utf8)
-[IO.File]::WriteAllText((Join-Path $Repo 'productos.js'), "window.HCC = $out;`n", $Utf8)
-
-# Regenerar el PDF
-Write-Titulo 'Generando el PDF'
-$prof = Join-Path $env:TEMP 'hcc-edge'
-$src = 'file:///' + ((Join-Path $Repo 'fuente\catalogo.html') -replace '\\', '/')
-$pdf = Join-Path $Repo 'catalogo-hc-customs.pdf'
-Start-Process -Wait -FilePath $Edge -ArgumentList '--headless=new', '--disable-gpu', '--allow-file-access-from-files', '--no-pdf-header-footer', "--user-data-dir=`"$prof`"", '--virtual-time-budget=20000', "--print-to-pdf=`"$pdf`"", "`"$src`""
-Write-Host "PDF actualizado: $pdf"
+$tocadas = @($data.productos | Where-Object { $agregados -contains $_.nombre -or $actualizados -contains $_.nombre } | ForEach-Object { $_.cat } | Select-Object -Unique)
+$pdfs = @($data.categorias | Where-Object { $tocadas -contains $_.id } | ForEach-Object { $_.pdf } | Where-Object { $_ } | Select-Object -Unique)
+Write-Titulo 'Generando la web y el PDF'
+& (Join-Path $PSScriptRoot 'generar-web.ps1') -Pdf $pdfs
 
 $mensaje = @()
 if ($agregados.Count) { $mensaje += "Agregar: $($agregados -join ', ')" }

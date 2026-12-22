@@ -3,175 +3,97 @@
 <head>
 <meta charset="utf-8">
 <title>HC Customs · Catálogo</title>
+<!-- Fuente de los PDF. Se abre con ?pdf=carros, ?pdf=motos o ?pdf=regalos (lo hace scripts/generar-web.ps1) -->
 <style>
   @page { size: A4; margin: 0; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  html, body { background: #fff; }
-  body { font-family: "Segoe UI", Arial, sans-serif; color: #1f2328; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-family: "Segoe UI", Arial, sans-serif; color: #0e0e0e; background: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   a { color: inherit; text-decoration: none; }
+  .page { width: 210mm; height: 297mm; position: relative; overflow: hidden; break-after: page; padding: 14mm 14mm 20mm; }
+  .page:last-child { break-after: auto; }
 
-  .page { width: 210mm; height: 297mm; position: relative; overflow: hidden; page-break-after: always; break-after: page; padding: 16mm 14mm 20mm; }
-  .page:last-child { page-break-after: auto; break-after: auto; }
+  .cover { padding: 0; background: #0e0e0e; color: #fff; display: flex; flex-direction: column; }
+  .collage { display: grid; grid-template-columns: 1.3fr 1fr; grid-template-rows: 1fr 1fr; gap: 3mm; height: 150mm; padding: 3mm; }
+  .collage img { width: 100%; height: 100%; min-height: 0; object-fit: cover; border-radius: 2mm; }
+  .collage img:first-child { grid-row: span 2; }
+  .cover .in { flex: 1; padding: 12mm 16mm 16mm; display: flex; flex-direction: column; }
+  .cover .in > img { height: 22mm; width: auto; align-self: flex-start; }
+  .cover h1 { font-size: 32pt; font-weight: 800; line-height: 1.08; margin-top: 12mm; }
+  .cover p { font-size: 12.5pt; color: #c4c4bd; line-height: 1.5; margin-top: 4mm; max-width: 140mm; }
+  .cover .b { margin-top: auto; display: flex; gap: 4mm; align-items: center; }
+  .btn { background: #1fbf5c; color: #06260f; font-weight: 700; font-size: 12.5pt; padding: 3.5mm 6mm; border-radius: 30mm; }
+  .cover .b a + a { color: #fff; text-decoration: underline; font-size: 12pt; }
 
-  /* Portada */
-  .cover { padding: 0; background: #111111; color: #fff; display: flex; flex-direction: column; }
-  .cover-collage { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 3mm; height: 150mm; padding: 3mm; }
-  .cover-collage img { width: 100%; height: 100%; object-fit: cover; border-radius: 3mm; }
-  .cover-body { flex: 1; padding: 14mm 16mm; display: flex; flex-direction: column; }
-  .logo { display:inline-flex; align-items:center; justify-content:center; width:30mm; height:30mm; background:#000; color:#fff; font-weight:900; font-size:24pt; letter-spacing:1px; border:0.6mm solid #fff; border-radius:2mm; margin-bottom:6mm; }
-  .brand { font-size: 40pt; font-weight: 800; letter-spacing: -1px; line-height: 1; }
-  .brand span { color: #fff; font-weight: 300; }
-  .tagline { font-size: 17pt; margin-top: 5mm; color: #b8b8b8; }
-  .cover-meta { margin-top: auto; display: flex; justify-content: space-between; align-items: flex-end; gap: 10mm; }
-  .cover-meta p { font-size: 11pt; color: #b8b8b8; line-height: 1.5; }
-  .wa-btn { display: inline-flex; align-items: center; gap: 3mm; background: #25d366; color: #0b2b17; font-weight: 700; font-size: 13pt; padding: 4mm 6mm; border-radius: 30mm; white-space: nowrap; }
-  .cover-hint { margin-top: 8mm; font-size: 11pt; color: #fff; text-decoration: underline; }
+  h2 { font-size: 22pt; font-weight: 800; }
+  .sub { font-size: 10.5pt; color: #5d5d57; margin: 1mm 0 6mm; }
+  .toc { column-count: 2; column-gap: 8mm; }
+  .toc h3 { font-size: 11pt; margin: 3mm 0 1mm; break-after: avoid; }
+  .toc a { display: flex; gap: 2mm; font-size: 8pt; line-height: 1.3; padding: .75mm 0; border-bottom: .2mm solid #e4e4de; break-inside: avoid; }
+  .toc .c { font-weight: 700; width: 19mm; flex: none; }
+  .toc .n { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
-  /* Índice */
-  h1.title { font-size: 28pt; font-weight: 800; color: #111111; }
-  .subtitle { font-size: 11pt; color: #57606a; margin-top: 2mm; margin-bottom: 7mm; }
-  /* Índice en 3 columnas; si no cabe, .toc-solo-cats deja solo las categorías */
-  .toc-cats { column-count: 3; column-gap: 4mm; }
-  .toc-cat { break-inside: avoid; display: inline-block; width: 100%; margin-bottom: 3.5mm; border-radius: 3mm; padding: 3mm 3.5mm; background: #f6f4ef; border-left: 1.6mm solid var(--c); }
-  .toc-cat > a.cat-link { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 2mm; overflow-wrap: anywhere; font-size: 10.5pt; font-weight: 700; color: var(--c); margin-bottom: 1.5mm; line-height: 1.2; }
-  .toc-cat > a.cat-link small { font-size: 7.5pt; font-weight: 600; color: #57606a; white-space: nowrap; }
-  .toc-cat ul { list-style: none; }
-  .toc-cat li a { display: flex; gap: 1.5mm; font-size: 7.5pt; line-height: 1.25; padding: 0.7mm 0; border-bottom: 0.2mm dotted #c9c3b6; }
-  .toc-cat li a .n { color: var(--c); font-weight: 700; width: 5mm; flex: none; }
-  .toc-cat li a .name { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .toc-cat li a .pg { color: #8b949e; font-size: 7pt; }
-  .toc-solo-cats .toc-cat ul { display: none; }
-  .toc-solo-cats .toc-cats { column-count: 2; }
-  .toc-solo-cats .toc-cat > a.cat-link { font-size: 13pt; margin: 0; }
-  .toc-note { margin-top: 6mm; font-size: 9.5pt; color: #57606a; line-height: 1.5; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: 80mm; gap: 4.5mm 6mm; }
+  .card { border: .3mm solid #dcdcd6; border-radius: 2.5mm; overflow: hidden; display: flex; flex-direction: column; }
+  .card img { width: 100%; height: 44mm; object-fit: cover; display: block; background: #eee; }
+  .card .t { padding: 2.5mm 3.5mm 3mm; display: flex; flex-direction: column; flex: 1; min-height: 0; }
+  .card small { font-size: 8pt; font-weight: 700; color: #5d5d57; }
+  .card h4 { font-size: 10.5pt; line-height: 1.2; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .card p { font-size: 8.5pt; line-height: 1.3; color: #5d5d57; margin-top: .8mm; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .card .o { margin-top: auto; display: flex; gap: 4mm; align-items: center; font-size: 8.5pt; }
+  .card .o a:first-child { background: #1fbf5c; color: #06260f; font-weight: 700; padding: 1.2mm 3.5mm; border-radius: 10mm; }
+  .card .o a + a { text-decoration: underline; }
 
-  /* Páginas de producto */
-  .cat-head { display: flex; align-items: center; gap: 4mm; margin-bottom: 6mm; }
-  .cat-head .bar { width: 2.2mm; height: 12mm; background: var(--c); border-radius: 1mm; }
-  .cat-head h2 { font-size: 22pt; font-weight: 800; color: var(--c); }
-  .cat-head .cont { font-size: 11pt; color: #8b949e; font-weight: 600; margin-left: 1mm; }
-  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; }
-  .card { border-radius: 4mm; overflow: hidden; background: #f6f4ef; display: flex; flex-direction: column; }
-  .card .img { position: relative; height: 62mm; background: #e9e5dc; }
-  .card .img img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .thumbs { min-height: 18.5mm; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5mm; padding: 1.5mm 1.5mm 0; }
-  .thumbs img { width: 100%; height: 17mm; object-fit: cover; border-radius: 1.5mm; display: block; }
-  .more { font-size: 8.5pt; color: #57606a; margin-top: 1mm; }
-  .card .num { position: absolute; top: 3mm; left: 3mm; background: var(--c); color: #fff; font-weight: 800; font-size: 11pt; padding: 1mm 3mm; border-radius: 10mm; }
-  .card .info { padding: 4mm 5mm 5mm; display: flex; flex-direction: column; flex: 1; }
-  .card h3 { font-size: 13pt; font-weight: 700; line-height: 1.2; }
-  .card p { font-size: 9.5pt; color: #57606a; margin-top: 1.5mm; line-height: 1.4; flex: 1; }
-  .card .order { margin-top: 3mm; align-self: flex-start; background: #25d366; color: #0b2b17; font-weight: 700; font-size: 9.5pt; padding: 1.8mm 4mm; border-radius: 10mm; }
-
-  .foot { position: absolute; left: 14mm; right: 14mm; bottom: 8mm; display: flex; justify-content: space-between; align-items: center; font-size: 9pt; color: #57606a; border-top: 0.3mm solid #e1ddd3; padding-top: 3mm; }
-  .foot b { color: #111111; }
-  .foot .back { color: #111111; font-weight: 700; }
+  .terms { display: grid; gap: 5mm; margin-top: 8mm; font-size: 11.5pt; line-height: 1.5; }
+  .terms b { display: block; }
+  .foot { position: absolute; left: 14mm; right: 14mm; bottom: 7mm; display: flex; justify-content: space-between; font-size: 8.5pt; color: #5d5d57; border-top: .3mm solid #dcdcd6; padding-top: 2.5mm; }
+  .foot a { font-weight: 700; color: #0e0e0e; }
 </style>
 </head>
 <body>
 <div id="root"></div>
 <script src="../productos.js"></script>
+<script src="../web/comun.js"></script>
 <script>
-const WA = "50487973798";
-const WA_SHOW = "8797-3798";
-const BRAND = "HC Customs";
+const { esc, wa, link, mensaje, fotos, SITIO } = window.HC, D = window.HCC;
+const G = {
+  carros: { t: "Piezas para carro", s: "Rejillas de aire, manijas, molduras, tomas de aire y porta relojes. En ASA o ASA con fibra de carbono, que aguantan sol y calor.", f: ["focus-admision", "gixxer-aleron", "mt09-paneles"], h: "piezas-para-carro" },
+  motos: { t: "Piezas para moto", s: "Alerones, tapas, protectores y soportes para cámara. En ASA o ASA con fibra de carbono, que aguantan sol y calor.", f: ["mt09-careta", "gixxer-aleron", "mt09-paneles"], h: "piezas-para-moto" },
+  regalos: { t: "Hogar y regalos", s: "Llaveros, cortadores de galletas, lámparas, gaming y Navidad. Tú eliges el color, el nombre o el diseño.", f: ["cortadores-navidad", "casita-sellos", "llavero-snoopy"], h: "hogar-regalos" },
+};
+const cual = new URLSearchParams(location.search).get("pdf") || "carros", g = G[cual];
+const cats = D.categorias.filter(c => c.pdf === cual).map(c => ({ ...c, items: D.productos.filter(p => p.cat === c.id) })).filter(c => c.items.length);
+const total = cats.reduce((s, c) => s + c.items.length, 0);
+let pag = 1;
+const foot = () => `<div class="foot"><span>HC Customs · WhatsApp 8797-3798</span><a href="#indice">Volver al índice</a><span>${++pag}</span></div>`;
+let h = `<section class="page cover"><div class="collage">${g.f.map(f => `<img src="../img/trabajos/${f}.jpg">`).join("")}</div>
+  <div class="in"><img class="keep" src="../img/logo-horizontal.png"><h1>${g.t}</h1><p>${g.s}</p>
+  <div class="b"><a class="btn" href="${wa("Hola HC Customs, vi su catálogo y quiero hacer un pedido.")}">WhatsApp 8797-3798</a><a href="${SITIO}#${g.h}">hc-customs-hn.github.io</a></div></div></section>`;
 
-const D = window.HCC;
-const cats = D.categorias.map(c => ({ id: c.id, name: c.nombre, c: c.color, items: D.productos.filter(p => p.cat === c.id).map(p => [p.id, p.nombre, p.desc || "", p.vehiculo || "", !!p.asa]) })).filter(c => c.items.length);
-const PICS = Object.fromEntries(D.productos.map(p => [p.id, p.fotos]));
-const EXT = Object.fromEntries(D.productos.map(p => [p.id, p.ext || "webp"]));
-
-// numeración y paginación (portada = 1, índice = 2)
-const SITE = "https://hc-customs-hn.github.io/";
-let n = 0, page = 3;
-const pages = [];
-for (const cat of cats) {
-  cat.items = cat.items.map(([id, name, desc, veh, asa]) => ({ id, name, desc, veh, asa, n: ++n }));
-  cat.page = page;
-  for (let i = 0; i < cat.items.length; i += 4) {
-    const chunk = cat.items.slice(i, i + 4);
-    chunk.forEach(it => it.page = page);
-    pages.push({ cat, chunk, first: i === 0, page: page++ });
-  }
+// Índice (en las páginas que haga falta)
+const filas = cats.flatMap(c => [{ c }, ...c.items.map(p => ({ p }))]);
+for (let i = 0; i < filas.length; i += 84) {
+  h += `<section class="page"${i ? "" : ' id="indice"'}><h2>Índice</h2><p class="sub">${total} piezas. Toca una para ir a su página del catálogo.</p><div class="toc">${filas.slice(i, i + 84).map(f => f.c ? `<h3>${esc(f.c.nombre)}</h3>` : `<a href="#${f.p.codigo}"><span class="c">${f.p.codigo}</span><span class="n">${esc(f.p.nombre)}</span></a>`).join("")}</div>${foot()}</section>`;
 }
-const total = page - 1;
-const wa = txt => `https://wa.me/${WA}?text=${encodeURIComponent(txt)}`;
-const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
-const foot = p => `<div class="foot"><span><b>${BRAND}</b> · WhatsApp ${WA_SHOW}</span><a class="back" href="#indice">↑ Volver al índice</a><span>${p} / ${total}</span></div>`;
-
-let html = "";
-
-// Portada
-const collage = [1938885, 1951493, 802982, 1102140];
-html += `<section class="page cover">
-  <div class="cover-collage">${collage.map(id => `<img src="../img/${id}.webp">`).join("")}</div>
-  <div class="cover-body">
-    <img class="keep" src="../img/logo-horizontal.png" alt="HC Customs – Impresión 3D" style="height:26mm;width:auto;max-width:100%;align-self:flex-start;object-fit:contain;display:block">
-    <div class="tagline">Catálogo de piezas impresas en 3D</div>
-    <a class="cover-hint" href="#indice">Ver el índice →</a>
-    <div class="cover-meta">
-      <p>Adornos, cortadores de galletas,<br>regalos personalizados y accesorios.<br>Impreso en Honduras.</p>
-      <a class="wa-btn" href="${wa(`Hola ${BRAND}, vi su catálogo y quiero hacer un pedido.`)}">WhatsApp ${WA_SHOW}</a>
-    </div>
-  </div>
-</section>`;
-
-// Índice
-html += `<section class="page" id="indice">
-  <h1 class="title">Índice</h1>
-  <p class="subtitle">Toca una categoría o un producto para ir directo a su página.</p>
-  <div class="toc-cats">
-  ${cats.map((cat, i) => `<div class="toc-cat" style="--c:${cat.c}">
-      <a class="cat-link" href="#${cat.id}">${cat.name}<small>${cat.items.length} · pág. ${cat.page}</small></a>
-      <ul>${cat.items.map(it => `<li><a href="#p${it.n}"><span class="n">${it.n}</span><span class="name">${esc(it.name)}</span><span class="pg">${it.page}</span></a></li>`).join("")}</ul>
-    </div>`).join("")}
-  </div>
-  <p class="toc-note">Las fotos son de referencia: los colores se pueden elegir. Para precios y pedidos, toca el botón verde de cada producto o escríbenos al WhatsApp <b>${WA_SHOW}</b>.</p>
-  ${foot(2)}
-</section>`;
-
-// Productos
-for (const pg of pages) {
-  const { cat } = pg;
-  html += `<section class="page" style="--c:${cat.c}"${pg.first ? ` id="${cat.id}"` : ""}>
-    <div class="cat-head"><div class="bar"></div><h2>${cat.name}</h2>${pg.first ? "" : `<span class="cont">(continuación)</span>`}</div>
-    <div class="grid">
-    ${pg.chunk.map(it => `<div class="card" id="p${it.n}">
-        <div class="img"><img src="../img/${it.id}-0.${EXT[it.id]}"><span class="num">#${it.n}</span></div>
-        <div class="thumbs">${Array.from({ length: Math.min(4, PICS[it.id] - 1) }, (_, i) => `<img src="../img/${it.id}-${i + 1}.${EXT[it.id]}">`).join("")}</div>
-        <div class="info">
-          <h3>${esc(it.name)}</h3>
-          ${it.veh ? `<p style="color:#111;font-weight:600;flex:0">Para: ${esc(it.veh)}</p>` : ""}
-          <p>${esc(it.desc)}</p>
-          ${it.asa ? `<p style="font-size:.9em;flex:0">Material: ASA o ASA-CF (fibra de carbono), a tu elección.</p>` : ""}
-          ${PICS[it.id] > 5 ? `<a class="more" href="${SITE}">+${PICS[it.id] - 5} fotos más en la web →</a>` : ""}
-          <a class="order" href="${wa(`Hola ${BRAND}, me interesa el #${it.n}: ${it.name}`)}">Pedir por WhatsApp →</a>
-        </div>
-      </div>`).join("")}
-    </div>
-    ${foot(pg.page)}
-  </section>`;
+for (const c of cats) for (let i = 0; i < c.items.length; i += 6) {
+  h += `<section class="page"><div style="height:12mm"><h2 style="font-size:16pt">${esc(c.nombre)}</h2></div><div class="grid">${c.items.slice(i, i + 6).map(p => `<div class="card" id="${p.codigo}"><img src="../${fotos(p)[0]}"><div class="t"><small>${p.codigo}</small><h4>${esc(p.nombre)}</h4><p>${esc(p.vehiculo ? "Para " + p.vehiculo : p.desc || "")}</p>
+    <div class="o"><a href="${esc(wa(mensaje(p)))}">Pedir</a><a href="${link(p)}">Ver ${fotos(p).length > 1 ? `sus ${fotos(p).length} fotos` : "en la web"}</a></div></div></div>`).join("")}</div>${foot()}</section>`;
 }
+h += `<section class="page"><h2>Cómo pedir</h2><div class="terms">
+  <div><b>Pedido</b>Toca «Pedir» en la pieza y se abre WhatsApp con el código ya escrito. Te confirmamos precio, color y el modelo de tu vehículo.</div>
+  <div><b>Anticipo</b>30 % para empezar y el resto cuando la pieza está lista, antes de entregarla o enviarla.</div>
+  <div><b>Tiempos</b>Impresión: de 1 a 3 días hábiles según el tamaño. Si hay que diseñarla: máximo 2 días más.</div>
+  <div><b>Entrega</b>San Pedro Sula, o envío a cualquier parte de Honduras (el envío se suma al precio).</div>
+  <div><b>¿No está tu pieza?</b>Mándanos foto y medidas: la buscamos o la diseñamos. <a href="${SITIO}#a-medida" style="text-decoration:underline">Pídela aquí</a>. Ahí mismo están los términos completos.</div>
+  <div style="color:#5d5d57">Las fotos son de referencia y el color lo eliges tú.</div></div>${foot()}</section>`;
+document.getElementById("root").innerHTML = h;
 
-document.getElementById("root").innerHTML = html;
-
-// Si la lista completa no cabe en la página del índice, se muestran solo las categorías
-{
-  const idx = document.getElementById("indice"), note = idx.querySelector(".toc-note"), foot = idx.querySelector(".foot");
-  if (note.getBoundingClientRect().bottom > foot.getBoundingClientRect().top - 4) idx.classList.add("toc-solo-cats");
-}
-
-// Convierte las fotos (WebP) a JPEG comprimido para que el PDF pese poco
+// Las fotos se achican a JPEG para que el PDF pese poco
 document.querySelectorAll("img:not(.keep)").forEach(img => {
   const go = () => {
-    try {
-      const max = img.closest(".thumbs") ? 280 : 900, s = Math.min(1, max / img.naturalWidth);
-      const c = document.createElement("canvas");
-      c.width = Math.round(img.naturalWidth * s); c.height = Math.round(img.naturalHeight * s);
-      const ctx = c.getContext("2d"); ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, c.width, c.height);
-      ctx.drawImage(img, 0, 0, c.width, c.height);
-      img.onload = null; img.src = c.toDataURL("image/jpeg", 0.8);
-    } catch (e) {}
+    const max = img.closest(".collage") ? 900 : 560, w = Math.min(max, img.naturalWidth), alto = Math.round(img.naturalHeight * w / img.naturalWidth);
+    const c = document.createElement("canvas"); c.width = w; c.height = alto;
+    const x = c.getContext("2d"); x.fillStyle = "#fff"; x.fillRect(0, 0, w, alto); x.drawImage(img, 0, 0, w, alto);
+    img.onload = null; try { img.src = c.toDataURL("image/jpeg", .74); } catch (e) {}
   };
   img.complete && img.naturalWidth ? go() : (img.onload = go);
 });
