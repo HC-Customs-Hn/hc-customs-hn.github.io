@@ -57,6 +57,12 @@ foreach ($x in $data.productos) {
       if (-not (Convertir-Jpg $prim $dst 800 80)) { $sinVista += $c; $og = 'img/vista-previa.jpg' }
     }
   }
+  # Si la pieza tiene portada con marco (img\portadas\CODIGO.jpg), esa es la vista previa; las fotos de la página no cambian
+  $med = ''
+  if (Test-Path (Join-Path $Repo "img\portadas\$c.jpg")) {
+    $og = "img/portadas/$c.jpg"
+    $med = "`n<meta property=`"og:image:width`" content=`"1080`">`n<meta property=`"og:image:height`" content=`"1080`">"
+  }
   $msg = "Hola HC Customs, me interesa la pieza ${c}: $($x.nombre)"
   if ($x.vehiculo) { $msg += "`nVehículo: $($x.vehiculo)" }
   $link = { param($m) "https://wa.me/$WaNum`?text=" + [Uri]::EscapeDataString($(if ($m) { "$msg`nMaterial: $m`n$url" } else { "$msg`n$url" })) }
@@ -84,7 +90,7 @@ foreach ($x in $data.productos) {
 <meta property="og:site_name" content="HC Customs">
 <meta property="og:title" content="$(Esc $x.nombre)">
 <meta property="og:description" content="$(Esc $res)">
-<meta property="og:image" content="$Sitio$og">
+<meta property="og:image" content="$Sitio$og">$med
 <meta property="og:url" content="$url">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0e0e0e">
