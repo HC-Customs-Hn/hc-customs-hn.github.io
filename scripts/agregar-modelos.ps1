@@ -98,7 +98,12 @@ function Get-Text($url) {
 }
 
 function Save-Url($url, $path) {
-  Invoke-WebRequest -Uri $url -UserAgent $UA -OutFile $path -UseBasicParsing
+  # curl con límite de tiempo y reintentos: Invoke-WebRequest se queda esperando para siempre si la descarga se corta a medias
+  $t = Join-Path $env:TEMP ('hcc-' + [guid]::NewGuid().ToString('N'))
+  & "$env:SystemRoot\System32\curl.exe" -sSfLg --connect-timeout 15 --max-time 60 --retry 3 --retry-all-errors -A $UA -o $t $url
+  if ($LASTEXITCODE -ne 0) { throw "No se pudo bajar la foto (curl $LASTEXITCODE): $url" }
+  if ([IO.File]::Exists($path)) { [IO.File]::Delete($path) }
+  [IO.File]::Move($t, $path)
 }
 
 function Limpiar-Html($html) {

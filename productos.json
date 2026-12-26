@@ -3421,6 +3421,1152 @@
                           "nombre":  "Árbol de Navidad moderno",
                           "desc":  "Arbolito acanalado para la mesa, en tres tamaños.",
                           "fotos":  5
+                      },
+                      {
+                          "id":  "c4038172",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Caja de aire para filtro cónico – MINI Cooper S R56",
+                          "desc":  "Caja de admisión abierta para montar un filtro cónico en lugar de la tapa original.",
+                          "vehiculo":  "MINI Cooper S R56 (2007–2013)",
+                          "detalle":  "Usa la mitad de abajo de la caja original, así que sigue tomando aire frío del frente. El filtro no va incluido.",
+                          "asa":  true,
+                          "codigo":  "CARRO-116",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c5162735",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Extensiones de guardafango (juego completo) – MINI Cooper R56",
+                          "desc":  "Extensiones anchas para las cuatro llantas, delanteras y traseras.",
+                          "vehiculo":  "MINI Cooper R56 (2007–2013), Cooper, S y JCW",
+                          "detalle":  "Se hacen por secciones que se unen, se lijan y se pintan. Es normal ajustar un poco al montarlas.",
+                          "asa":  true,
+                          "codigo":  "CARRO-117",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013",
+                                        "MINI|John Cooper Works|2008|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c5039969",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  1,
+                          "ext":  "jpg",
+                          "nombre":  "Kit del bumper trasero John Cooper Works – MINI Cooper R56 a R59",
+                          "desc":  "Tres piezas del bumper trasero John Cooper Works: rejilla, esquinero y moldura.",
+                          "vehiculo":  "MINI Cooper R56, R57, R58 y R59 con bumper John Cooper Works (2008–2013)",
+                          "detalle":  "Se hacen juntas o por separado, para el lado izquierdo, el derecho o los dos. Comparamos con tu pieza antes de imprimir.",
+                          "asa":  true,
+                          "codigo":  "CARRO-189",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013",
+                                        "MINI|John Cooper Works|2008|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c2030724",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Alerón trasero estilo GP – MINI Cooper R56",
+                          "desc":  "Alerón trasero inspirado en el MINI John Cooper Works GP.",
+                          "vehiculo":  "MINI Cooper R56 (2007–2013)",
+                          "detalle":  "Confirmamos las medidas con tu carro antes de imprimir. Se puede pintar del color del carro.",
+                          "asa":  true,
+                          "codigo":  "CARRO-118",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013",
+                                        "MINI|John Cooper Works|2008|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c4691133",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  6,
+                          "ext":  "jpg",
+                          "nombre":  "Ductos para enfriar los frenos – MINI Cooper R55 a R59",
+                          "desc":  "Llevan aire fresco a los frenos o a la admisión. Se montan en el lugar de la neblinera.",
+                          "vehiculo":  "MINI Cooper R55, R56, R57, R58 y R59, también S y JCW (2007–2013)",
+                          "detalle":  "Salida para manguera de 60 mm (2.4\"). Sirven para los dos lados.",
+                          "asa":  true,
+                          "codigo":  "CARRO-119",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013",
+                                        "MINI|John Cooper Works|2008|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  779892,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  7,
+                          "nombre":  "Jaladera interior de puerta estilo competencia – MINI Cooper R56",
+                          "desc":  "Jaladera interior con cinta de tela, como las de los carros de pista.",
+                          "vehiculo":  "MINI Cooper R56 (2007–2013)",
+                          "detalle":  "Reutiliza el resorte y el pasador originales de la puerta.",
+                          "asa":  true,
+                          "codigo":  "CARRO-120",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  3215253,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "nombre":  "Adaptador del sensor MAF para admisión fría – MINI Cooper S R56",
+                          "desc":  "Une el sensor MAF original con un tubo de admisión fría universal.",
+                          "vehiculo":  "MINI Cooper S R56 (2007–2013)",
+                          "detalle":  "Evita que el tubo quede flojo. El tubo y el filtro no van incluidos.",
+                          "asa":  true,
+                          "codigo":  "CARRO-121",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  1715861,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "nombre":  "Inserto para el soporte inferior del motor – MINI Cooper R56",
+                          "desc":  "Rellena el soporte inferior para que el motor se mueva menos al acelerar y al frenar.",
+                          "vehiculo":  "MINI Cooper R56 (2007–2013)",
+                          "detalle":  "Se hace en TPU flexible: más firme que el original, sin la vibración de un inserto sólido.",
+                          "asa":  false,
+                          "codigo":  "CARRO-122",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  1536150,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "nombre":  "Adaptador del generador de sonido del turbo – MINI Cooper S R56",
+                          "desc":  "Repara los seguros quebrados del generador que lleva el sonido del turbo a la cabina.",
+                          "vehiculo":  "MINI Cooper S R56 (2007–2013)",
+                          "detalle":  "Lleva un empaque flexible para evitar fugas de presión.",
+                          "asa":  true,
+                          "codigo":  "CARRO-123",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c1605243",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Tapón para quitar el generador de sonido – MINI Cooper S R55 / R56",
+                          "desc":  "Sella la manguera al quitar el generador de sonido y deja más limpio el motor.",
+                          "vehiculo":  "MINI Cooper S R55 y R56 (2007–2013)",
+                          "detalle":  "Se instala con la manguera y la abrazadera originales. Se hace en material resistente al calor y al aceite.",
+                          "asa":  false,
+                          "codigo":  "CARRO-124",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  2514463,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  7,
+                          "nombre":  "Perilla de la palanca de cambios – MINI Cooper R56",
+                          "desc":  "Perilla de repuesto que entra a presión como la original, sin modificar nada.",
+                          "vehiculo":  "MINI Cooper R56 (2007–2013), caja manual",
+                          "detalle":  "Lisa o con los números de las marchas grabados.",
+                          "asa":  true,
+                          "codigo":  "CARRO-125",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c2788044",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Cubierta para short shifter CoolerWorks – MINI Cooper R56",
+                          "desc":  "Tapa que deja limpia la instalación del short shifter CoolerWorks.",
+                          "vehiculo":  "MINI Cooper R56 (2007–2013) con short shifter CoolerWorks",
+                          "detalle":  "El short shifter no va incluido.",
+                          "asa":  true,
+                          "codigo":  "CARRO-126",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c158711",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  8,
+                          "ext":  "jpg",
+                          "nombre":  "Manija del freno de mano estilo JCW – MINI Cooper R56",
+                          "desc":  "Manija estilo John Cooper Works, un modelo que ya no se fabrica.",
+                          "vehiculo":  "MINI Cooper R56 (2007–2013)",
+                          "detalle":  "Lleva un seguro para que no gire. Se puede forrar en vinil o Alcántara.",
+                          "asa":  true,
+                          "codigo":  "CARRO-127",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013",
+                                        "MINI|John Cooper Works|2008|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c4058675",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  6,
+                          "ext":  "jpg",
+                          "nombre":  "Moldura de guardafango delantero estilo JCW – MINI Cooper R56",
+                          "desc":  "Moldura del arco delantero, copiada de la pieza original JCW con escáner 3D.",
+                          "vehiculo":  "MINI Cooper R56 (2007–2013) John Cooper Works",
+                          "detalle":  "Conserva los puntos de montaje originales. Se puede lijar y pintar.",
+                          "asa":  true,
+                          "codigo":  "CARRO-128",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013",
+                                        "MINI|John Cooper Works|2008|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  2092394,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  5,
+                          "nombre":  "Aro de la bota de la palanca de cambios – MINI Cooper R56",
+                          "desc":  "Aro que sujeta la bota de la palanca. El original no se vende por separado.",
+                          "vehiculo":  "MINI Cooper R56 (2007–2013)",
+                          "detalle":  "Para reemplazar el aro cuando se quiebran los seguros.",
+                          "asa":  true,
+                          "codigo":  "CARRO-129",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c3673472",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  5,
+                          "ext":  "jpg",
+                          "nombre":  "Moldura lateral del guardafango – MINI Cooper R55 a R59",
+                          "desc":  "Moldura que rodea el direccional lateral, copiada de la original con escáner 3D.",
+                          "vehiculo":  "MINI Cooper R55, R56, R57, R58 y R59 (2007–2013)",
+                          "detalle":  "Se hace para el lado izquierdo, el derecho o los dos.",
+                          "asa":  true,
+                          "codigo":  "CARRO-130",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  1799047,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  5,
+                          "nombre":  "Tapas de centro de rin – MINI Cooper R56",
+                          "desc":  "Tapas de repuesto para el centro del rin original.",
+                          "vehiculo":  "MINI Cooper R56 (2007–2013)",
+                          "detalle":  "Con el logo de MINI, bandera a cuadros o tu propio diseño.",
+                          "asa":  true,
+                          "codigo":  "CARRO-131",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c712403",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  6,
+                          "ext":  "jpg",
+                          "nombre":  "Aro de la llave – MINI Cooper R56",
+                          "desc":  "Aro de repuesto para la orilla de la llave redonda original.",
+                          "vehiculo":  "MINI Cooper R56 (2007–2013)",
+                          "detalle":  "Le devuelve el acabado a la llave cuando el aro está pelado o quebrado.",
+                          "asa":  true,
+                          "codigo":  "CARRO-132",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  1764739,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "nombre":  "Clips del panel de puerta – MINI Cooper y BMW",
+                          "desc":  "Clips para fijar el panel de la puerta cuando los originales se quiebran al desmontarlo.",
+                          "vehiculo":  "MINI Cooper R56 (2007–2013) y varios BMW (OEM 51418224768)",
+                          "detalle":  "Versión reforzada. Dinos cuántos necesitas.",
+                          "asa":  true,
+                          "codigo":  "CARRO-133",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  1144337,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "nombre":  "Loderas delanteras discretas – MINI Cooper R56",
+                          "desc":  "Loderas pequeñas que casi no se ven y ensucian menos las puertas.",
+                          "vehiculo":  "MINI Cooper R56 (2007–2013)",
+                          "detalle":  "Se hacen en material flexible y se pegan con cinta 3M. Hay tres grosores.",
+                          "asa":  false,
+                          "codigo":  "CARRO-134",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c931531",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Tapas de los puntos del portaequipaje de techo – MINI Cooper R55 / R56",
+                          "desc":  "Juego de tapas para los puntos de montaje del techo cuando se quita el portaequipaje.",
+                          "vehiculo":  "MINI Cooper R55 y R56 (2007–2013), OEM 82720426987",
+                          "detalle":  "Reemplazan las originales cuando se pierden o se quiebran.",
+                          "asa":  true,
+                          "codigo":  "CARRO-135",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  2207583,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  5,
+                          "nombre":  "Pin de la bandeja del baúl – MINI Cooper R55 / R56",
+                          "desc":  "Reemplaza el pin quebrado donde gira la bandeja del baúl.",
+                          "vehiculo":  "MINI Cooper R55 y R56 (2007–2013)",
+                          "detalle":  "Se reutiliza el hule del pin original.",
+                          "asa":  true,
+                          "codigo":  "CARRO-136",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  748974,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  1,
+                          "nombre":  "Tapa del espejo de la visera – MINI Cooper R56",
+                          "desc":  "Tapa de repuesto para el espejo de la visera (tapasol).",
+                          "vehiculo":  "MINI Cooper R56 (2007–2013)",
+                          "detalle":  "Para cuando la original se quiebra o se pierde.",
+                          "asa":  true,
+                          "codigo":  "CARRO-137",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  3072202,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "nombre":  "Tapas de acceso a la neblinera – MINI Cooper R55 a R60",
+                          "desc":  "Tapas redondas que van dentro del guardafango, por donde se llega a la neblinera.",
+                          "vehiculo":  "MINI Cooper R55, R56, R57, R58, R59 y Countryman R60 (2007–2013)",
+                          "detalle":  "Reemplazan las originales cuando se caen o se quiebran.",
+                          "asa":  true,
+                          "codigo":  "CARRO-138",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c4231946",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  6,
+                          "ext":  "jpg",
+                          "nombre":  "Aros de las neblineras delanteras – MINI Cooper (2007–2010)",
+                          "desc":  "Aros que rodean las neblineras del parachoques delantero, izquierdo y derecho.",
+                          "vehiculo":  "MINI Cooper R55, R56 y R57 (2007–2010), OEM 51112753661 y 51112753662",
+                          "detalle":  "Entran a presión con sus seguros. Para el parachoques anterior al rediseño de finales de 2010.",
+                          "asa":  true,
+                          "codigo":  "CARRO-139",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2010"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c1302664",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  5,
+                          "ext":  "jpg",
+                          "nombre":  "Tapa del gancho de remolque delantero – MINI Cooper S (2007–2010)",
+                          "desc":  "Tapa que cubre el agujero del gancho en el parachoques delantero.",
+                          "vehiculo":  "MINI Cooper S R56 (2007–2010)",
+                          "detalle":  "Se puede pintar del color del carro.",
+                          "asa":  true,
+                          "codigo":  "CARRO-140",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2010"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c3321571",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Tapa del gancho trasero para kit JCW – MINI Cooper R56 a R59",
+                          "desc":  "Tapa del parachoques trasero que cubre el agujero del gancho de remolque.",
+                          "vehiculo":  "MINI Cooper R56, R57, R58 y R59 con kit aerodinámico JCW (2007–2013), OEM 51120413254",
+                          "detalle":  "Solo para el parachoques del kit aerodinámico John Cooper Works.",
+                          "asa":  true,
+                          "codigo":  "CARRO-141",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013",
+                                        "MINI|John Cooper Works|2008|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c4739529",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Rejilla de parlante de puerta con emblema – MINI Cooper R55 a R59",
+                          "desc":  "Reemplaza la rejilla del parlante de la puerta, que se quiebra fácil al subir y bajar del carro.",
+                          "vehiculo":  "MINI Cooper R55, R56, R57, R58 y R59 (2007–2013)",
+                          "detalle":  "El emblema va aparte, así que puede ser de otro color.",
+                          "asa":  true,
+                          "codigo":  "CARRO-142",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c4790829",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Rejilla de parlante de puerta reforzada – MINI Cooper R55 / R56",
+                          "desc":  "Cubierta reforzada para el parlante de 16 cm de la puerta delantera.",
+                          "vehiculo":  "MINI Cooper R55 y R56 (2007–2013), OEM 51412753066",
+                          "detalle":  "La misma pieza sirve para los dos lados.",
+                          "asa":  true,
+                          "codigo":  "CARRO-143",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  2486638,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "nombre":  "Cubiertas de las bases del portaequipaje – MINI Cooper R55 / R56",
+                          "desc":  "Juego de 4 tapas de repuesto para las bases del portaequipaje de techo.",
+                          "vehiculo":  "MINI Cooper R55 y R56 con portaequipaje de techo (2007–2013)",
+                          "detalle":  "Se fijan con cinta doble cara 3M.",
+                          "asa":  true,
+                          "codigo":  "CARRO-144",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c4115929",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Base del espejo lateral – MINI Cooper R56",
+                          "desc":  "Pieza de montaje que une el espejo lateral con la puerta.",
+                          "vehiculo":  "MINI Cooper R56 (2007–2013)",
+                          "detalle":  "Para cuando la base original se quiebra por un golpe.",
+                          "asa":  true,
+                          "codigo":  "CARRO-145",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c985056",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Capuchón del botón para abrir el baúl – MINI Cooper R56",
+                          "desc":  "Repuesto para el interruptor que abre la compuerta trasera.",
+                          "vehiculo":  "MINI Cooper R56 (2007–2013)",
+                          "detalle":  "Es la pieza pequeña que presiona el interruptor por dentro de la manija.",
+                          "asa":  true,
+                          "codigo":  "CARRO-146",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  3612718,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "nombre":  "Botón del volante – MINI Cooper R56",
+                          "desc":  "Repuesto para el botón quebrado o perdido del volante.",
+                          "vehiculo":  "MINI Cooper R56 (2007–2013)",
+                          "detalle":  "Mándanos una foto de tu volante para confirmar cuál es.",
+                          "asa":  true,
+                          "codigo":  "CARRO-147",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  2597650,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "nombre":  "Sujetador de la alfombra – MINI Cooper R56",
+                          "desc":  "Se enrosca en el agujero original y mantiene la alfombra en su lugar.",
+                          "vehiculo":  "MINI Cooper R56 (2007–2013)",
+                          "detalle":  "Se le pone cinta doble cara o velcro en la parte plana.",
+                          "asa":  true,
+                          "codigo":  "CARRO-148",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  3140669,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  5,
+                          "nombre":  "Tapas de válvula de llanta – MINI Cooper",
+                          "desc":  "Juego de 4 tapas con el logo de MINI para las válvulas de las llantas.",
+                          "vehiculo":  "MINI Cooper R56 (2007–2013) y demás modelos",
+                          "detalle":  "Sirven en cualquier válvula estándar.",
+                          "asa":  true,
+                          "codigo":  "CARRO-149",
+                          "autos":  [
+                                        "MINI|Cooper R56|2007|2013",
+                                        "MINI|Cooper R53|2002|2006"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c3850877",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  7,
+                          "ext":  "jpg",
+                          "nombre":  "Caja de aire para filtro cónico – MINI Cooper S R53",
+                          "desc":  "Caja de admisión parecida a la John Cooper Works, para montar un filtro cónico.",
+                          "vehiculo":  "MINI Cooper S R53 (2002–2006)",
+                          "detalle":  "Para filtro con boca de 3.5\" (89 mm). El filtro no va incluido.",
+                          "asa":  true,
+                          "codigo":  "CARRO-150",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c5008202",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  7,
+                          "ext":  "jpg",
+                          "nombre":  "Caja de aire con toma trasera estilo JCW – MINI Cooper S R53",
+                          "desc":  "Toma aire fresco de la base del parabrisas y deja oír más el supercargador.",
+                          "vehiculo":  "MINI Cooper S R53 (2002–2006), también John Cooper Works",
+                          "detalle":  "Para el filtro PRORAM CC120-70, que no va incluido.",
+                          "asa":  true,
+                          "codigo":  "CARRO-151",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006",
+                                        "MINI|John Cooper Works|2002|2006"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c3850947",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Tubo de admisión fría – MINI Cooper S R53",
+                          "desc":  "Tubo más ancho y sin resonador, para llevar aire frío a la caja del filtro.",
+                          "vehiculo":  "MINI Cooper S R52 y R53 (2002–2006)",
+                          "detalle":  "Se puede usar con la tapa original del frente.",
+                          "asa":  true,
+                          "codigo":  "CARRO-152",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006",
+                                        "MINI|Cooper R52 convertible|2005|2008"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c482487",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  6,
+                          "ext":  "jpg",
+                          "nombre":  "Adaptador de filtro cónico para la caja original – MINI Cooper S R53",
+                          "desc":  "Monta un filtro cónico escondido dentro de la caja de aire original, parecido a la admisión John Cooper Works.",
+                          "vehiculo":  "MINI Cooper S R53 (2002–2006)",
+                          "detalle":  "Se oye más el supercargador. El filtro no va incluido.",
+                          "asa":  true,
+                          "codigo":  "CARRO-153",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c3030198",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Ductos para enfriar los frenos – MINI Cooper S R53",
+                          "desc":  "Van en el lugar de las luces del bumper y llevan aire fresco a los frenos delanteros.",
+                          "vehiculo":  "MINI Cooper S R53 (2002–2006)",
+                          "detalle":  "Usan los puntos de montaje originales. La manguera no va incluida.",
+                          "asa":  true,
+                          "codigo":  "CARRO-155",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c4637991",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Toma de aire del capó más ancha – MINI Cooper S R53",
+                          "desc":  "Toma con la boca más grande para que entre más aire al intercooler.",
+                          "vehiculo":  "MINI Cooper S R53 (2002–2006)",
+                          "detalle":  "Se pega al capó y se asegura con tornillos por debajo. Se puede pintar.",
+                          "asa":  true,
+                          "codigo":  "CARRO-156",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c5137202",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Toma de aire junto al parabrisas – MINI Cooper S R53",
+                          "desc":  "Toma elevada que mete más aire a la caja del filtro estilo John Cooper Works.",
+                          "vehiculo":  "MINI Cooper S R53 (2002–2006)",
+                          "detalle":  "Se hace a partir de un escaneo 3D de la pieza original.",
+                          "asa":  true,
+                          "codigo":  "CARRO-157",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  1061746,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "nombre":  "Rejillas de aire junto al parabrisas – MINI Cooper R50 / R52 / R53",
+                          "desc":  "Rejillas de repuesto con diseño de panal para la base del parabrisas.",
+                          "vehiculo":  "MINI Cooper R50, R52 y R53 (2002–2006)",
+                          "detalle":  "Probadas en un MINI 2003. Se hacen en ASA, que aguanta el sol.",
+                          "asa":  true,
+                          "codigo":  "CARRO-158",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006",
+                                        "MINI|Cooper R52 convertible|2005|2008"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c3827422",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Extensión del alerón JCW – MINI Cooper S R53 (2004–2006)",
+                          "desc":  "Alarga el alerón trasero John Cooper Works. Se monta por debajo.",
+                          "vehiculo":  "MINI Cooper S John Cooper Works (2004–2006)",
+                          "detalle":  "Se hace por partes que se unen, se lijan y se pintan.",
+                          "asa":  true,
+                          "codigo":  "CARRO-159",
+                          "autos":  [
+                                        "MINI|Cooper R53|2004|2006",
+                                        "MINI|John Cooper Works|2004|2006"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c4835229",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  5,
+                          "ext":  "jpg",
+                          "nombre":  "Alerón trasero intermedio – MINI Cooper S R53",
+                          "desc":  "Alerón que va en la compuerta, debajo del vidrio trasero, y sigue las líneas del carro.",
+                          "vehiculo":  "MINI Cooper S R53 (2002–2006)",
+                          "detalle":  "Se prueba sobre el carro antes de lijarlo y pintarlo.",
+                          "asa":  true,
+                          "codigo":  "CARRO-160",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c2273416",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  8,
+                          "ext":  "jpg",
+                          "nombre":  "Tapas aerodinámicas para rines de 17\" – MINI Cooper S R53",
+                          "desc":  "Discos estilo turbofan, como los de los carros de pista.",
+                          "vehiculo":  "MINI Cooper S R53 (2002–2006), rin original R85 S-Spoke de 17\"",
+                          "detalle":  "Solo para los rines originales de 17 pulgadas modelo R85.",
+                          "asa":  true,
+                          "codigo":  "CARRO-161",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c1508203",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Molduras laterales Supercharged – MINI Cooper S R53",
+                          "desc":  "Molduras para los direccionales laterales con malla de panal y la palabra Supercharged.",
+                          "vehiculo":  "MINI Cooper S R53 (2002–2006)",
+                          "detalle":  "Hechas a partir de un escaneo 3D de las originales. Van por par.",
+                          "asa":  true,
+                          "codigo":  "CARRO-162",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c1503605",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  1,
+                          "ext":  "jpg",
+                          "nombre":  "Molduras laterales con malla de panal – MINI Cooper S R53",
+                          "desc":  "Molduras para los direccionales laterales con malla de panal, sin letras.",
+                          "vehiculo":  "MINI Cooper S R53 (2002–2006)",
+                          "detalle":  "Hechas a partir de un escaneo 3D de las originales. Van por par.",
+                          "asa":  true,
+                          "codigo":  "CARRO-163",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  214696,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "nombre":  "Molduras laterales con logo Hellcat – MINI Cooper S R53",
+                          "desc":  "Molduras para los direccionales laterales con el gato de Hellcat al centro.",
+                          "vehiculo":  "MINI Cooper S R53 (2002–2006)",
+                          "detalle":  "También se pueden hacer con otro logo. Van por par.",
+                          "asa":  true,
+                          "codigo":  "CARRO-164",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  1780267,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  5,
+                          "nombre":  "Jaladeras de puerta estilo competencia – MINI Cooper R50 / R52 / R53",
+                          "desc":  "Jaladeras interiores con cinta de tela, como las de los carros de pista.",
+                          "vehiculo":  "MINI Cooper R50, R52 y R53 (2002–2006)",
+                          "detalle":  "Las tapas entran a presión, sin tornillo a la vista. Se puede volver a poner la original.",
+                          "asa":  true,
+                          "codigo":  "CARRO-165",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006",
+                                        "MINI|Cooper R52 convertible|2005|2008"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  1654560,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "nombre":  "Perilla de la palanca de cambios – MINI Cooper R50 / R52 / R53",
+                          "desc":  "Perilla estilo competencia que entra directo en la palanca original.",
+                          "vehiculo":  "MINI Cooper R50, R52 y R53 (2002–2006)",
+                          "detalle":  "Sin adaptadores ni modificaciones. Se hace en el color que quieras.",
+                          "asa":  true,
+                          "codigo":  "CARRO-166",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006",
+                                        "MINI|Cooper R52 convertible|2005|2008"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  2480769,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  1,
+                          "nombre":  "Perilla larga de la palanca de cambios – MINI Cooper R50 / R52 / R53",
+                          "desc":  "Versión larga de la perilla estilo competencia, para tener más agarre.",
+                          "vehiculo":  "MINI Cooper R50, R52 y R53 (2002–2006)",
+                          "detalle":  "Entra directo en la palanca original, sin adaptadores.",
+                          "asa":  true,
+                          "codigo":  "CARRO-167",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006",
+                                        "MINI|Cooper R52 convertible|2005|2008"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  3107437,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "nombre":  "Tapas para el hueco del asiento trasero – MINI Cooper S R53",
+                          "desc":  "Cubren los huecos que quedan al quitar el asiento trasero.",
+                          "vehiculo":  "MINI Cooper R50 y R53 (2002–2006)",
+                          "detalle":  "Hay una versión con gancho.",
+                          "asa":  true,
+                          "codigo":  "CARRO-168",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c807554",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  7,
+                          "ext":  "jpg",
+                          "nombre":  "Soporte de extintor para el baúl – MINI Cooper R50 / R53",
+                          "desc":  "Sujeta el extintor en el baúl usando el gancho de metal que ya trae el carro.",
+                          "vehiculo":  "MINI Cooper R50 y R53 (2002–2006)",
+                          "detalle":  "Para extintor de 95 mm de diámetro, se ajusta a otras medidas. El extintor no va incluido.",
+                          "asa":  true,
+                          "codigo":  "CARRO-169",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c3286439",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Marco para radio de pantalla doble DIN – MINI Cooper R50 / R52 / R53",
+                          "desc":  "Marco para instalar un radio de pantalla doble DIN en el tablero.",
+                          "vehiculo":  "MINI Cooper R50, R52 y R53 (2002–2006)",
+                          "detalle":  "Hecho para radios Sony XAV. Hay que modificar parte del tablero.",
+                          "asa":  true,
+                          "codigo":  "CARRO-170",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006",
+                                        "MINI|Cooper R52 convertible|2005|2008"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  1510043,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  5,
+                          "nombre":  "Punta de la moldura del techo – MINI Cooper R50 / R53",
+                          "desc":  "Reemplaza la punta delantera de la moldura del techo, que se suelta o se quiebra con los años.",
+                          "vehiculo":  "MINI Cooper R50 y R53 (2002–2006), OEM 51137112079 y 51137112080",
+                          "detalle":  "Se hace para el lado izquierdo, el derecho o los dos.",
+                          "asa":  true,
+                          "codigo":  "CARRO-171",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  1316926,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "nombre":  "Manija de la guantera – MINI Cooper R50 / R52 / R53",
+                          "desc":  "Manija reforzada. La original solo se vende con la guantera completa.",
+                          "vehiculo":  "MINI Cooper R50, R52 y R53 (2002–2006)",
+                          "detalle":  "Entra en la guantera original sin modificarla.",
+                          "asa":  true,
+                          "codigo":  "CARRO-172",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006",
+                                        "MINI|Cooper R52 convertible|2005|2008"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  1213178,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  1,
+                          "nombre":  "Aro del seguro de la puerta – MINI Cooper R50 / R52 / R53",
+                          "desc":  "Pieza que rodea el seguro en el panel de la puerta.",
+                          "vehiculo":  "MINI Cooper R50, R52 y R53 (2002–2006)",
+                          "detalle":  "Se puede hacer en otro color.",
+                          "asa":  true,
+                          "codigo":  "CARRO-173",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006",
+                                        "MINI|Cooper R52 convertible|2005|2008"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  1316147,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "nombre":  "Clip de la moldura del tablero – MINI Cooper R50 / R52 / R53",
+                          "desc":  "Clip que recibe el tornillo de la moldura del tablero.",
+                          "vehiculo":  "MINI Cooper R50, R52 y R53 (2002–2006), OEM 07131472727",
+                          "detalle":  "Dinos cuántos necesitas.",
+                          "asa":  true,
+                          "codigo":  "CARRO-174",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006",
+                                        "MINI|Cooper R52 convertible|2005|2008"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  2754682,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  5,
+                          "nombre":  "Tapas laterales de la consola central – MINI Cooper R50 / R52 / R53",
+                          "desc":  "Reemplazan los tubos a los lados de la consola y dejan más espacio para las piernas.",
+                          "vehiculo":  "MINI Cooper R50, R52 y R53 (2002–2006)",
+                          "detalle":  "Usan los mismos tornillos originales.",
+                          "asa":  true,
+                          "codigo":  "CARRO-175",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006",
+                                        "MINI|Cooper R52 convertible|2005|2008"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c1831273",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Perilla de volumen del radio – MINI Cooper R52 / R53",
+                          "desc":  "Perilla de repuesto para cuando la original se quiebra o se pierde.",
+                          "vehiculo":  "MINI Cooper S R52 y R53, radio original (probada en un 2006)",
+                          "detalle":  "Entra a presión en el radio original.",
+                          "asa":  true,
+                          "codigo":  "CARRO-176",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006",
+                                        "MINI|Cooper R52 convertible|2005|2008"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c2270111",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Tapa de la tuerca del limpiaparabrisas – MINI Cooper R50 / R52 / R53",
+                          "desc":  "Cubre la tuerca del brazo del limpiaparabrisas.",
+                          "vehiculo":  "MINI Cooper R50 y R53 (2002–2006) y R52 (2005–2008)",
+                          "detalle":  "Se hace en ASA, que aguanta el sol y la lluvia.",
+                          "asa":  true,
+                          "codigo":  "CARRO-177",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006",
+                                        "MINI|Cooper R52 convertible|2005|2008"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c3983127",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Tapa y aro del parlante de agudos de la puerta – MINI Cooper R50 / R52 / R53",
+                          "desc":  "Rejilla y aro de repuesto para el parlante pequeño de la puerta.",
+                          "vehiculo":  "MINI Cooper R50, R52 y R53 (2002–2006)",
+                          "detalle":  "Se hace para el lado izquierdo, el derecho o los dos.",
+                          "asa":  true,
+                          "codigo":  "CARRO-178",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006",
+                                        "MINI|Cooper R52 convertible|2005|2008"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c3081267",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Engranaje del techo corredizo – MINI Cooper R50 / R53",
+                          "desc":  "Engranaje del motor del techo corredizo, para cuando el original se gasta.",
+                          "vehiculo":  "MINI Cooper R50 y R53 (2005)",
+                          "detalle":  "Confirmamos la medida con tu pieza antes de imprimir.",
+                          "asa":  true,
+                          "codigo":  "CARRO-179",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c816554",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Patines de la cortina del techo – MINI Cooper R50 / R53",
+                          "desc":  "Patines donde corre la cortina del techo de vidrio.",
+                          "vehiculo":  "MINI Cooper R50 y R53 (2002–2006), OEM 54107039727",
+                          "detalle":  "Para cuando la cortina se traba o se suelta.",
+                          "asa":  true,
+                          "codigo":  "CARRO-180",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  2645977,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "nombre":  "Bujes del varillaje de cambios de 6 velocidades – MINI Cooper S R53",
+                          "desc":  "Quitan el juego de la palanca cuando se gastan las piezas originales.",
+                          "vehiculo":  "MINI Cooper S R52 y R53 (2002–2006), caja manual de 6 velocidades",
+                          "detalle":  "Se hacen en nylon.",
+                          "asa":  false,
+                          "codigo":  "CARRO-181",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006",
+                                        "MINI|Cooper R52 convertible|2005|2008"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c3033252",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  1,
+                          "ext":  "jpg",
+                          "nombre":  "Cubierta del intercooler – MINI Cooper S R53",
+                          "desc":  "Cubierta rediseñada que va sobre el intercooler.",
+                          "vehiculo":  "MINI Cooper S R53 (2002–2006)",
+                          "detalle":  "Confirmamos la medida con tu carro antes de imprimir.",
+                          "asa":  true,
+                          "codigo":  "CARRO-182",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  1187725,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "nombre":  "Emblemas de la tapa del motor – MINI Cooper S R53",
+                          "desc":  "Emblemas de repuesto para la tapa de válvulas, MINI o Cooper S.",
+                          "vehiculo":  "MINI Cooper R50, R52 y R53 (2002–2006), motor 1.6 de gasolina",
+                          "detalle":  "Se hacen en dos colores.",
+                          "asa":  true,
+                          "codigo":  "CARRO-183",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006",
+                                        "MINI|Cooper R52 convertible|2005|2008"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  1195267,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "nombre":  "Emblemas para el centro del rin – MINI Cooper R50 / R52 / R53",
+                          "desc":  "Emblemas con el logo de MINI para el centro de los rines.",
+                          "vehiculo":  "MINI Cooper R50, R52 y R53 (2002–2006)",
+                          "detalle":  "Se pegan sobre la tapa original con cinta 3M. Van 4 por juego.",
+                          "asa":  true,
+                          "codigo":  "CARRO-184",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006",
+                                        "MINI|Cooper R52 convertible|2005|2008"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  2324406,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "nombre":  "Tapón del amortiguador – MINI Cooper R50 / R53",
+                          "desc":  "Tapa de repuesto para la torre del amortiguador.",
+                          "vehiculo":  "MINI Cooper R50 y R53 (2002–2006)",
+                          "detalle":  "Confirmamos la medida con tu carro antes de imprimir.",
+                          "asa":  true,
+                          "codigo":  "CARRO-185",
+                          "autos":  [
+                                        "MINI|Cooper R53|2002|2006"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c3500411",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  6,
+                          "ext":  "jpg",
+                          "nombre":  "Piezas del mecanismo del techo – MINI Cooper R52 convertible",
+                          "desc":  "Pieza plástica y deslizadores del mecanismo del techo.",
+                          "vehiculo":  "MINI Cooper R52 convertible (2005–2008), kit OEM 54347174761",
+                          "detalle":  "Se hace para el lado izquierdo, el derecho o los dos.",
+                          "asa":  true,
+                          "codigo":  "CARRO-186",
+                          "autos":  [
+                                        "MINI|Cooper R52 convertible|2005|2008"
+                                    ],
+                          "temporal":  "mini"
+                      },
+                      {
+                          "id":  2511145,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "nombre":  "Palanca del seguro del techo – MINI Cooper R52 convertible",
+                          "desc":  "Reemplaza la palanca de plástico que se quiebra dentro del seguro del techo de lona.",
+                          "vehiculo":  "MINI Cooper R52 convertible (2005–2008)",
+                          "detalle":  "Así no hay que comprar el seguro completo. Se arma con tornillos M4.",
+                          "asa":  true,
+                          "codigo":  "CARRO-187",
+                          "autos":  [
+                                        "MINI|Cooper R52 convertible|2005|2008"
+                                    ],
+                          "temporal":  "mini"
                       }
                   ],
     "destacadas":  [
@@ -3435,7 +4581,7 @@
                    ],
     "ultimoCodigo":  {
                          "CAM":  8,
-                         "CARRO":  115,
+                         "CARRO":  189,
                          "COC":  13,
                          "GAME":  17,
                          "HOG":  10,
