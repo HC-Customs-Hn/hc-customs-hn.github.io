@@ -48,7 +48,7 @@ function Escribir-Textos($dir, $p, $fuente, $original, $extraTags) {
     $partes += @('', '🧪 Material a elegir:',
       '• ASA: el mejor para afuera, aguanta sol, lluvia y golpes. En el color que quieras.',
       '• ASA-CF (con fibra de carbono): más rígido, con acabado mate que disimula las capas. En negro.',
-      '• PAHT-CF (nailon con fibra de carbono): el más fuerte y el que más calor aguanta, para piezas cerca del motor. En negro.')
+      '• PAHT-CF (nailon con fibra de carbono): el más fuerte y el que más calor aguanta, para piezas cerca del motor. En negro, por encargo.')
   }
   $partes += @('', $(if ($p.asa) { '🎨 En ASA, color a tu elección' } else { '🎨 Color a tu elección' }), '📲 Pedidos por WhatsApp: 8797-3798', '🌐 hccustomshn.com', '', $tags)
   [IO.File]::WriteAllText((Join-Path $dir 'instagram.txt'), ($partes -join "`r`n"), $Utf8)
