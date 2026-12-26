@@ -10,9 +10,9 @@ const larga = f => +f.slice(8) + ' de ' + MES[f.slice(5, 7) - 1] + ' de ' + f.sl
 const may = s => s[0].toUpperCase() + s.slice(1);
 const raro = /ni idea/i, claro = s => raro.test(s) ? 'Venta sin detalle' : may(s.replace(/\?+$/, '').trim() || 'Sin detalle');
 
-function hoja() {
-  const c = document.createElement('canvas'); c.width = W * ESC; c.height = H * ESC;
-  const g = c.getContext('2d'); g.scale(ESC, ESC); g.fillStyle = '#fff'; g.fillRect(0, 0, W, H); return [c, g];
+function hoja(e = ESC) {
+  const c = document.createElement('canvas'); c.width = W * e; c.height = H * e;
+  const g = c.getContext('2d'); g.scale(e, e); g.fillStyle = '#fff'; g.fillRect(0, 0, W, H); return [c, g];
 }
 const letra = (g, p, z) => { g.font = `${p} ${z}px ${F}`; };
 function t(g, s, x, y, {p = 400, z = 22, c = C.ink, a = 'left', w = 0} = {}) {
@@ -37,11 +37,11 @@ async function preparar() {
   await Promise.all([400, 600, 700, 800].map(p => document.fonts.load(`${p} 20px Archivo`).catch(() => 0)));
   imgs ??= {logo: await foto(FOTOS.logo), piezas: await Promise.all(FOTOS.piezas.map(async ([n, s]) => [n, await foto(s)]))};
 }
-function cabeza(g, o, rango, alto) {
+function cabeza(g, o, rango, alto, que = 'Reporte del negocio') {
   g.fillStyle = '#0b0b0b'; g.fillRect(0, 0, W, alto);
   const l = alto * .5; g.drawImage(imgs.logo, M, (alto - l) / 2, l * imgs.logo.width / imgs.logo.height, l);
   const x = M + l + 26, m = alto / 2;
-  t(g, 'HC Customs', x, m - 4, {p: 800, z: alto > 150 ? 46 : 34, c: '#fff'}); t(g, 'Reporte del negocio', x, m + 34, {z: 24, c: '#c9c9c3'});
+  t(g, 'HC Customs', x, m - 4, {p: 800, z: alto > 150 ? 46 : 34, c: '#fff'}); t(g, que, x, m + 34, {z: 24, c: '#c9c9c3'});
   if (o.para) t(g, 'Para ' + o.para, W - M, m - 4, {p: 700, z: 32, c: '#fff', a: 'right', w: 520});
   t(g, rango, W - M, m + 34, {z: 22, c: '#c9c9c3', a: 'right'});
 }
@@ -110,18 +110,34 @@ async function paginas(filas, cuenta, o, hoy) {
   const alto = 190, libre = H - 84 - alto - B.reduce((s, b) => s + b[0], 0), gap = Math.max(14, Math.min(58, libre / (B.length + .4)));
   let y = alto + gap; for (const [h, d] of B) { d(y); y += h + gap; }
 
-  const extra = [], N = 40; // hojas con la lista
-  if (o.lista) for (let k = 0; k < ok.length; k += N) {
-    const [c2, q] = hoja(); let yy = 200; const xE = W - M - 170, xc = M + 110;
-    [['Fecha', M, 'left'], ['Concepto', xc, 'left'], ['Entró', xE, 'right'], ['Salió', W - M, 'right']].forEach(([s, x, a]) => t(q, s, x, yy, {p: 700, z: 21, a})); raya(q, M, yy + 12, CW, 2, C.ink);
-    ok.slice(k, k + N).forEach(r => { yy += 33; const e = r.tipo === 'entrada';
-      t(q, +r.fecha.slice(8) + ' ' + MES[r.fecha.slice(5, 7) - 1].slice(0, 3), M, yy + 4, {z: 19, c: C.mut}); t(q, claro(r.concepto) + (o.nombres && e && r.persona && !raro.test(r.persona) ? ', ' + r.persona : ''), xc, yy + 4, {z: 20, w: xE - xc - 130});
-      t(q, L(r.monto), e ? xE : W - M, yy + 4, {z: 20, a: 'right', p: 600, c: e ? C.in : C.ink}); raya(q, M, yy + 13, CW); });
-    if (k + N >= ok.length) { yy += 38; t(q, 'Total', xc, yy, {p: 700, z: 22}); t(q, L(E), xE, yy, {p: 700, z: 22, a: 'right', c: C.in}); t(q, L(S), W - M, yy, {p: 700, z: 22, a: 'right'}); }
-    extra.push([c2, q]);
+  // Hojas con los movimientos: los del periodo, o el estado de cuenta con todo desde el primer día y su saldo
+  const extra = [], ec = o.lista === 'todo', mov = ec ? todas.slice().sort((a, b) => a.fecha.localeCompare(b.fecha) || (a.creado || 0) - (b.creado || 0)) : o.lista ? ok : [];
+  const de1 = f => f.length ? 'Del ' + larga(f[0].fecha) + ' a hoy' : rango, tot = (a, q) => suma(a.filter(r => r.tipo === q)), signo = n => (n < -.5 ? '−' : '') + L(n);
+  const pag = [[]], ALTO = 34, TOPE = 39; let saldo = 0, mesA = '', van = 0;
+  for (const r of mov) {
+    const m = r.fecha.slice(0, 7), nuevo = ec && m !== mesA;
+    if (van + (nuevo ? 3 : 1) > TOPE) { pag.push([]); van = 0; } // un mes nunca empieza solo al pie de la hoja
+    if (nuevo) { pag.at(-1).push({mes: m}); van += 1.6; mesA = m; }
+    saldo += r.tipo === 'entrada' ? r.monto : -r.monto; pag.at(-1).push({r, saldo}); van++;
   }
+  if (van + (ec ? 2.5 : 1.3) > TOPE) { const u = pag.at(-1); let n = 3; while (n < u.length - 1 && u.at(-n - 1).mes) n++; pag.push(u.splice(-n)); } // el total no queda solo en una hoja
+  if (mov.length) pag.forEach((items, k) => {
+    const [c2, q] = hoja(pag.length > 8 ? 1.1 : ESC), xS = W - M, xE = ec ? xS - 330 : xS - 170, xO = ec ? xS - 165 : xS, xc = M + 100; let yy = 196;
+    [['Fecha', M, 'left'], ['Concepto', xc, 'left'], ['Entró', xE, 'right'], ['Salió', xO, 'right'], ...(ec ? [['Saldo', xS, 'right']] : [])].forEach(([s, x, a]) => t(q, s, x, yy, {p: 700, z: 21, a})); raya(q, M, yy + 12, CW, 2, C.ink); yy += 8;
+    for (const {mes, r, saldo: s} of items) {
+      if (mes) { const g = mov.filter(x => x.fecha.startsWith(mes)); yy += ALTO * 1.6; t(q, may(MES[mes.slice(5) - 1]) + ' ' + mes.slice(0, 4), M, yy + 2, {p: 700, z: 23}); t(q, `Entró ${L(tot(g, 'entrada'))}, salió ${L(tot(g, 'salida'))}`, xS, yy + 2, {z: 19, c: C.mut, a: 'right'}); raya(q, M, yy + 13, CW, 1, C.ink); continue; }
+      yy += ALTO; const e = r.tipo === 'entrada';
+      t(q, +r.fecha.slice(8) + ' ' + MES[r.fecha.slice(5, 7) - 1].slice(0, 3), M, yy + 4, {z: 19, c: C.mut}); t(q, claro(r.concepto) + (o.nombres && e && r.persona && !raro.test(r.persona) ? ', ' + r.persona : ''), xc, yy + 4, {z: 20, w: xE - xc - 120});
+      t(q, L(r.monto), e ? xE : xO, yy + 4, {z: 20, a: 'right', p: 600, c: e ? C.in : C.ink}); if (ec) t(q, signo(s), xS, yy + 4, {z: 20, a: 'right', c: C.mut}); raya(q, M, yy + 13, CW);
+    }
+    if (k === pag.length - 1) {
+      yy += 42; t(q, 'Total', xc, yy, {p: 700, z: 22}); t(q, L(tot(mov, 'entrada')), xE, yy, {p: 700, z: 22, a: 'right', c: C.in}); t(q, L(tot(mov, 'salida')), xO, yy, {p: 700, z: 22, a: 'right'});
+      if (ec) { t(q, signo(saldo), xS, yy, {p: 700, z: 22, a: 'right'}); t(q, 'Saldo: todo lo que entró menos todo lo que salió hasta ese día.' + (saldo < 0 ? ' Con el signo menos, es lo que falta por recuperar.' : ''), M, yy + 40, {z: 19, c: C.mut}); }
+    }
+    extra.push([c2, q]);
+  });
   const de = 1 + extra.length; cabeza(g, o, rango, alto); pie(g, hoy, 1, de);
-  extra.forEach(([, q], i) => { cabeza(q, o, rango, 130); pie(q, hoy, i + 2, de); });
+  extra.forEach(([, q], i) => { cabeza(q, o, ec ? de1(mov) : rango, 130, ec ? 'Estado de cuenta' : 'Movimientos'); pie(q, hoy, i + 2, de); });
   c.dataset.texto = `Reporte de HC Customs. ${rango}. Cobrado ${L(T)} en ${trab.length} pagos. ${nums.map(n => n[0] + ' ' + L(n[1])).join('. ')}.`;
   c.dataset.sobra = Math.round(libre);
   return [c, ...extra.map(x => x[0])];

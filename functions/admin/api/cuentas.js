@@ -50,7 +50,7 @@ export async function onRequestPut({ request, env, data }) {
     .bind(JSON.stringify([...filas.values()]), ahora));
   const r = b.reporte;
   if (r && typeof r === "object") pasos.push(env.DB.prepare("INSERT INTO opciones (clave, datos, actualizado) VALUES ('reporte', ?1, ?2) ON CONFLICT (clave) DO UPDATE SET datos = ?1, actualizado = ?2")
-    .bind(JSON.stringify({ para: texto(r.para, 40), mensaje: texto(r.mensaje, 220), nota: texto(r.nota, 140), meta: texto(r.meta, 110), fotos: r.fotos !== false, cobrar: r.cobrar !== false, lista: r.lista === true, nombres: r.nombres === true }), ahora));
+    .bind(JSON.stringify({ para: texto(r.para, 40), mensaje: texto(r.mensaje, 220), nota: texto(r.nota, 140), meta: texto(r.meta, 110), fotos: r.fotos !== false, cobrar: r.cobrar !== false, lista: ["periodo", "todo"].includes(r.lista) ? r.lista : "", nombres: r.nombres === true }), ahora));
   const hechos = pasos.length ? await env.DB.batch(pasos) : [];
   return responder({ ok: true, malos, guardados: filas.size ? hechos[0].meta?.changes ?? filas.size : 0 });
 }

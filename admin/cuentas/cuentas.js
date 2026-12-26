@@ -219,7 +219,7 @@ $('archivo').onchange = async () => {
 };
 
 /* ---- reporte ---- */
-const REP = {per: '', para: '', mensaje: 'Así va el negocio.', nota: '', meta: '', fotos: true, cobrar: true, lista: false, nombres: false};
+const REP = {per: '', para: '', mensaje: 'Así va el negocio.', nota: '', meta: '', fotos: true, cobrar: true, lista: '', nombres: false};
 const RC = {per: 'rPer', para: 'rPara', mensaje: 'rMsg', meta: 'rMeta', nota: 'rNota', fotos: 'rFotos', cobrar: 'rCobrar', lista: 'rLista', nombres: 'rNom'};
 let rep = {...REP}, hojas = [], rTurno = 0, rReloj = null, rLeido = false;
 const poner = () => { for (const k in RC) { const e = $(RC[k]); if (e.type === 'checkbox') e.checked = rep[k]; else e.value = rep[k]; } $('rNomW').hidden = !rep.lista; };
@@ -229,7 +229,7 @@ async function dibujar() {
   try {
     const h = await Reporte.paginas(filas, cuenta, {...rep, para: rep.para.trim()}, hoy()); if (n !== rTurno) return;
     hojas = h; h.forEach(c => { c.setAttribute('role', 'img'); c.setAttribute('aria-label', c.dataset.texto || 'Lista de movimientos'); });
-    const p = $('rHojas'), s = p.scrollTop; p.replaceChildren(...h); p.scrollTop = s; $('rImg').disabled = $('rPdf').disabled = false; $('rEst').textContent = '';
+    const p = $('rHojas'), s = p.scrollTop; p.replaceChildren(...h); p.scrollTop = s; $('rImg').disabled = $('rPdf').disabled = false; $('rEst').textContent = h.length > 1 ? `Son ${h.length} hojas. El PDF las trae todas, la imagen solo la primera.` : '';
   } catch { if (n === rTurno) $('rEst').textContent = 'No se pudo armar el reporte. Cerralo y abrilo otra vez.'; }
 }
 function abrirRep() {
