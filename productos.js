@@ -4376,6 +4376,501 @@ window.HCC = {
                                         "MINI|Cooper R52 convertible|2005|2008"
                                     ],
                           "temporal":  "mini"
+                      },
+                      {
+                          "id":  "c1736663",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Bloqueo IMRC para el múltiple de admisión – Ford Mustang GT 5.0 (2018–2023)",
+                          "desc":  "Elimina el control de las mariposas del múltiple de admisión del motor Coyote.",
+                          "vehiculo":  "Ford Mustang GT 5.0 S550 (2018–2023)",
+                          "detalle":  "Juego para los dos lados. Es una modificación de performance: el carro necesita reprogramación (tune) después de instalarlo.",
+                          "asa":  true,
+                          "codigo":  "CARRO-190",
+                          "autos":  [
+                                        "Ford|Mustang S550|2018|2023"
+                                    ],
+                          "temporal":  "mustang"
+                      },
+                      {
+                          "id":  "c3562560",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Tubo de admisión para kit Roush 422086 – Ford Mustang GT 5.0 (2018–2021)",
+                          "desc":  "Une el filtro de aire con el múltiple en los carros que llevan el kit de aire frío Roush.",
+                          "vehiculo":  "Ford Mustang GT 5.0 S550 (2018–2021) con kit de aire frío Roush 422086",
+                          "detalle":  "Para reemplazar el tubo original perdido o quebrado. El filtro y las abrazaderas no van incluidos.",
+                          "asa":  true,
+                          "codigo":  "CARRO-191",
+                          "autos":  [
+                                        "Ford|Mustang S550|2018|2021"
+                                    ],
+                          "temporal":  "mustang"
+                      },
+                      {
+                          "id":  "c4166025",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Adaptador del sensor MAF para filtro de alto flujo – Ford Mustang GT 5.0 (2011–2012)",
+                          "desc":  "Permite montar un filtro cónico de alto flujo y conservar el sensor MAF original.",
+                          "vehiculo":  "Ford Mustang GT 5.0 S197 (2011–2012)",
+                          "detalle":  "Se hace en material resistente al calor del motor. El filtro no va incluido.",
+                          "asa":  true,
+                          "codigo":  "CARRO-192",
+                          "autos":  [
+                                        "Ford|Mustang S197|2011|2012"
+                                    ],
+                          "temporal":  "mustang"
+                      },
+                      {
+                          "id":  "c2474033",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  5,
+                          "ext":  "jpg",
+                          "nombre":  "Salidas de aire para el capó – Ford Mustang GT 5.0 S550 (2018–2023)",
+                          "desc":  "Par de salidas elevadas con rejilla que sacan el aire caliente del motor.",
+                          "vehiculo":  "Ford Mustang GT 5.0 S550 (2018–2023)",
+                          "detalle":  "Modeladas sobre un Mustang GT escaneado en 3D. Hay que cortar el capó, así que conviene que las instale un profesional.",
+                          "asa":  true,
+                          "codigo":  "CARRO-193",
+                          "autos":  [
+                                        "Ford|Mustang S550|2018|2023"
+                                    ],
+                          "temporal":  "mustang"
+                      },
+                      {
+                          "id":  "c3981597",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Salida de aire para el capó estilo GT500 – Ford Mustang GT 5.0 S197 (2011–2014)",
+                          "desc":  "Salida de aire con rejilla, como la del Shelby GT500 2013.",
+                          "vehiculo":  "Ford Mustang GT 5.0 S197 (2011–2014)",
+                          "detalle":  "Se hace en material resistente al calor. Antes de imprimir confirmamos la medida con tu capó.",
+                          "asa":  true,
+                          "codigo":  "CARRO-194",
+                          "autos":  [
+                                        "Ford|Mustang S197|2011|2014"
+                                    ],
+                          "temporal":  "mustang"
+                      },
+                      {
+                          "id":  "c4215215",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Palanca de cambios tipo pistola – Ford Mustang GT S550 / S650 automático",
+                          "desc":  "Palanca con agarre de pistola que reemplaza la original sin modificar el carro.",
+                          "vehiculo":  "Ford Mustang GT 5.0 S550 y S650 automático (2015 en adelante)",
+                          "detalle":  "Solo para caja automática. Dinos el año y la versión para confirmar que le queda.",
+                          "asa":  true,
+                          "codigo":  "CARRO-195",
+                          "autos":  [
+                                        "Ford|Mustang S550|2015|2023",
+                                        "Ford|Mustang S650|2024|"
+                                    ],
+                          "temporal":  "mustang"
+                      },
+                      {
+                          "id":  "c1659253",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Splitter delantero – Ford Mustang GT S550 (2015–2023)",
+                          "desc":  "Labio plano bajo el bumper delantero, para un frente más bajo y agresivo.",
+                          "vehiculo":  "Ford Mustang GT 5.0 S550 (2015–2023)",
+                          "detalle":  "Pieza a tamaño real. Se hace por secciones que se unen y se pueden pintar.",
+                          "asa":  true,
+                          "codigo":  "CARRO-196",
+                          "autos":  [
+                                        "Ford|Mustang S550|2015|2023"
+                                    ],
+                          "temporal":  "mustang"
+                      },
+                      {
+                          "id":  "c1659259",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Aletas laterales para splitter estilo GT500 – Ford Mustang GT S550 (2015–2023)",
+                          "desc":  "Par de aletas que van en las esquinas del splitter delantero.",
+                          "vehiculo":  "Ford Mustang GT 5.0 S550 (2015–2023)",
+                          "detalle":  "Van a tamaño real, una por lado. Se pueden pintar.",
+                          "asa":  true,
+                          "codigo":  "CARRO-197",
+                          "autos":  [
+                                        "Ford|Mustang S550|2015|2023"
+                                    ],
+                          "temporal":  "mustang"
+                      },
+                      {
+                          "id":  "c2814206",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Difusores de techo – Ford Mustang GT S550 (2015–2023)",
+                          "desc":  "Par de aletas aerodinámicas para la orilla trasera del techo.",
+                          "vehiculo":  "Ford Mustang GT 5.0 S550 (2015–2023)",
+                          "detalle":  "Diseñadas sobre un Mustang escaneado en 3D para seguir la curva del techo. Incluye los dos lados.",
+                          "asa":  true,
+                          "codigo":  "CARRO-198",
+                          "autos":  [
+                                        "Ford|Mustang S550|2015|2023"
+                                    ],
+                          "temporal":  "mustang"
+                      },
+                      {
+                          "id":  "c3987904",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Persiana para el vidrio trasero – Ford Mustang GT Fastback (2015–2025)",
+                          "desc":  "Persiana estilo clásico para el vidrio trasero. Da sombra y cambia el perfil del carro.",
+                          "vehiculo":  "Ford Mustang GT 5.0 Fastback S550 y S650 (2015–2025)",
+                          "detalle":  "Se hace por secciones que se unen. Confirmamos la medida con tu carro antes de imprimir.",
+                          "asa":  true,
+                          "codigo":  "CARRO-199",
+                          "autos":  [
+                                        "Ford|Mustang S550|2015|2023",
+                                        "Ford|Mustang S650|2024|2025"
+                                    ],
+                          "temporal":  "mustang"
+                      },
+                      {
+                          "id":  "c4003151",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Kit widebody completo – Ford Mustang S550 (2015–2017)",
+                          "desc":  "Kit de carrocería ancha: bumpers, guardafangos, faldones, difusor y alerón.",
+                          "vehiculo":  "Ford Mustang S550 (2015–2017)",
+                          "detalle":  "Es un proyecto grande: se hace por secciones que se unen, se resanan y se pintan. También se puede pedir por partes.",
+                          "asa":  true,
+                          "codigo":  "CARRO-200",
+                          "autos":  [
+                                        "Ford|Mustang S550|2015|2017"
+                                    ],
+                          "temporal":  "mustang"
+                      },
+                      {
+                          "id":  "c3897317",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Alerón tipo cola de pato – Ford Mustang GT 5.0 S197 (2011–2014)",
+                          "desc":  "Alerón que sigue la línea del baúl y las esquinas traseras.",
+                          "vehiculo":  "Ford Mustang GT 5.0 S197 (2011–2014)",
+                          "detalle":  "Son tres piezas: una para el baúl y dos fijas a los lados. Se puede pintar del color del carro.",
+                          "asa":  true,
+                          "codigo":  "CARRO-201",
+                          "autos":  [
+                                        "Ford|Mustang S197|2011|2014"
+                                    ],
+                          "temporal":  "mustang"
+                      },
+                      {
+                          "id":  "c3856723",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Lip delantero – Ford Mustang GT 5.0 S197 (2011–2012)",
+                          "desc":  "Labio para el bumper delantero del GT V8.",
+                          "vehiculo":  "Ford Mustang GT 5.0 S197 (2011–2012)",
+                          "detalle":  "Diseñado sobre un carro escaneado en 3D. Se hace por secciones que se unen y se pintan.",
+                          "asa":  true,
+                          "codigo":  "CARRO-202",
+                          "autos":  [
+                                        "Ford|Mustang S197|2011|2012"
+                                    ],
+                          "temporal":  "mustang"
+                      },
+                      {
+                          "id":  "c3733780",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Tomas de aire laterales – Ford Mustang GT 5.0 S197 (2011–2014)",
+                          "desc":  "Par de tomas para el costado, delante de la llanta trasera.",
+                          "vehiculo":  "Ford Mustang GT 5.0 S197 (2011–2014)",
+                          "detalle":  "Diseñadas sobre un carro escaneado en 3D. Se pueden pintar o dejar en negro.",
+                          "asa":  true,
+                          "codigo":  "CARRO-203",
+                          "autos":  [
+                                        "Ford|Mustang S197|2011|2014"
+                                    ],
+                          "temporal":  "mustang"
+                      },
+                      {
+                          "id":  "c4066325",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Persianas para la ventana lateral trasera – Ford Mustang GT 5.0 S197 (2011–2014)",
+                          "desc":  "Par de persianas para la ventana pequeña de atrás.",
+                          "vehiculo":  "Ford Mustang GT 5.0 S197 (2011–2014)",
+                          "detalle":  "Diseño ya probado en el carro. Se hacen para el lado izquierdo y el derecho.",
+                          "asa":  true,
+                          "codigo":  "CARRO-204",
+                          "autos":  [
+                                        "Ford|Mustang S197|2011|2014"
+                                    ],
+                          "temporal":  "mustang"
+                      },
+                      {
+                          "id":  "c3986402",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Tomas para la ventana lateral estilo Cervini – Ford Mustang GT 5.0 S197 (2011–2014)",
+                          "desc":  "Par de tomas con rejilla que van sobre la ventana pequeña de atrás.",
+                          "vehiculo":  "Ford Mustang GT 5.0 S197 (2011–2014)",
+                          "detalle":  "Confirmamos la medida con tu carro antes de imprimir. Se pueden pintar.",
+                          "asa":  true,
+                          "codigo":  "CARRO-205",
+                          "autos":  [
+                                        "Ford|Mustang S197|2011|2014"
+                                    ],
+                          "temporal":  "mustang"
+                      },
+                      {
+                          "id":  "c1405703",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Persiana para el vidrio trasero – Ford Mustang GT 5.0 S197 (2011–2014)",
+                          "desc":  "Persiana estilo clásico para el vidrio trasero.",
+                          "vehiculo":  "Ford Mustang GT 5.0 S197 (2011–2014)",
+                          "detalle":  "Se hace por secciones que se unen. Confirmamos la medida con tu carro antes de imprimir.",
+                          "asa":  true,
+                          "codigo":  "CARRO-206",
+                          "autos":  [
+                                        "Ford|Mustang S197|2011|2014"
+                                    ],
+                          "temporal":  "mustang"
+                      },
+                      {
+                          "id":  77252,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "nombre":  "Soporte del sensor de parqueo – Ford Mustang GT S550 (2015–2023)",
+                          "desc":  "Reemplaza el soporte que sujeta el sensor de parqueo al bumper.",
+                          "vehiculo":  "Ford Mustang GT 5.0 S550 (2015–2023)",
+                          "detalle":  "Probado por el diseñador en un GT 2016. Dinos cuántos necesitas. El sensor no va incluido.",
+                          "asa":  true,
+                          "codigo":  "CARRO-207",
+                          "autos":  [
+                                        "Ford|Mustang S550|2015|2023"
+                                    ],
+                          "temporal":  "mustang"
+                      },
+                      {
+                          "id":  "c5329332",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Soporte lateral del bumper delantero – Ford Mustang GT S550 (2015–2023)",
+                          "desc":  "Mantiene la esquina del bumper pegada al guardafango.",
+                          "vehiculo":  "Ford Mustang GT 5.0 S550 (2015–2023)",
+                          "detalle":  "Para cuando se quiebran los seguros y el bumper queda separado. Se hace para el lado izquierdo, el derecho o los dos.",
+                          "asa":  true,
+                          "codigo":  "CARRO-208",
+                          "autos":  [
+                                        "Ford|Mustang S550|2015|2023"
+                                    ],
+                          "temporal":  "mustang"
+                      },
+                      {
+                          "id":  "c2282012",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Kit para reparar las pestañas del bumper delantero – Ford Mustang GT (2015–2017)",
+                          "desc":  "Repone las pestañas quebradas donde se fija el bumper delantero.",
+                          "vehiculo":  "Ford Mustang GT 5.0 S550 (2015–2017)",
+                          "detalle":  "Evita cambiar el bumper completo. Es normal lijar un poco al ajustarlo.",
+                          "asa":  true,
+                          "codigo":  "CARRO-209",
+                          "autos":  [
+                                        "Ford|Mustang S550|2015|2017"
+                                    ],
+                          "temporal":  "mustang"
+                      },
+                      {
+                          "id":  "c2918686",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Marco de montaje lateral del bumper delantero – Ford Mustang GT (2015–2020)",
+                          "desc":  "Marco donde se sujeta el costado del bumper delantero.",
+                          "vehiculo":  "Ford Mustang GT 5.0 S550 (2015–2020), OEM FR3B-16C067-A",
+                          "detalle":  "Copia de la pieza original del lado izquierdo. También se puede hacer el derecho.",
+                          "asa":  true,
+                          "codigo":  "CARRO-210",
+                          "autos":  [
+                                        "Ford|Mustang S550|2015|2020"
+                                    ],
+                          "temporal":  "mustang"
+                      },
+                      {
+                          "id":  "c2918713",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Panel junto a la calavera izquierda – Ford Mustang GT (2015–2020)",
+                          "desc":  "Repuesto del panel que va encima de la calavera, en la orilla del baúl.",
+                          "vehiculo":  "Ford Mustang GT 5.0 S550 (2015–2020), OEM FR3Z-13420-B",
+                          "detalle":  "Copia de la pieza original del lado izquierdo. También se puede hacer el derecho.",
+                          "asa":  true,
+                          "codigo":  "CARRO-211",
+                          "autos":  [
+                                        "Ford|Mustang S550|2015|2020"
+                                    ],
+                          "temporal":  "mustang"
+                      },
+                      {
+                          "id":  "c2047306",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Lama y brazo para la persiana del radiador – Ford Mustang GT 5.0 (2018–2023)",
+                          "desc":  "Repara la persiana que abre y cierra el paso de aire al radiador.",
+                          "vehiculo":  "Ford Mustang GT 5.0 S550 (2018–2023), OEM JR3B-8472-CB",
+                          "detalle":  "Copiada de la original con escáner 3D. Sirve para no comprar la persiana completa.",
+                          "asa":  true,
+                          "codigo":  "CARRO-212",
+                          "autos":  [
+                                        "Ford|Mustang S550|2018|2023"
+                                    ],
+                          "temporal":  "mustang"
+                      },
+                      {
+                          "id":  "c5480464",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  1,
+                          "ext":  "jpg",
+                          "nombre":  "Soporte del radar de punto ciego – Ford Mustang GT S550 (2015–2023)",
+                          "desc":  "Reemplaza el soporte trasero quebrado del sensor de punto ciego (BLIS).",
+                          "vehiculo":  "Ford Mustang GT 5.0 S550 (2015–2023), OEM FT4Z-14D189-A",
+                          "detalle":  "El sensor no va incluido. Después de instalarlo hay que revisar que el sistema detecte bien.",
+                          "asa":  true,
+                          "codigo":  "CARRO-213",
+                          "autos":  [
+                                        "Ford|Mustang S550|2015|2023"
+                                    ],
+                          "temporal":  "mustang"
+                      },
+                      {
+                          "id":  1792324,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "nombre":  "Protectores contra piedras delanteros – Ford Mustang Mach 1 5.0 (2021–2023)",
+                          "desc":  "Cubren el espacio por donde las piedras golpean el faldón detrás de la llanta.",
+                          "vehiculo":  "Ford Mustang Mach 1 5.0 S550 (2021–2023) con Handling Package",
+                          "detalle":  "Usan los agujeros originales, sin perforar. Van en par.",
+                          "asa":  true,
+                          "codigo":  "CARRO-214",
+                          "autos":  [
+                                        "Ford|Mustang S550|2021|2023"
+                                    ],
+                          "temporal":  "mustang"
+                      },
+                      {
+                          "id":  "c1574748",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Soporte del radiador – Ford Mustang GT 5.0 S197 (2011–2014)",
+                          "desc":  "Soporte de repuesto para fijar el radiador.",
+                          "vehiculo":  "Ford Mustang GT 5.0 S197 (2011–2014)",
+                          "detalle":  "Se hace en material resistente al calor. Dinos cuántos necesitas.",
+                          "asa":  true,
+                          "codigo":  "CARRO-215",
+                          "autos":  [
+                                        "Ford|Mustang S197|2011|2014"
+                                    ],
+                          "temporal":  "mustang"
+                      },
+                      {
+                          "id":  "c4069682",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Bases de neblineras con aro LED – Ford Mustang GT 5.0 S197 (2011–2012)",
+                          "desc":  "Reemplazan las neblineras de la parrilla. Llevan ducto de aire y espacio para tira LED.",
+                          "vehiculo":  "Ford Mustang GT 5.0 S197 (2011–2012)",
+                          "detalle":  "Misma medida que las neblineras originales. La tira LED no va incluida.",
+                          "asa":  true,
+                          "codigo":  "CARRO-216",
+                          "autos":  [
+                                        "Ford|Mustang S197|2011|2012"
+                                    ],
+                          "temporal":  "mustang"
+                      },
+                      {
+                          "id":  "c4254479",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Bases de neblineras con aro LED – Ford Mustang GT 5.0 S197 (2013–2014)",
+                          "desc":  "Reemplazan las neblineras de la parrilla. Llevan ducto de aire y espacio para tira LED.",
+                          "vehiculo":  "Ford Mustang GT 5.0 S197 (2013–2014)",
+                          "detalle":  "Misma medida que las neblineras originales. La tira LED no va incluida.",
+                          "asa":  true,
+                          "codigo":  "CARRO-217",
+                          "autos":  [
+                                        "Ford|Mustang S197|2013|2014"
+                                    ],
+                          "temporal":  "mustang"
+                      },
+                      {
+                          "id":  "c2715394",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Soporte de neblinera para bumper Roush – Ford Mustang GT 5.0 S197 (2011–2014)",
+                          "desc":  "Repuesto del soporte que sujeta la neblinera en el bumper Roush.",
+                          "vehiculo":  "Ford Mustang GT 5.0 S197 (2011–2014) con bumper delantero Roush",
+                          "detalle":  "Copiado de la pieza original con escáner 3D. Se hace para el lado izquierdo, el derecho o los dos.",
+                          "asa":  true,
+                          "codigo":  "CARRO-218",
+                          "autos":  [
+                                        "Ford|Mustang S197|2011|2014"
+                                    ],
+                          "temporal":  "mustang"
+                      },
+                      {
+                          "id":  "c1922094",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Brazo que acerca el cinturón – Ford Mustang GT 5.0 S197 (2011–2014)",
+                          "desc":  "Brazo del asiento delantero que mantiene el cinturón a la mano.",
+                          "vehiculo":  "Ford Mustang GT 5.0 S197 (2011–2014), OEM 2029775",
+                          "detalle":  "Versión reforzada. Se usan los tornillos y herrajes de la pieza original.",
+                          "asa":  true,
+                          "codigo":  "CARRO-219",
+                          "autos":  [
+                                        "Ford|Mustang S197|2011|2014"
+                                    ],
+                          "temporal":  "mustang"
+                      },
+                      {
+                          "id":  3016759,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "nombre":  "Luz de placa con espacio para cámara de retroceso – Ford Mustang GT 5.0 S197 (2011–2014)",
+                          "desc":  "Reemplaza la luz de placa original y deja lista la cámara de retroceso.",
+                          "vehiculo":  "Ford Mustang GT 5.0 S197 (2011–2014)",
+                          "detalle":  "Lente transparente y marco negro. La cámara y el bombillo no van incluidos.",
+                          "asa":  true,
+                          "codigo":  "CARRO-220",
+                          "autos":  [
+                                        "Ford|Mustang S197|2011|2014"
+                                    ],
+                          "temporal":  "mustang"
                       }
                   ],
     "destacadas":  [
@@ -4390,7 +4885,7 @@ window.HCC = {
                    ],
     "ultimoCodigo":  {
                          "CAM":  8,
-                         "CARRO":  189,
+                         "CARRO":  220,
                          "COC":  13,
                          "GAME":  17,
                          "HOG":  10,

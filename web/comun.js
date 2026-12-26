@@ -27,7 +27,7 @@
     ["Kawasaki", "Ninja 400", /ninja 400/i], ["Kawasaki", "ZX-4RR", /zx-?4/i],
     ["Bajaj", "Pulsar NS", /pulsar ns/i], ["Bajaj", "Pulsar RS200", /pulsar rs/i], ["Bajaj", "Dominar 400", /dominar/i],
     ["CFMOTO", "250SR", /250sr/i], ["CFMOTO", "300SR", /300sr/i], ["CFMOTO", "450NK", /450nk/i],
-    ["Ford", "F-150", /f-?150/i], ["Ford", "F-250 / F-350", /f-?250|f-?350/i], ["Ford", "Bronco", /bronco/i], ["Ford", "Focus", /focus/i],
+    ["Ford", "F-150", /f-?150/i], ["Ford", "F-250 / F-350", /f-?250|f-?350/i], ["Ford", "Bronco", /bronco/i], ["Ford", "Focus", /focus/i], ["Ford", "Mustang S197", /mustang.*s197/i], ["Ford", "Mustang S550", /mustang.*s550/i], ["Ford", "Mustang S650", /mustang.*s650/i],
     ["Isuzu", "D-Max", /d-?max/i], ["Isuzu", "Pickup (TFR)", /\btfr\b/i],
     ["BMW", "Serie 2", /bmw serie 2/i], ["BMW", "Serie 3", /bmw serie 3/i], ["BMW", "Z4", /\bz4\b/i], ["BMW", "S1000RR", /s1000rr/i], ["BMW", "R1200GS", /r1200gs/i],
     ["Jeep", "Wrangler", /wrangler/i], ["Chevrolet", "Corvette", /corvette/i], ["Chevrolet", "Jimny", /chevrolet jimny/i],
@@ -64,7 +64,7 @@
     [/retrovisor|espejo/, "espejo retrovisor"], [/tablero|consola/, "dash dashboard"], [/deposito de freno/, "bomba bote liquido"], [/guardafango/, "lodera"],
     [/separador/, "marcapaginas marcador bookmark"], [/llavero/, "keychain"], [/cortador/, "molde galleta"], [/clicker/, "fidget antiestres juguete"],
     [/lampara/, "luz pantalla"], [/gopro/, "camara accion"], [/enganche|remolque/, "hitch tiro"], [/porta reloj|relojes/, "manometro indicador gauge boost"],
-    [/\bjcw\b|john cooper works/, "jcw john cooper works"], [/\br5[0236]\b/, "minicooper"],
+    [/\bjcw\b|john cooper works/, "jcw john cooper works"], [/\br5[0236]\b/, "minicooper"], [/mustang/, "coyote v8"], [/persiana/, "louver louvers"], [/splitter/, "lip labio"], [/capo\b/, "hood vent cofre"], [/bumper/, "parachoques defensa"], [/calavera/, "stop tail light"],
     [/ps5/, "playstation play"], [/volante/, "timon simulador"],
   ];
   const REPUESTO = /rejilla|manija|moldura|marco|perilla|concha|tapa|carcasa|salida|panel|empaque|cubre cadena|porta placa|consola|bisel|aro de|soporte del deposito/;
