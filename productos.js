@@ -3679,37 +3679,6 @@ window.HCC = {
                           "temporal":  "mini"
                       },
                       {
-                          "id":  1799047,
-                          "cat":  "piezas-para-carro",
-                          "fotos":  5,
-                          "nombre":  "Tapas de centro de rin – MINI Cooper R56",
-                          "desc":  "Tapas de repuesto para el centro del rin original.",
-                          "vehiculo":  "MINI Cooper R56 (2007–2013)",
-                          "detalle":  "Con el logo de MINI, bandera a cuadros o tu propio diseño.",
-                          "asa":  true,
-                          "codigo":  "CARRO-131",
-                          "autos":  [
-                                        "MINI|Cooper R56|2007|2013"
-                                    ],
-                          "temporal":  "mini"
-                      },
-                      {
-                          "id":  "c712403",
-                          "cat":  "piezas-para-carro",
-                          "fotos":  6,
-                          "ext":  "jpg",
-                          "nombre":  "Aro de la llave – MINI Cooper R56",
-                          "desc":  "Aro de repuesto para la orilla de la llave redonda original.",
-                          "vehiculo":  "MINI Cooper R56 (2007–2013)",
-                          "detalle":  "Le devuelve el acabado a la llave cuando el aro está pelado o quebrado.",
-                          "asa":  true,
-                          "codigo":  "CARRO-132",
-                          "autos":  [
-                                        "MINI|Cooper R56|2007|2013"
-                                    ],
-                          "temporal":  "mini"
-                      },
-                      {
                           "id":  1764739,
                           "cat":  "piezas-para-carro",
                           "fotos":  4,
@@ -3923,21 +3892,6 @@ window.HCC = {
                           "detalle":  "Es la pieza pequeña que presiona el interruptor por dentro de la manija.",
                           "asa":  true,
                           "codigo":  "CARRO-146",
-                          "autos":  [
-                                        "MINI|Cooper R56|2007|2013"
-                                    ],
-                          "temporal":  "mini"
-                      },
-                      {
-                          "id":  3612718,
-                          "cat":  "piezas-para-carro",
-                          "fotos":  4,
-                          "nombre":  "Botón del volante – MINI Cooper R56",
-                          "desc":  "Repuesto para el botón quebrado o perdido del volante.",
-                          "vehiculo":  "MINI Cooper R56 (2007–2013)",
-                          "detalle":  "Mándanos una foto de tu volante para confirmar cuál es.",
-                          "asa":  true,
-                          "codigo":  "CARRO-147",
                           "autos":  [
                                         "MINI|Cooper R56|2007|2013"
                                     ],
@@ -4186,21 +4140,6 @@ window.HCC = {
                           "temporal":  "mini"
                       },
                       {
-                          "id":  214696,
-                          "cat":  "piezas-para-carro",
-                          "fotos":  2,
-                          "nombre":  "Molduras laterales con logo Hellcat – MINI Cooper S R53",
-                          "desc":  "Molduras para los direccionales laterales con el gato de Hellcat al centro.",
-                          "vehiculo":  "MINI Cooper S R53 (2002–2006)",
-                          "detalle":  "También se pueden hacer con otro logo. Van por par.",
-                          "asa":  true,
-                          "codigo":  "CARRO-164",
-                          "autos":  [
-                                        "MINI|Cooper R53|2002|2006"
-                                    ],
-                          "temporal":  "mini"
-                      },
-                      {
                           "id":  1780267,
                           "cat":  "piezas-para-carro",
                           "fotos":  5,
@@ -4328,22 +4267,6 @@ window.HCC = {
                           "temporal":  "mini"
                       },
                       {
-                          "id":  1213178,
-                          "cat":  "piezas-para-carro",
-                          "fotos":  1,
-                          "nombre":  "Aro del seguro de la puerta – MINI Cooper R50 / R52 / R53",
-                          "desc":  "Pieza que rodea el seguro en el panel de la puerta.",
-                          "vehiculo":  "MINI Cooper R50, R52 y R53 (2002–2006)",
-                          "detalle":  "Se puede hacer en otro color.",
-                          "asa":  true,
-                          "codigo":  "CARRO-173",
-                          "autos":  [
-                                        "MINI|Cooper R53|2002|2006",
-                                        "MINI|Cooper R52 convertible|2005|2008"
-                                    ],
-                          "temporal":  "mini"
-                      },
-                      {
                           "id":  1316147,
                           "cat":  "piezas-para-carro",
                           "fotos":  2,
@@ -4353,56 +4276,6 @@ window.HCC = {
                           "detalle":  "Dinos cuántos necesitas.",
                           "asa":  true,
                           "codigo":  "CARRO-174",
-                          "autos":  [
-                                        "MINI|Cooper R53|2002|2006",
-                                        "MINI|Cooper R52 convertible|2005|2008"
-                                    ],
-                          "temporal":  "mini"
-                      },
-                      {
-                          "id":  2754682,
-                          "cat":  "piezas-para-carro",
-                          "fotos":  5,
-                          "nombre":  "Tapas laterales de la consola central – MINI Cooper R50 / R52 / R53",
-                          "desc":  "Reemplazan los tubos a los lados de la consola y dejan más espacio para las piernas.",
-                          "vehiculo":  "MINI Cooper R50, R52 y R53 (2002–2006)",
-                          "detalle":  "Usan los mismos tornillos originales.",
-                          "asa":  true,
-                          "codigo":  "CARRO-175",
-                          "autos":  [
-                                        "MINI|Cooper R53|2002|2006",
-                                        "MINI|Cooper R52 convertible|2005|2008"
-                                    ],
-                          "temporal":  "mini"
-                      },
-                      {
-                          "id":  "c1831273",
-                          "cat":  "piezas-para-carro",
-                          "fotos":  2,
-                          "ext":  "jpg",
-                          "nombre":  "Perilla de volumen del radio – MINI Cooper R52 / R53",
-                          "desc":  "Perilla de repuesto para cuando la original se quiebra o se pierde.",
-                          "vehiculo":  "MINI Cooper S R52 y R53, radio original (probada en un 2006)",
-                          "detalle":  "Entra a presión en el radio original.",
-                          "asa":  true,
-                          "codigo":  "CARRO-176",
-                          "autos":  [
-                                        "MINI|Cooper R53|2002|2006",
-                                        "MINI|Cooper R52 convertible|2005|2008"
-                                    ],
-                          "temporal":  "mini"
-                      },
-                      {
-                          "id":  "c2270111",
-                          "cat":  "piezas-para-carro",
-                          "fotos":  4,
-                          "ext":  "jpg",
-                          "nombre":  "Tapa de la tuerca del limpiaparabrisas – MINI Cooper R50 / R52 / R53",
-                          "desc":  "Cubre la tuerca del brazo del limpiaparabrisas.",
-                          "vehiculo":  "MINI Cooper R50 y R53 (2002–2006) y R52 (2005–2008)",
-                          "detalle":  "Se hace en ASA, que aguanta el sol y la lluvia.",
-                          "asa":  true,
-                          "codigo":  "CARRO-177",
                           "autos":  [
                                         "MINI|Cooper R53|2002|2006",
                                         "MINI|Cooper R52 convertible|2005|2008"
@@ -4423,38 +4296,6 @@ window.HCC = {
                           "autos":  [
                                         "MINI|Cooper R53|2002|2006",
                                         "MINI|Cooper R52 convertible|2005|2008"
-                                    ],
-                          "temporal":  "mini"
-                      },
-                      {
-                          "id":  "c3081267",
-                          "cat":  "piezas-para-carro",
-                          "fotos":  2,
-                          "ext":  "jpg",
-                          "nombre":  "Engranaje del techo corredizo – MINI Cooper R50 / R53",
-                          "desc":  "Engranaje del motor del techo corredizo, para cuando el original se gasta.",
-                          "vehiculo":  "MINI Cooper R50 y R53 (2005)",
-                          "detalle":  "Confirmamos la medida con tu pieza antes de imprimir.",
-                          "asa":  true,
-                          "codigo":  "CARRO-179",
-                          "autos":  [
-                                        "MINI|Cooper R53|2002|2006"
-                                    ],
-                          "temporal":  "mini"
-                      },
-                      {
-                          "id":  "c816554",
-                          "cat":  "piezas-para-carro",
-                          "fotos":  4,
-                          "ext":  "jpg",
-                          "nombre":  "Patines de la cortina del techo – MINI Cooper R50 / R53",
-                          "desc":  "Patines donde corre la cortina del techo de vidrio.",
-                          "vehiculo":  "MINI Cooper R50 y R53 (2002–2006), OEM 54107039727",
-                          "detalle":  "Para cuando la cortina se traba o se suelta.",
-                          "asa":  true,
-                          "codigo":  "CARRO-180",
-                          "autos":  [
-                                        "MINI|Cooper R53|2002|2006"
                                     ],
                           "temporal":  "mini"
                       },
@@ -4487,38 +4328,6 @@ window.HCC = {
                           "codigo":  "CARRO-182",
                           "autos":  [
                                         "MINI|Cooper R53|2002|2006"
-                                    ],
-                          "temporal":  "mini"
-                      },
-                      {
-                          "id":  1187725,
-                          "cat":  "piezas-para-carro",
-                          "fotos":  3,
-                          "nombre":  "Emblemas de la tapa del motor – MINI Cooper S R53",
-                          "desc":  "Emblemas de repuesto para la tapa de válvulas, MINI o Cooper S.",
-                          "vehiculo":  "MINI Cooper R50, R52 y R53 (2002–2006), motor 1.6 de gasolina",
-                          "detalle":  "Se hacen en dos colores.",
-                          "asa":  true,
-                          "codigo":  "CARRO-183",
-                          "autos":  [
-                                        "MINI|Cooper R53|2002|2006",
-                                        "MINI|Cooper R52 convertible|2005|2008"
-                                    ],
-                          "temporal":  "mini"
-                      },
-                      {
-                          "id":  1195267,
-                          "cat":  "piezas-para-carro",
-                          "fotos":  2,
-                          "nombre":  "Emblemas para el centro del rin – MINI Cooper R50 / R52 / R53",
-                          "desc":  "Emblemas con el logo de MINI para el centro de los rines.",
-                          "vehiculo":  "MINI Cooper R50, R52 y R53 (2002–2006)",
-                          "detalle":  "Se pegan sobre la tapa original con cinta 3M. Van 4 por juego.",
-                          "asa":  true,
-                          "codigo":  "CARRO-184",
-                          "autos":  [
-                                        "MINI|Cooper R53|2002|2006",
-                                        "MINI|Cooper R52 convertible|2005|2008"
                                     ],
                           "temporal":  "mini"
                       },
