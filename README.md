@@ -21,6 +21,12 @@ Página: https://hccustomshn.com
 - `functions/` corre en Cloudflare: `functions/admin/` es la parte privada y `functions/api/precios.js` entrega a la página solo los precios activados.
 - En Cloudflare Pages van: el enlace `DB` a la base de datos y las variables `ACCESO_EQUIPO`, `ACCESO_AUD` y `ACCESO_CORREOS`. Si falta una, el panel queda cerrado.
 
+## Cuentas
+
+- Página privada: https://hccustomshn.com/admin/cuentas (carpeta `admin/cuentas/`), con la misma entrada del panel.
+- Los movimientos viven en la misma base de datos, en las tablas `movimientos` y `opciones`, que se crean solas (`functions/admin/api/cuentas.js`). Nunca en este repositorio.
+- Lo que se anota sin señal queda en el aparato y se sube solo después.
+
 ## Códigos
 
 Cada pieza tiene un código fijo (`MOTO-001`, `CARRO-027`…). No cambia ni se reutiliza, aunque se borre la pieza.

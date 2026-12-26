@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es-HN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b0b0b">
+<title>Cuentas · HC Customs</title>
+<link rel="icon" href="/img/favicon.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="/admin/cuentas/cuentas.css">
+</head>
+<body>
+<header>
+ <div class="w top"><img src="/admin/cuentas/img/logo.png" alt=""><b>HC Customs</b><a class="ghost" href="/admin/">Precios</a><button class="ghost" id="hacerRep" type="button">Reporte</button></div>
+ <div class="w hero">
+  <div>
+   <h1 id="t1">Cómo vamos</h1>
+   <p class="big" id="big">L …</p>
+   <p class="lead" id="lead">Cargando tus movimientos.</p>
+   <div class="acts"><button class="e" id="nuevaE" type="button">Anotar entrada</button><button id="nuevaS" type="button">Anotar salida</button></div>
+  </div>
+  <div><div class="ch" id="ch"></div><p class="key" id="key" hidden>Verde: lo que entró. Blanco: lo que salió. Tocá un mes para ver el detalle.</p></div>
+ </div>
+ <div class="w"><div class="nums" id="nums"></div></div>
+</header>
+<div class="aviso" id="aviso" role="status" hidden><div class="w"><p id="avisoT"></p><button class="btn" id="avisoB" type="button">Volver a entrar</button></div></div>
+<section class="todo" id="todo" hidden><div class="w"><p id="todoT"></p><button class="btn" id="todoB" type="button">Completarlos</button></div></section>
+<main>
+ <div class="w split" id="split" hidden>
+  <section><h2>En qué se fue</h2><div class="cat" id="catS"></div></section>
+  <section><h2>De dónde entró</h2><div class="cat g" id="catE"></div><p class="pace" id="pace"></p></section>
+ </div>
+ <section class="w movs">
+  <div class="tit"><h2>Movimientos</h2></div>
+  <div class="tools"><input id="q" type="search" placeholder="Buscar concepto, cliente o nota" aria-label="Buscar"><select id="mes" aria-label="Mes"></select></div>
+  <div class="chips" id="chips"></div>
+  <div id="lista"></div>
+  <div class="copias"><button class="btn l" id="exportar" type="button">Exportar a Excel</button><button class="btn l" id="respaldo" type="button">Guardar respaldo</button><button class="btn l" id="traer" type="button">Traer respaldo</button><input id="archivo" type="file" accept=".json,application/json" hidden><a class="btn l" href="/cdn-cgi/access/logout">Salir</a></div>
+ </section>
+</main>
+<dialog id="dlg" aria-labelledby="dt"><form id="f" novalidate>
+ <h2 id="dt">Anotar</h2>
+ <fieldset class="seg" aria-label="Tipo"><label><input type="radio" name="tipo" id="tE" value="entrada">Entrada</label><label><input type="radio" name="tipo" id="tS" value="salida">Salida</label></fieldset>
+ <div class="fl"><label for="monto">Monto</label><div class="mon"><input id="monto" inputmode="decimal" autocomplete="off" placeholder="0"><select id="moneda" aria-label="Moneda"><option value="HNL">L</option><option value="USD">US$</option><option value="EUR">€</option></select></div></div>
+ <div class="fl" id="tcw"><label for="tc">Lempiras por cada <span id="tcm">dólar</span></label><input id="tc" inputmode="decimal" autocomplete="off"></div>
+ <p class="eq" id="eq"></p>
+ <label class="fl">Concepto<input id="concepto" autocomplete="off" placeholder="Qué vendiste o compraste"></label>
+ <div class="chips rec" id="rec" role="group" aria-label="Repetir algo que ya anotaste"></div>
+ <label class="fl">Categoría<select id="categoria"></select></label>
+ <details id="mas"><summary id="masT">Más detalles</summary><div class="den">
+ <label class="fl">Fecha<input id="fecha" type="date"></label>
+ <label class="fl"><span id="pl">Cliente</span><input id="persona" list="gente" autocomplete="off"><datalist id="gente"></datalist></label>
+ <label class="fl">Nota<textarea id="nota" rows="1"></textarea></label>
+ <label class="fl">Estado<select id="estado"><option value="listo">Ya se pagó</option><option value="pendiente">Falta que me paguen</option><option value="duda">No estoy seguro, no sumarlo todavía</option><option value="no">No contarlo</option></select></label>
+ </div></details>
+ <p class="err" id="err" role="alert" hidden></p>
+ <div class="fin"><button class="btn d" id="borrar" type="button">Borrar</button><button class="btn l" id="cerrar" type="button">Cancelar</button><button class="btn" id="guardar" type="submit">Guardar</button></div>
+</form></dialog>
+<dialog id="rep" aria-labelledby="rt"><div class="rg">
+ <div class="rc">
+  <div class="tit"><h2 id="rt">Hacer reporte</h2><button class="btn l" id="rCerrar" type="button">Cerrar</button></div>
+  <label class="fl">Periodo<select id="rPer"></select></label>
+  <label class="fl">Para<input id="rPara" maxlength="40" autocomplete="off"></label>
+  <label class="fl">Mensaje<textarea id="rMsg" rows="3" maxlength="220"></textarea></label>
+  <label class="fl">Nota al lado del total<textarea id="rNota" rows="2" maxlength="140" placeholder="Si la dejás vacía, sale el promedio por pago"></textarea></label>
+  <label class="fl">Mi próxima meta<input id="rMeta" maxlength="110" autocomplete="off" placeholder="Si lo dejás vacío, no sale"></label>
+  <div><label class="ck"><input id="rFotos" type="checkbox"><span>Fotos de piezas</span></label>
+  <label class="ck"><input id="rCobrar" type="checkbox"><span>Lo que falta que me paguen</span></label>
+  <label class="ck"><input id="rLista" type="checkbox"><span>Agregar la lista de movimientos</span></label>
+  <label class="ck" id="rNomW"><input id="rNom" type="checkbox"><span>Poner nombres de clientes en la lista</span></label></div>
+ </div>
+ <div class="rp" id="rHojas" tabindex="0" role="region" aria-label="Vista previa del reporte"></div>
+ <div class="rf"><p id="rEst" role="status"></p><button class="btn l" id="rImg" type="button">Guardar imagen</button><button class="btn" id="rPdf" type="button">Guardar PDF</button></div>
+</div></dialog>
+<div id="toast" role="status" hidden><span id="toastT"></span><button id="deshacer" type="button">Deshacer</button></div>
+<script src="/admin/cuentas/datos.js"></script>
+<script src="/admin/cuentas/reporte.js"></script>
+<script src="/admin/cuentas/cuentas.js"></script>
+</body>
+</html>
