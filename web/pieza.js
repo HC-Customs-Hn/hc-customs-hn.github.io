@@ -11,7 +11,8 @@
     const x = d[document.querySelector(".cod").textContent.trim()]; if (!x) return;
     const p = document.createElement("p"), b = document.createElement("b");
     p.className = "precio"; b.textContent = "L " + Number(x.precio).toLocaleString("en-US");
-    p.append(x.desde ? "Desde " : "", b, x.unidad ? " " + x.unidad : "");
+    const asa = !!document.querySelector(".mat"); // los otros materiales cuestan más
+    p.append(x.desde ? "Desde " : "", b, x.unidad ? " " + x.unidad : "", asa ? (x.unidad ? ", en ASA" : " en ASA") : "");
     (document.querySelector(".info .veh") || document.querySelector(".info > div")).after(p);
   }).catch(() => {});
   document.querySelector(".compartir").addEventListener("click", async e => {

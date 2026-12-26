@@ -28,7 +28,7 @@ $Hashtags = @{
 }
 
 $Lote    = Join-Path $Modelos 'lote.json'
-# Categorías de piezas para vehículos: se ofrecen en ASA o ASA-CF
+# Categorías de piezas para vehículos: se ofrecen en ASA, ASA-CF o PAHT-CF (textos de la web en web\materiales.js)
 $CatsVehiculo = 'piezas-para-moto', 'piezas-para-carro', 'gopro-camera-mounts'
 
 function Write-Titulo($t) { Write-Host ''; Write-Host "=== $t ===" -ForegroundColor Cyan }
@@ -46,14 +46,15 @@ function Escribir-Textos($dir, $p, $fuente, $original, $extraTags) {
   if ($p.vehiculo) { $partes += @('', "$icono Compatible con: $($p.vehiculo)") }
   if ($p.asa) {
     $partes += @('', '🧪 Material a elegir:',
-      '• ASA: resiste el sol, la lluvia y el calor del motor sin deformarse ni decolorarse.',
-      '• ASA-CF (con fibra de carbono): más rígido, con acabado mate tipo carbono.')
+      '• ASA: el mejor para afuera, aguanta sol, lluvia y golpes. En el color que quieras.',
+      '• ASA-CF (con fibra de carbono): más rígido, con acabado mate que disimula las capas. En negro.',
+      '• PAHT-CF (nailon con fibra de carbono): el más fuerte y el que más calor aguanta, para piezas cerca del motor. En negro.')
   }
-  $partes += @('', '🎨 Color a tu elección', '📲 Pedidos por WhatsApp: 8797-3798', '🌐 hccustomshn.com', '', $tags)
+  $partes += @('', $(if ($p.asa) { '🎨 En ASA, color a tu elección' } else { '🎨 Color a tu elección' }), '📲 Pedidos por WhatsApp: 8797-3798', '🌐 hccustomshn.com', '', $tags)
   [IO.File]::WriteAllText((Join-Path $dir 'instagram.txt'), ($partes -join "`r`n"), $Utf8)
   $web = @("NOMBRE: $($p.nombre)")
   if ($p.vehiculo) { $web += "VEHÍCULO: $($p.vehiculo)" }
-  if ($p.asa) { $web += 'MATERIAL: ASA o ASA-CF (a elección del cliente)' }
+  if ($p.asa) { $web += 'MATERIAL: ASA, ASA-CF o PAHT-CF (a elección del cliente)' }
   $web += @('', '===== DESCRIPCIÓN PARA LA WEB =====', '', $p.desc)
   if ($p.detalle) { $web += @('', $p.detalle) }
   $web += @('', "===== DESCRIPCIÓN ORIGINAL DE $($fuente.ToUpper()) =====", '', $original)

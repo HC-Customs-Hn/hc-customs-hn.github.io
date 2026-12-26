@@ -36,6 +36,12 @@ $out = $data | ConvertTo-Json -Depth 6
 [IO.File]::WriteAllText($Json, $out, $Utf8)
 [IO.File]::WriteAllText((Join-Path $Repo 'productos.js'), "window.HCC = $out;`n", $Utf8)
 
+# ---------- Materiales ----------
+# Los textos están en web\materiales.js (los usa también web\app.js)
+$M = ([IO.File]::ReadAllText((Join-Path $Repo 'web\materiales.js'), [Text.Encoding]::UTF8) -replace '^\s*window\.HC_MATERIALES\s*=\s*', '' -replace ';\s*$', '') | ConvertFrom-Json
+$comparar = '<details class="comp"><summary>Comparar los tres materiales</summary><table><thead><tr><td></td>' + (($M.opciones | ForEach-Object { "<th scope=`"col`">$(Esc $_.id)</th>" }) -join '') + '</tr></thead><tbody>' +
+  (($M.tabla | ForEach-Object { $f = @($_); "<tr><th scope=`"row`">$(Esc $f[0])</th>" + (($f[1..($f.Count - 1)] | ForEach-Object { "<td>$(Esc $_)</td>" }) -join '') + '</tr>' }) -join '') + "</tbody></table><p>$(Esc $M.nota)</p></details>"
+
 # ---------- Una página por pieza ----------
 $dirP = Join-Path $Repo 'p'; $dirOg = Join-Path $Repo 'img\og'
 New-Item -ItemType Directory -Force $dirP, $dirOg | Out-Null
@@ -70,8 +76,8 @@ foreach ($x in $data.productos) {
   $res = "$res Impreso en 3D en San Pedro Sula, con envíos a todo Honduras.".Trim()
   $mat = if ($x.asa) { @"
         <div class="mat" role="radiogroup" aria-label="Material"><p>Elige el material</p><div class="op">
-          <label><input type="radio" name="mat" value="$(Esc (& $link 'ASA'))" checked><b>ASA</b>Resiste el sol, la lluvia y el calor del motor.</label>
-          <label><input type="radio" name="mat" value="$(Esc (& $link 'ASA-CF'))"><b>ASA-CF, con fibra de carbono</b>Más rígido y con acabado mate tipo carbono.</label></div></div>
+$($i = 0; ($M.opciones | ForEach-Object { "          <label><input type=`"radio`" name=`"mat`" value=`"$(Esc (& $link $_.id))`"$(if (-not $i++) { ' checked' })><b>$(Esc $_.nombre)</b>$(Esc $_.texto)</label>" }) -join "`n")</div></div>
+        $comparar
 "@ } else { '' }
   $href = Esc (& $link $(if ($x.asa) { 'ASA' } else { '' }))
   $n = 0; $imgs = ($fotos | ForEach-Object { $n++; "<img src=`"../$_`" alt=`"$(Esc $x.nombre), foto $n`"$(if ($n -gt 1) { ' loading="lazy"' })>" }) -join ''
@@ -99,7 +105,7 @@ foreach ($x in $data.productos) {
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=DM+Sans:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="../web/estilo.css?v=1">
+<link rel="stylesheet" href="../web/estilo.css?v=2">
 </head>
 <body>
 <header class="band"><div class="wrap top"><a class="mark" href="../" aria-label="HC Customs, ver el catálogo"><img class="logo-h" src="../img/logo-horizontal.png" alt="HC Customs, impresión 3D" width="199" height="54"></a><a class="btn" href="../">Ver catálogo</a></div></header>
@@ -113,13 +119,13 @@ foreach ($x in $data.productos) {
       $(if ($x.detalle) { "<p>$(Esc $x.detalle)</p>" })
 $mat
       <div class="acts"><a class="wa pedir" href="$href" target="_blank" rel="noopener">${wa}Pedir por WhatsApp</a><button class="btn compartir" type="button">Compartir</button></div>
-      <p class="fine">$(if ($x.vehiculo) { 'Antes de imprimir confirmamos contigo el modelo y el año. ' })El color lo eliges tú. 30 % de anticipo; lista en 1 a 3 días hábiles según el tamaño. <a href="../#terminos">Ver términos</a></p>
+      <p class="fine">$(if ($x.vehiculo) { 'Antes de imprimir confirmamos contigo el modelo y el año. ' })$(if ($x.asa) { 'En ASA, el color lo eliges tú.' } else { 'El color lo eliges tú.' }) 30 % de anticipo; lista en 1 a 3 días hábiles según el tamaño. <a href="../#terminos">Ver términos</a></p>
       <p><a href="../#$($x.cat)">Ver más: $(Esc $cats[$x.cat].nombre)</a></p>
     </div>
   </div>
 </main>
 <footer><div class="wrap"><p>HC Customs · San Pedro Sula, Honduras · WhatsApp 8797-3798</p></div></footer>
-<script src="../web/pieza.js" defer></script>
+<script src="../web/pieza.js?v=2" defer></script>
 </body>
 </html>
 "@

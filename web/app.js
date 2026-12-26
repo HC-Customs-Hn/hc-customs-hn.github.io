@@ -19,11 +19,12 @@
   // ---------- Precios ----------
   // Solo llegan los que están activados en el panel privado; si no hay, la página se ve sin precios
   let PRECIOS = {};
-  const textoPrecio = x => `${x.desde ? "Desde " : ""}<b>L ${Number(x.precio).toLocaleString("en-US")}</b>${x.unidad ? " " + esc(x.unidad) : ""}`;
-  const precio = p => { const x = PRECIOS[p.codigo]; return `<p class="precio" data-precio="${p.codigo}"${x ? "" : " hidden"}>${x ? textoPrecio(x) : ""}</p>`; };
+  const textoPrecio = (x, asa) => `${x.desde ? "Desde " : ""}<b>L ${Number(x.precio).toLocaleString("en-US")}</b>${x.unidad ? " " + esc(x.unidad) : ""}${asa ? (x.unidad ? ", en ASA" : " en ASA") : ""}`;
+  // En la ficha se aclara que el precio es en ASA: los otros materiales cuestan más
+  const precio = (p, ficha) => { const x = PRECIOS[p.codigo], asa = ficha && p.asa; return `<p class="precio" data-precio="${p.codigo}"${asa ? " data-asa" : ""}${x ? "" : " hidden"}>${x ? textoPrecio(x, asa) : ""}</p>`; };
   fetch("/api/precios").then(r => r.ok ? r.json() : {}).then(d => {
     PRECIOS = d;
-    document.querySelectorAll("[data-precio]").forEach(e => { const x = d[e.dataset.precio]; if (x) { e.innerHTML = textoPrecio(x); e.hidden = false; } });
+    document.querySelectorAll("[data-precio]").forEach(e => { const x = d[e.dataset.precio]; if (x) { e.innerHTML = textoPrecio(x, "asa" in e.dataset); e.hidden = false; } });
   }).catch(() => {});
 
   // ---------- Tarjetas ----------
@@ -172,6 +173,11 @@
   });
 
   // ---------- Ficha de la pieza ----------
+  // Los textos de los materiales están en materiales.js; generar-web.ps1 arma con ellos este mismo bloque en p/
+  const M = window.HC_MATERIALES;
+  const MATERIALES = `<div class="mat" role="radiogroup" aria-label="Material"><p>Elige el material</p><div class="op">
+            ${M.opciones.map((m, i) => `<label><input type="radio" name="mat" value="${m.id}"${i ? "" : " checked"}><b>${m.nombre}</b>${m.texto}</label>`).join("")}</div></div>
+          <details class="comp"><summary>Comparar los tres materiales</summary><table><thead><tr><td></td>${M.opciones.map(m => `<th scope="col">${m.id}</th>`).join("")}</tr></thead><tbody>${M.tabla.map(([t, ...v]) => `<tr><th scope="row">${t}</th>${v.map(x => `<td>${x}</td>`).join("")}</tr>`).join("")}</tbody></table><p>${M.nota}</p></details>`;
   let lb = null, foco = null, empujada = false;
   function abrir(codigo, desde = 0, sinHistorial = false) {
     const p = POR[codigo]; if (!p || lb) return;
@@ -185,13 +191,11 @@
           ${p.fs.length > 1 ? `<span class="count">${desde + 1} / ${p.fs.length}</span><button class="nav prev" type="button" aria-label="Foto anterior">‹</button><button class="nav next" type="button" aria-label="Foto siguiente">›</button>` : ""}</div>
         <div class="info">
           <h2>${esc(p.nombre)}</h2>
-          ${p.vehiculo ? `<p class="veh"><span>Para:</span> ${esc(p.vehiculo)}</p>` : ""}${precio(p)}
+          ${p.vehiculo ? `<p class="veh"><span>Para:</span> ${esc(p.vehiculo)}</p>` : ""}${precio(p, true)}
           ${p.desc ? `<p>${esc(p.desc)}</p>` : ""}${p.detalle ? `<p>${esc(p.detalle)}</p>` : ""}
-          ${p.asa ? `<div class="mat" role="radiogroup" aria-label="Material"><p>Elige el material</p><div class="op">
-            <label><input type="radio" name="mat" value="ASA" checked><b>ASA</b>Resiste el sol, la lluvia y el calor del motor.</label>
-            <label><input type="radio" name="mat" value="ASA-CF"><b>ASA-CF, con fibra de carbono</b>Más rígido y con acabado mate tipo carbono.</label></div></div>` : ""}
+          ${p.asa ? MATERIALES : ""}
           <div class="acts"><a class="wa pedir" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa-i"/></svg>Pedir por WhatsApp</a><button class="btn compartir" type="button">Compartir</button></div>
-          <p class="fine">${p.vehiculo ? "Antes de imprimir confirmamos contigo el modelo y el año. " : ""}El color lo eliges tú. 30 % de anticipo; lista en 1 a 3 días hábiles según el tamaño.</p>
+          <p class="fine">${p.vehiculo ? "Antes de imprimir confirmamos contigo el modelo y el año. " : ""}${p.asa ? "En ASA, el color lo eliges tú." : "El color lo eliges tú."} 30 % de anticipo; lista en 1 a 3 días hábiles según el tamaño.</p>
         </div>
       </div>`;
     document.body.appendChild(lb); document.body.style.overflow = "hidden"; $("fab").hidden = true;
@@ -216,7 +220,7 @@
     if (e.target.name === "mat") return;
     if (e.key === "ArrowRight") mover(s, 1);
     if (e.key === "ArrowLeft") mover(s, -1);
-    if (e.key === "Tab") { const f = [...lb.querySelectorAll("button, a[href], input")], a = f[0], z = f[f.length - 1]; if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); } else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); } }
+    if (e.key === "Tab") { const f = [...lb.querySelectorAll("button, a[href], input, summary")], a = f[0], z = f[f.length - 1]; if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); } else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); } }
   });
 
   // La dirección puede ser un área, una categoría o el código de una pieza
