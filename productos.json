@@ -4866,23 +4866,6 @@
                           "uso":  "performance"
                       },
                       {
-                          "id":  "c1405703",
-                          "cat":  "piezas-para-carro",
-                          "fotos":  2,
-                          "ext":  "jpg",
-                          "nombre":  "Persiana para el vidrio trasero – Ford Mustang GT 5.0 S197 (2011–2014)",
-                          "desc":  "Persiana estilo clásico para el vidrio trasero.",
-                          "vehiculo":  "Ford Mustang GT 5.0 S197 (2011–2014)",
-                          "detalle":  "Se hace por secciones que se unen. Confirmamos la medida con tu carro antes de imprimir.",
-                          "asa":  true,
-                          "codigo":  "CARRO-206",
-                          "autos":  [
-                                        "Ford|Mustang S197|2011|2014"
-                                    ],
-                          "temporal":  "mustang",
-                          "uso":  "performance"
-                      },
-                      {
                           "id":  77252,
                           "cat":  "piezas-para-carro",
                           "fotos":  2,
