@@ -4781,41 +4781,6 @@ window.HCC = {
                           "uso":  "performance"
                       },
                       {
-                          "id":  "c3987904",
-                          "cat":  "piezas-para-carro",
-                          "fotos":  3,
-                          "ext":  "jpg",
-                          "nombre":  "Persiana para el vidrio trasero – Ford Mustang GT Fastback (2015–2025)",
-                          "desc":  "Persiana estilo clásico para el vidrio trasero. Da sombra y cambia el perfil del carro.",
-                          "vehiculo":  "Ford Mustang GT 5.0 Fastback S550 y S650 (2015–2025)",
-                          "detalle":  "Se hace por secciones que se unen. Confirmamos la medida con tu carro antes de imprimir.",
-                          "asa":  true,
-                          "codigo":  "CARRO-199",
-                          "autos":  [
-                                        "Ford|Mustang S550|2015|2023",
-                                        "Ford|Mustang S650|2024|2025"
-                                    ],
-                          "temporal":  "mustang",
-                          "uso":  "performance"
-                      },
-                      {
-                          "id":  "c4003151",
-                          "cat":  "piezas-para-carro",
-                          "fotos":  4,
-                          "ext":  "jpg",
-                          "nombre":  "Kit widebody completo – Ford Mustang S550 (2015–2017)",
-                          "desc":  "Kit de carrocería ancha: bumpers, guardafangos, faldones, difusor y alerón.",
-                          "vehiculo":  "Ford Mustang S550 (2015–2017)",
-                          "detalle":  "Es un proyecto grande: se hace por secciones que se unen, se resanan y se pintan. También se puede pedir por partes.",
-                          "asa":  true,
-                          "codigo":  "CARRO-200",
-                          "autos":  [
-                                        "Ford|Mustang S550|2015|2017"
-                                    ],
-                          "temporal":  "mustang",
-                          "uso":  "performance"
-                      },
-                      {
                           "id":  "c3897317",
                           "cat":  "piezas-para-carro",
                           "fotos":  4,
