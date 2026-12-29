@@ -4871,6 +4871,583 @@
                                         "Ford|Mustang S197|2011|2014"
                                     ],
                           "temporal":  "mustang"
+                      },
+                      {
+                          "id":  1089261,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "nombre":  "Carcasa de sensor MAF de 76 mm – Volkswagen Golf GTI Mk6 2.0T",
+                          "desc":  "Más ancha que la original (unos 73 mm) para dejar pasar más aire al motor.",
+                          "vehiculo":  "Volkswagen Golf GTI Mk6 (2009–2014), motor EA888 2.0T",
+                          "detalle":  "No entra directo: necesita acoples de silicón y conviene ajustar la programación del motor.",
+                          "asa":  true,
+                          "codigo":  "CARRO-221",
+                          "autos":  [
+                                        "Volkswagen|Golf|2009|2014"
+                                    ]
+                      },
+                      {
+                          "id":  1340569,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "nombre":  "Ducto de freno para el bumper M, entrada chica – BMW E36",
+                          "desc":  "Va en la abertura pequeña del bumper y lleva aire fresco hacia los frenos.",
+                          "vehiculo":  "BMW Serie 3 E36 (1990–2000) con bumper M",
+                          "detalle":  "Se hace para el lado izquierdo o el derecho. La manguera no va incluida.",
+                          "asa":  true,
+                          "codigo":  "CARRO-222",
+                          "autos":  [
+                                        "BMW|Serie 3|1990|2000"
+                                    ]
+                      },
+                      {
+                          "id":  1340585,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  6,
+                          "nombre":  "Ducto de freno para el bumper M, entrada grande – BMW E36",
+                          "desc":  "Va en la abertura grande del bumper y lleva más aire hacia los frenos.",
+                          "vehiculo":  "BMW Serie 3 E36 (1990–2000) con bumper M",
+                          "detalle":  "Se hace para el lado izquierdo o el derecho. La manguera no va incluida.",
+                          "asa":  true,
+                          "codigo":  "CARRO-223",
+                          "autos":  [
+                                        "BMW|Serie 3|1990|2000"
+                                    ]
+                      },
+                      {
+                          "id":  158033,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "nombre":  "Rejillas de aire redondas estilo Eclipse – Mazda MX-5 Miata",
+                          "desc":  "Reemplazan las rejillas de aire del tablero; giran y se cierran por completo.",
+                          "vehiculo":  "Mazda MX-5 Miata",
+                          "detalle":  "Se desmontan sin herramientas para limpiarlas. Antes de hacerlas confirmamos el año de su Miata.",
+                          "asa":  true,
+                          "codigo":  "CARRO-224",
+                          "autos":  [
+                                        "Mazda|MX-5 Miata||"
+                                    ]
+                      },
+                      {
+                          "id":  1844780,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "nombre":  "Faro con ducto de aire, lado izquierdo – Honda Civic EG (1992–1995)",
+                          "desc":  "Reemplaza el faro izquierdo y convierte ese espacio en una toma de aire.",
+                          "vehiculo":  "Honda Civic EG (1992–1995)",
+                          "detalle":  "Se hace en tres partes que van pegadas. Pensado para pista: ese lado queda sin luz.",
+                          "asa":  true,
+                          "codigo":  "CARRO-225",
+                          "autos":  [
+                                        "Honda|Civic|1992|1995"
+                                    ]
+                      },
+                      {
+                          "id":  "c489696",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  6,
+                          "ext":  "jpg",
+                          "nombre":  "Soporte para Cobb Accessport en la rejilla del tablero – Subaru WRX / STI (2015–2021)",
+                          "desc":  "Cambia la rejilla del desempañador por una que lleva el Accessport a la vista.",
+                          "vehiculo":  "Subaru WRX / WRX STI VA (2015–2021)",
+                          "detalle":  "Entra a presión, sin tornillos, y la salida de aire sigue funcionando. El Accessport no va incluido.",
+                          "asa":  true,
+                          "codigo":  "CARRO-226",
+                          "autos":  [
+                                        "Subaru|WRX / STI|2015|2021"
+                                    ]
+                      },
+                      {
+                          "id":  2181118,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "nombre":  "Snorkel de admisión estilo Cup Car – Toyota GR86 / Subaru BRZ (2022 en adelante)",
+                          "desc":  "Libera la entrada de aire de la caja original y le da más sonido al motor.",
+                          "vehiculo":  "Toyota GR86 / Subaru BRZ (2022 en adelante)",
+                          "detalle":  "Si queda flojo en la caja original, se sella con cinta de espuma delgada.",
+                          "asa":  true,
+                          "codigo":  "CARRO-227",
+                          "autos":  [
+                                        "Toyota|GR86|2022|",
+                                        "Subaru|BRZ|2022|"
+                                    ]
+                      },
+                      {
+                          "id":  2340770,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  9,
+                          "nombre":  "Consola central estilo Votex – Volkswagen Golf / Jetta Mk2",
+                          "desc":  "Réplica de la consola Votex de la época, con espacio para accesorios y botones.",
+                          "vehiculo":  "Volkswagen Golf / Jetta Mk2 (1983–1992)",
+                          "detalle":  "Tiene varias versiones de panel; le ayudamos a escoger la que calza con lo que quiere montar.",
+                          "asa":  true,
+                          "codigo":  "CARRO-228",
+                          "autos":  [
+                                        "Volkswagen|Golf|1983|1992",
+                                        "Volkswagen|Jetta|1983|1992"
+                                    ]
+                      },
+                      {
+                          "id":  2534977,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  11,
+                          "nombre":  "Toma de aire detrás de la parrilla – BMW Serie 1 a 4 (F20 a F36)",
+                          "desc":  "Recoge aire desde la parrilla y lo lleva a la admisión, sin modificar el carro.",
+                          "vehiculo":  "BMW Serie 1, 2, 3 y 4 de chasis F; confirmada en M140i y M240i",
+                          "detalle":  "Solo se quita la parrilla para instalarla. En otros modelos F hay que confirmar medidas antes.",
+                          "asa":  true,
+                          "codigo":  "CARRO-229",
+                          "autos":  [
+                                        "BMW|Serie 1|2012|2019",
+                                        "BMW|Serie 2|2014|2021",
+                                        "BMW|Serie 3|2012|2019",
+                                        "BMW|Serie 4|2014|2020"
+                                    ]
+                      },
+                      {
+                          "id":  2771143,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "nombre":  "Soporte superior del radiador – BMW E36",
+                          "desc":  "Reemplaza el soporte original quebrado o perdido y deja firme el radiador.",
+                          "vehiculo":  "BMW Serie 3 E36 (1990–2000)",
+                          "detalle":  "Va atornillado. El tornillo y la arandela no van incluidos.",
+                          "asa":  true,
+                          "codigo":  "CARRO-230",
+                          "autos":  [
+                                        "BMW|Serie 3|1990|2000"
+                                    ]
+                      },
+                      {
+                          "id":  2970913,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  9,
+                          "nombre":  "Tapas de neblinera con ducto para bumper Prodrive – Subaru Impreza WRX Bugeye",
+                          "desc":  "Cubren el espacio de la neblinera y llevan aire al enfriador de aceite o a la admisión.",
+                          "vehiculo":  "Subaru Impreza WRX / STI Bugeye (2000–2002) con bumper Prodrive",
+                          "detalle":  "Solo sirven con el bumper Prodrive, no con el original. Las dos mitades van pegadas; los pernos no van incluidos.",
+                          "asa":  true,
+                          "codigo":  "CARRO-231",
+                          "autos":  [
+                                        "Subaru|Impreza|2000|2002"
+                                    ]
+                      },
+                      {
+                          "id":  3054337,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "nombre":  "Spoiler ducktail – BMW E46 sedán",
+                          "desc":  "Alerón corto que sigue la línea del baúl, diseñado sobre un escaneo del carro.",
+                          "vehiculo":  "BMW Serie 3 E46 sedán (1998–2005)",
+                          "detalle":  "Se hace en secciones que se unen; se lija y se pinta antes de instalarlo.",
+                          "asa":  true,
+                          "codigo":  "CARRO-232",
+                          "autos":  [
+                                        "BMW|Serie 3|1998|2005"
+                                    ]
+                      },
+                      {
+                          "id":  3103423,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  12,
+                          "nombre":  "Ducto de admisión para kit Forge – Volkswagen Golf R32 Mk5",
+                          "desc":  "Reemplaza el ducto del kit Forge y alimenta el filtro con aire del frente.",
+                          "vehiculo":  "Volkswagen Golf R32 Mk5 (2004–2008) con admisión Forge Motorsport",
+                          "detalle":  "Se hace en material que aguanta el calor del motor. El filtro y las abrazaderas no van incluidos.",
+                          "asa":  true,
+                          "codigo":  "CARRO-233",
+                          "autos":  [
+                                        "Volkswagen|Golf|2004|2008"
+                                    ]
+                      },
+                      {
+                          "id":  3360460,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  13,
+                          "nombre":  "Lip delantero – Honda Civic EK / EJ facelift (1999–2000)",
+                          "desc":  "Labio completo para el bumper delantero que baja la línea del carro.",
+                          "vehiculo":  "Honda Civic EK / EJ facelift (1999–2000)",
+                          "detalle":  "Son 8 secciones con pines que se pegan y se masillan; queda listo para pintar.",
+                          "asa":  true,
+                          "codigo":  "CARRO-234",
+                          "autos":  [
+                                        "Honda|Civic|1999|2000"
+                                    ]
+                      },
+                      {
+                          "id":  3527344,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  11,
+                          "nombre":  "Ventilas para las ventanas – Honda Civic EK / EJ (1996–2000)",
+                          "desc":  "Dejan pasar aire a la cabina sin bajar el vidrio, con rejilla tipo panal.",
+                          "vehiculo":  "Honda Civic EK / EJ (1996–2000)",
+                          "detalle":  "Pensadas para carros de pista y proyectos. Díganos cuántas puertas tiene su Civic.",
+                          "asa":  true,
+                          "codigo":  "CARRO-235",
+                          "autos":  [
+                                        "Honda|Civic|1996|2000"
+                                    ]
+                      },
+                      {
+                          "id":  946340,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  10,
+                          "nombre":  "Toma de aire detrás de la parrilla – BMW Serie 3 E90 / E91 / E92 / E93",
+                          "desc":  "Lleva más aire del frente hacia la admisión, sin perforar nada.",
+                          "vehiculo":  "BMW Serie 3 E90 / E91 / E92 / E93 (2005–2013)",
+                          "detalle":  "Sirve para todos los motores; en 335i y 335d se hace en material resistente al calor.",
+                          "asa":  true,
+                          "codigo":  "CARRO-236",
+                          "autos":  [
+                                        "BMW|Serie 3|2005|2013"
+                                    ]
+                      },
+                      {
+                          "id":  "c1946733",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  18,
+                          "ext":  "jpg",
+                          "nombre":  "Ventilas de guardafango Time Attack – Toyota GR Supra A90",
+                          "desc":  "Sacan el aire atrapado sobre las llantas delanteras y ayudan a enfriar los frenos.",
+                          "vehiculo":  "Toyota GR Supra A90 (2019 en adelante)",
+                          "detalle":  "Hay que cortar la carrocería: el diseño trae plantilla de corte y conviene que las instale un profesional.",
+                          "asa":  true,
+                          "codigo":  "CARRO-237",
+                          "autos":  [
+                                        "Toyota|GR Supra|2019|"
+                                    ]
+                      },
+                      {
+                          "id":  "c3453822",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Toma de aire en lugar del faro – Audi TT / TTS / TT RS Mk3",
+                          "desc":  "Reemplaza el faro por una entrada de aire, con o sin la línea de diseño.",
+                          "vehiculo":  "Audi TT / TTS / TT RS 8S (2014–2023)",
+                          "detalle":  "Para izquierda o derecha. Es para pista: ese lado queda sin luz, y necesita bases de metal para los tornillos.",
+                          "asa":  true,
+                          "codigo":  "CARRO-238",
+                          "autos":  [
+                                        "Audi|TT|2014|2023"
+                                    ]
+                      },
+                      {
+                          "id":  "c4470519",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  7,
+                          "ext":  "jpg",
+                          "nombre":  "Ductos de aire con rejilla de panal para el bumper M – BMW E36",
+                          "desc":  "Par de ductos que llevan aire al motor o a los frenos, con rejilla de panal al frente.",
+                          "vehiculo":  "BMW Serie 3 E36 (1990–2000) con bumper M",
+                          "detalle":  "Izquierdo y derecho, con salida de 50 o 72 mm. La manguera no va incluida.",
+                          "asa":  true,
+                          "codigo":  "CARRO-239",
+                          "autos":  [
+                                        "BMW|Serie 3|1990|2000"
+                                    ]
+                      },
+                      {
+                          "id":  "c1653374",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  9,
+                          "ext":  "jpg",
+                          "nombre":  "Moldura del bumper delantero con tapa del gancho de remolque – BMW E36",
+                          "desc":  "Reemplaza la moldura del bumper que se pierde o se quiebra con los golpes.",
+                          "vehiculo":  "BMW Serie 3 E36 (1990–2000)",
+                          "detalle":  "Antes de hacerla confirmamos el lado y la versión de su bumper con una foto.",
+                          "asa":  true,
+                          "codigo":  "CARRO-240",
+                          "autos":  [
+                                        "BMW|Serie 3|1990|2000"
+                                    ]
+                      },
+                      {
+                          "id":  "c2152557",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  7,
+                          "ext":  "jpg",
+                          "nombre":  "Protector de calor para filtro de alto flujo – BMW E36 / Z3 / M Roadster",
+                          "desc":  "Separa el filtro del calor del motor para que respire aire más fresco.",
+                          "vehiculo":  "BMW E36, Z3 y M Roadster de 6 cilindros (328i a 3.0i)",
+                          "detalle":  "Se hace en material resistente al calor. El filtro no va incluido.",
+                          "asa":  true,
+                          "codigo":  "CARRO-241",
+                          "autos":  [
+                                        "BMW|Serie 3|1990|2000",
+                                        "BMW|Z3|1996|2002"
+                                    ]
+                      },
+                      {
+                          "id":  "c1736479",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  10,
+                          "ext":  "jpg",
+                          "nombre":  "Ductos de aire para el bumper M – BMW E36",
+                          "desc":  "Par de ductos que encajan en el bumper para llevar aire al motor o a los frenos.",
+                          "vehiculo":  "BMW Serie 3 E36 (1990–2000) con bumper M",
+                          "detalle":  "Izquierdo y derecho, con salida de 50 o 72 mm. La manguera no va incluida.",
+                          "asa":  true,
+                          "codigo":  "CARRO-242",
+                          "autos":  [
+                                        "BMW|Serie 3|1990|2000"
+                                    ]
+                      },
+                      {
+                          "id":  "c1859239",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  13,
+                          "ext":  "jpg",
+                          "nombre":  "Engranaje del motor del elevavidrios – BMW E30 / E36",
+                          "desc":  "Reemplaza el piñón gastado que deja el vidrio sin subir ni bajar.",
+                          "vehiculo":  "BMW Serie 3 E30 (1982–1994) y E36 (1990–2000)",
+                          "detalle":  "Repuesto difícil de conseguir. Mándenos una foto del suyo para confirmar que es el mismo.",
+                          "asa":  true,
+                          "codigo":  "CARRO-243",
+                          "autos":  [
+                                        "BMW|Serie 3|1982|2000"
+                                    ]
+                      },
+                      {
+                          "id":  "c4198163",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Marcos dobles de halógeno para el bumper – BMW M3 E46",
+                          "desc":  "Par de marcos con dos aberturas por lado, para halógenos o para llevar aire.",
+                          "vehiculo":  "BMW M3 E46 (2000–2006)",
+                          "detalle":  "Diseñados para la abertura del bumper original del M3. Los halógenos no van incluidos.",
+                          "asa":  true,
+                          "codigo":  "CARRO-244",
+                          "autos":  [
+                                        "BMW|Serie 3|2000|2006"
+                                    ]
+                      },
+                      {
+                          "id":  "c4819719",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Tubo de admisión al turbo con sensor MAF – BMW E92 320d (N47)",
+                          "desc":  "Une el filtro con el turbo en línea directa y conserva el sensor MAF original.",
+                          "vehiculo":  "BMW Serie 3 E92 con motor N47 2.0 diésel",
+                          "detalle":  "Diseñado con escaneo 3D del motor. El filtro y los acoples no van incluidos.",
+                          "asa":  true,
+                          "codigo":  "CARRO-245",
+                          "autos":  [
+                                        "BMW|Serie 3|2007|2013"
+                                    ]
+                      },
+                      {
+                          "id":  "c2220980",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  1,
+                          "ext":  "jpg",
+                          "nombre":  "Rejilla redonda de aire del tablero – Mercedes-Benz Clase C W204",
+                          "desc":  "Reemplaza la rejilla de las esquinas del tablero cuando se quiebra o se pierde.",
+                          "vehiculo":  "Mercedes-Benz Clase C W204 (2007–2014)",
+                          "detalle":  "Hecha a partir de una pieza original escaneada. Sirve para el lado izquierdo y el derecho.",
+                          "asa":  true,
+                          "codigo":  "CARRO-246",
+                          "autos":  [
+                                        "Mercedes-Benz|Clase C|2007|2014"
+                                    ]
+                      },
+                      {
+                          "id":  "c2286712",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Adaptador de admisión de aire frío con sensor MAF – Ford Fiesta 1.6 Sigma",
+                          "desc":  "Permite montar un filtro de 3 pulgadas y conservar el sensor de aire original.",
+                          "vehiculo":  "Ford Fiesta 1.6 aspirado (S, SE, SE Plus y Titanium) con sensor MAF0034",
+                          "detalle":  "No sirve para el Fiesta ST ni motores EcoBoost. En Focus y Ka 1.6 falta confirmarlo. El filtro no va incluido.",
+                          "asa":  true,
+                          "codigo":  "CARRO-247",
+                          "autos":  [
+                                        "Ford|Fiesta|2011|2019"
+                                    ]
+                      },
+                      {
+                          "id":  "c5051233",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  13,
+                          "ext":  "jpg",
+                          "nombre":  "Ductos para enfriador de aceite y frenos – Subaru WRX / STI GR y GV",
+                          "desc":  "Llevan aire del bumper al enfriador de aceite y a los frenos.",
+                          "vehiculo":  "Subaru WRX (2011–2014) y WRX STI (2008–2014)",
+                          "detalle":  "Para enfriadores Setrab o Mocal serie 6 de 25 filas. Hay que recortar el bumper; el enfriador no va incluido.",
+                          "asa":  true,
+                          "codigo":  "CARRO-248",
+                          "autos":  [
+                                        "Subaru|WRX / STI|2008|2014"
+                                    ]
+                      },
+                      {
+                          "id":  "c2795832",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  5,
+                          "ext":  "jpg",
+                          "nombre":  "Ducto de aire en lugar del faro y la direccional – BMW E36 coupé / M3 / convertible",
+                          "desc":  "Convierte el espacio del faro en una toma de aire y le quita peso al frente.",
+                          "vehiculo":  "BMW Serie 3 E36 coupé, M3 y convertible (1990–2000)",
+                          "detalle":  "No sirve para sedán, compact ni touring. Es para pista: ese lado queda sin luces.",
+                          "asa":  true,
+                          "codigo":  "CARRO-249",
+                          "autos":  [
+                                        "BMW|Serie 3|1990|2000"
+                                    ]
+                      },
+                      {
+                          "id":  "c2795891",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  5,
+                          "ext":  "jpg",
+                          "nombre":  "Ventila central del capó – Mitsubishi Lancer Evolution X",
+                          "desc":  "Reemplaza la ventila central del capó o completa un capó estilo Evo X.",
+                          "vehiculo":  "Mitsubishi Lancer Evolution X y capós estilo Evo X",
+                          "detalle":  "El borde puede variar un poco de la original, así que se ajusta antes de pintar.",
+                          "asa":  true,
+                          "codigo":  "CARRO-250",
+                          "autos":  [
+                                        "Mitsubishi|Lancer|2008|2015"
+                                    ]
+                      },
+                      {
+                          "id":  "c3846457",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  8,
+                          "ext":  "jpg",
+                          "nombre":  "Toma de aire en el faro con espacio para proyector – Subaru Impreza Blobeye",
+                          "desc":  "Lleva aire del frente a la admisión y deja lugar para un proyector.",
+                          "vehiculo":  "Subaru Impreza WRX / STI Blobeye (2003–2005)",
+                          "detalle":  "Para izquierda o derecha. El proyector no va incluido.",
+                          "asa":  true,
+                          "codigo":  "CARRO-251",
+                          "autos":  [
+                                        "Subaru|Impreza|2003|2005"
+                                    ]
+                      },
+                      {
+                          "id":  "c3780914",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Toma de aire en el faro – Subaru Impreza Bugeye",
+                          "desc":  "Reemplaza el faro por una entrada de aire directa a la admisión.",
+                          "vehiculo":  "Subaru Impreza WRX / STI Bugeye (2000–2002)",
+                          "detalle":  "Para izquierda o derecha. Es para pista: ese lado queda sin luz.",
+                          "asa":  true,
+                          "codigo":  "CARRO-252",
+                          "autos":  [
+                                        "Subaru|Impreza|2000|2002"
+                                    ]
+                      },
+                      {
+                          "id":  "c4597232",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Tapas de neblinera – Subaru Impreza Bugeye",
+                          "desc":  "Par de tapas para cerrar el espacio de las neblineras cuando faltan las originales.",
+                          "vehiculo":  "Subaru Impreza WRX / STI Bugeye (2000–2002)",
+                          "detalle":  "Izquierda y derecha, hechas a partir de una tapa original.",
+                          "asa":  true,
+                          "codigo":  "CARRO-253",
+                          "autos":  [
+                                        "Subaru|Impreza|2000|2002"
+                                    ]
+                      },
+                      {
+                          "id":  "c4749452",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  7,
+                          "ext":  "jpg",
+                          "nombre":  "Toma de aire frío de 4 pulgadas en el faro – Subaru WRX / STI Stinkeye",
+                          "desc":  "Lleva aire fresco a la admisión por una salida de 4 pulgadas (102 mm).",
+                          "vehiculo":  "Subaru Impreza WRX / STI Stinkeye (2008–2014)",
+                          "detalle":  "Para izquierda o derecha. Es para pista: reemplaza el faro de ese lado.",
+                          "asa":  true,
+                          "codigo":  "CARRO-254",
+                          "autos":  [
+                                        "Subaru|WRX / STI|2008|2014"
+                                    ]
+                      },
+                      {
+                          "id":  "c4807142",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  11,
+                          "ext":  "jpg",
+                          "nombre":  "Marcos de neblinera – Subaru WRX (2015–2017)",
+                          "desc":  "Reemplazan los marcos del bumper delantero que se quiebran con los golpes.",
+                          "vehiculo":  "Subaru WRX VA (2015–2017)",
+                          "detalle":  "Izquierdo (57731VA000) y derecho (57731VA010), sacados de piezas originales escaneadas.",
+                          "asa":  true,
+                          "codigo":  "CARRO-255",
+                          "autos":  [
+                                        "Subaru|WRX / STI|2015|2017"
+                                    ]
+                      },
+                      {
+                          "id":  "c1710766",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Ducto de admisión de aire frío – Toyota GR Supra A90",
+                          "desc":  "Lleva aire fresco del frente directo a la caja del filtro.",
+                          "vehiculo":  "Toyota GR Supra A90 (2019 en adelante)",
+                          "detalle":  "Con toma grande, pequeña o sin toma. Hay que abrir un agujero en la cubierta del radiador.",
+                          "asa":  true,
+                          "codigo":  "CARRO-256",
+                          "autos":  [
+                                        "Toyota|GR Supra|2019|"
+                                    ]
+                      },
+                      {
+                          "id":  "c4920395",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  5,
+                          "ext":  "jpg",
+                          "nombre":  "Ducto de admisión Ram Air – Volkswagen Golf Mk5 / Mk6 y Audi A3 8P",
+                          "desc":  "Reemplaza la toma de aire original por una más abierta, sin modificar el carro.",
+                          "vehiculo":  "Volkswagen Golf Mk5 / Mk6, Scirocco y Audi A3 8P (2003–2013)",
+                          "detalle":  "Usa los puntos de montaje originales. Díganos el motor para confirmar que le queda.",
+                          "asa":  true,
+                          "codigo":  "CARRO-257",
+                          "autos":  [
+                                        "Volkswagen|Golf|2003|2013",
+                                        "Audi|A3|2003|2013"
+                                    ]
+                      },
+                      {
+                          "id":  "c4604416",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Toma de aire en lugar del faro – Volkswagen Golf Mk6",
+                          "desc":  "Convierte el espacio del faro en una entrada de aire; hay dos versiones.",
+                          "vehiculo":  "Volkswagen Golf Mk6 (2008–2013)",
+                          "detalle":  "Se fija en tres puntos. Es para pista: ese lado queda sin luz.",
+                          "asa":  true,
+                          "codigo":  "CARRO-258",
+                          "autos":  [
+                                        "Volkswagen|Golf|2008|2013"
+                                    ]
+                      },
+                      {
+                          "id":  "c4015496",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Toma de aire en lugar del faro – Volkswagen Golf Mk5",
+                          "desc":  "Convierte el espacio del faro izquierdo en una entrada de aire.",
+                          "vehiculo":  "Volkswagen Golf Mk5 (2003–2008)",
+                          "detalle":  "Lado izquierdo, con o sin línea y con base para luz. Es para pista, y se prueba en el carro antes de pintarla.",
+                          "asa":  true,
+                          "codigo":  "CARRO-259",
+                          "autos":  [
+                                        "Volkswagen|Golf|2003|2008"
+                                    ]
                       }
                   ],
     "destacadas":  [
@@ -4885,7 +5462,7 @@
                    ],
     "ultimoCodigo":  {
                          "CAM":  8,
-                         "CARRO":  220,
+                         "CARRO":  259,
                          "COC":  13,
                          "GAME":  17,
                          "HOG":  10,
