@@ -1,0 +1,28 @@
+/* Piezas por aprobar: tarjetas con foto grande y tres respuestas. */
+.buscar.tres { grid-template-columns: 1fr 240px 200px; }
+.cargar { position: relative; overflow: hidden; }
+.cargar input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.cargar:focus-within { outline: 3px solid var(--focus); outline-offset: 2px; }
+.tarjetas { list-style: none; margin: 0 0 48px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.tarjeta { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; content-visibility: auto; contain-intrinsic-size: auto 460px; }
+.tarjeta .foto { position: relative; display: block; aspect-ratio: 4 / 3; background: #e9e9e4; }
+.tarjeta .foto img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.tarjeta .txt { flex: 1; padding: 14px 16px 12px; display: grid; gap: 6px; align-content: start; }
+.tarjeta b { font: 700 16px/1.3 var(--display); overflow-wrap: anywhere; }
+.tarjeta .carro { font-size: 14px; font-weight: 500; }
+.tarjeta .dato { font-size: 13px; color: var(--muted); }
+.tarjeta .dato a { color: inherit; }
+.tarjeta p { margin: 0; font-size: 14px; }
+.resp { display: grid; grid-template-columns: 1fr 1.25fr 1fr; border-top: 1px solid var(--line); }
+.resp button { min-height: 48px; border: 0; border-left: 1px solid var(--line); background: transparent; color: var(--ink); font: 700 14px var(--body); cursor: pointer; padding: 6px; }
+.resp button:first-child { border-left: 0; }
+.resp button:hover { background: #f1f1ec; }
+.resp button:focus-visible { outline: 3px solid var(--focus); outline-offset: -3px; }
+.resp button[data-e="si"][aria-pressed="true"] { background: #1d6b34; color: #fff; }
+.resp button[data-e="foto"][aria-pressed="true"] { background: #f2c230; color: #1a1a17; }
+.resp button[data-e="no"][aria-pressed="true"] { background: #6b6b64; color: #fff; }
+@media (max-width: 760px) {
+  .buscar.tres { grid-template-columns: 1fr 1fr; }
+  .buscar.tres .search { grid-column: 1 / -1; }
+  .tarjetas { grid-template-columns: 1fr; }
+}
