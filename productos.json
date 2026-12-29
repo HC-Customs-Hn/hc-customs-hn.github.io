@@ -5788,6 +5788,493 @@
                           "autos":  [
                                         "Mercedes-Benz|Clase E|2003|2006"
                                     ]
+                      },
+                      {
+                          "id":  "c4705182",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Ductos de aire en las neblineras – Subaru Impreza WRX Bugeye",
+                          "desc":  "Van en el lugar de las neblineras y meten aire fresco por el bumper.",
+                          "vehiculo":  "Subaru Impreza WRX sedán Bugeye (2002–2003)",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-282",
+                          "autos":  [
+                                        "Subaru|Impreza|2002|2003"
+                                    ]
+                      },
+                      {
+                          "id":  "c1879781",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Ductos de aire del bumper – Volkswagen Golf / Jetta Mk2",
+                          "desc":  "Llevan aire del bumper hacia los frenos o el motor.",
+                          "vehiculo":  "Volkswagen Golf y Jetta Mk2 (1983–1992)",
+                          "detalle":  "Salida para manguera de 55 mm. La manguera no va incluida. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-283",
+                          "autos":  [
+                                        "Volkswagen|Golf|1983|1992",
+                                        "Volkswagen|Jetta|1983|1992"
+                                    ]
+                      },
+                      {
+                          "id":  "c3334937",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Toma de aire en el faro alto – BMW E30",
+                          "desc":  "Va en el lugar del faro alto y mete aire de frente a la admisión.",
+                          "vehiculo":  "BMW Serie 3 E30 (1982–1994)",
+                          "detalle":  "Díganos si la quiere del lado izquierdo o del derecho. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-284",
+                          "autos":  [
+                                        "BMW|Serie 3|1982|1994"
+                                    ]
+                      },
+                      {
+                          "id":  "c5155430",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Caja de filtro de aire con tapa transparente – Audi S3 8L / TT Mk1",
+                          "desc":  "Caja cerrada para el filtro, con tapa transparente para verlo.",
+                          "vehiculo":  "Audi S3 8L y TT Mk1",
+                          "detalle":  "Mándenos fotos del motor para confirmar que calza. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-285",
+                          "autos":  [
+                                        "Audi|A3|1996|2003",
+                                        "Audi|TT|1998|2006"
+                                    ]
+                      },
+                      {
+                          "id":  "c1248960",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Ductos de aire del bumper – Nissan 350Z",
+                          "desc":  "Llevan aire fresco desde las entradas del bumper.",
+                          "vehiculo":  "Nissan 350Z (2003–2008)",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Mándenos una foto del bumper para confirmar. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-286",
+                          "autos":  [
+                                        "Nissan|350Z|2003|2008"
+                                    ]
+                      },
+                      {
+                          "id":  "c2010807",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Toma de aire frío – Ford Fiesta ST",
+                          "desc":  "Lleva aire fresco del frente directo a la admisión.",
+                          "vehiculo":  "Ford Fiesta ST",
+                          "detalle":  "Mándenos una foto del motor y el año para confirmar. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-287",
+                          "autos":  [
+                                        "Ford|Fiesta||"
+                                    ]
+                      },
+                      {
+                          "id":  "c3167575",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Ducto de aire delantero – Volkswagen Golf Mk4",
+                          "desc":  "Lleva el aire del frente hacia la caja del filtro.",
+                          "vehiculo":  "Volkswagen Golf Mk4 (1997–2004)",
+                          "detalle":  "Mándenos una foto de su ducto o del espacio para confirmar. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-288",
+                          "autos":  [
+                                        "Volkswagen|Golf|1997|2004"
+                                    ]
+                      },
+                      {
+                          "id":  "c4984208",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Toma de aire en el faro – Toyota Altezza / Lexus IS",
+                          "desc":  "Va en el faro y mete aire de frente a la admisión.",
+                          "vehiculo":  "Toyota Altezza y Lexus IS",
+                          "detalle":  "Mándenos una foto del faro y el año para confirmar que calza. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-289",
+                          "autos":  [
+                                        "Toyota|Altezza||",
+                                        "Lexus|IS||"
+                                    ]
+                      },
+                      {
+                          "id":  "c2400035",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Ductos de freno del bumper – Honda S2000 AP1",
+                          "desc":  "Van en el bumper y llevan aire fresco a los frenos.",
+                          "vehiculo":  "Honda S2000 AP1 (1999–2003)",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. La manguera no va incluida. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-290",
+                          "autos":  [
+                                        "Honda|S2000|1999|2003"
+                                    ]
+                      },
+                      {
+                          "id":  "c4588577",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Ductos de freno del bumper – Hyundai Veloster N",
+                          "desc":  "Van en el bumper y llevan aire fresco a los frenos.",
+                          "vehiculo":  "Hyundai Veloster N (2018–2022)",
+                          "detalle":  "Díganos de qué lado lo necesita. La manguera no va incluida. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-291",
+                          "autos":  [
+                                        "Hyundai|Veloster|2018|2022"
+                                    ]
+                      },
+                      {
+                          "id":  "c1742777",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Ducto de aire del bumper delantero – MINI Cooper S R56",
+                          "desc":  "Repone el ducto que va detrás del bumper delantero.",
+                          "vehiculo":  "MINI Cooper S R56 (2010–2013)",
+                          "detalle":  "Mándenos una foto de su bumper para confirmar. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-292",
+                          "autos":  [
+                                        "MINI|Cooper R56|2010|2013"
+                                    ]
+                      },
+                      {
+                          "id":  "c5028440",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Marco del ducto de aire delantero, lado derecho – MINI R55 a R59",
+                          "desc":  "Repone el marco del bumper cuando se quiebra o se pierde.",
+                          "vehiculo":  "MINI Cooper S y JCW R55, R56, R57, R58 y R59",
+                          "detalle":  "Es el del lado derecho. Mándenos una foto de su bumper para confirmar. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-293",
+                          "autos":  [
+                                        "MINI|Cooper R56||",
+                                        "MINI|John Cooper Works||"
+                                    ]
+                      },
+                      {
+                          "id":  "c3479646",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Toma de aire en lugar del faro – Honda S2000 AP1",
+                          "desc":  "Va en el lugar del faro y mete aire de frente al motor.",
+                          "vehiculo":  "Honda S2000 AP1 (1999–2003)",
+                          "detalle":  "Para pista o proyecto, porque ocupa el espacio del faro. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-294",
+                          "autos":  [
+                                        "Honda|S2000|1999|2003"
+                                    ]
+                      },
+                      {
+                          "id":  "c2937775",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Ventila de capó estilo 22B – Subaru Impreza GC8 / GF8",
+                          "desc":  "Ayuda a sacar el calor del motor, con el look del 22B.",
+                          "vehiculo":  "Subaru Impreza GC8 y GF8 (1992–2000)",
+                          "detalle":  "Mándenos una foto de su capó para confirmar que calza. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-295",
+                          "autos":  [
+                                        "Subaru|Impreza|1992|2000"
+                                    ]
+                      },
+                      {
+                          "id":  "c4162322",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Toma de aire en el faro, boca grande – Subaru Impreza GC8 V3 / V4",
+                          "desc":  "Va en el faro y mete bastante aire de frente al motor.",
+                          "vehiculo":  "Subaru Impreza GC8 V3 y V4 (1996–1998)",
+                          "detalle":  "Díganos de qué lado la necesita. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-296",
+                          "autos":  [
+                                        "Subaru|Impreza|1996|1998"
+                                    ]
+                      },
+                      {
+                          "id":  "c2350699",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Toma de aire en el faro con proyector – Subaru Impreza GC8 V5 / V6",
+                          "desc":  "Mete aire de frente al motor y deja espacio para un proyector.",
+                          "vehiculo":  "Subaru Impreza GC8 V5 y V6 (1998–2000)",
+                          "detalle":  "El proyector no va incluido. Díganos de qué lado la necesita. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-297",
+                          "autos":  [
+                                        "Subaru|Impreza|1998|2000"
+                                    ]
+                      },
+                      {
+                          "id":  "c3990884",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Toma de aire en el faro con proyector – Subaru WRX / STI",
+                          "desc":  "Mete aire de frente al motor y deja espacio para un proyector.",
+                          "vehiculo":  "Subaru Impreza WRX y STI (2008–2014)",
+                          "detalle":  "El proyector no va incluido. Díganos de qué lado la necesita. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-298",
+                          "autos":  [
+                                        "Subaru|WRX / STI|2008|2014"
+                                    ]
+                      },
+                      {
+                          "id":  "c2292933",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Tapas de las torres de suspensión – Toyota GT86 / Subaru BRZ",
+                          "desc":  "Tapan el centro de la torre para que no entre polvo ni agua.",
+                          "vehiculo":  "Toyota GT86 y Subaru BRZ (2012–2020)",
+                          "detalle":  "Se hacen en par. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-299",
+                          "autos":  [
+                                        "Toyota|GT86|2012|2020",
+                                        "Subaru|BRZ|2012|2020",
+                                        "Scion|FR-S|2013|2016"
+                                    ]
+                      },
+                      {
+                          "id":  "c3992060",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Toma de aire en el faro – Volkswagen Golf Mk7",
+                          "desc":  "Va en el faro y mete aire de frente a la admisión.",
+                          "vehiculo":  "Volkswagen Golf Mk7 (2012–2020)",
+                          "detalle":  "Mándenos una foto del faro para confirmar la versión. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-300",
+                          "autos":  [
+                                        "Volkswagen|Golf|2012|2020"
+                                    ]
+                      },
+                      {
+                          "id":  "c4700979",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Toma de aire en lugar del faro – Volkswagen Golf Mk7",
+                          "desc":  "Ocupa todo el espacio del faro y mete aire de frente a la admisión.",
+                          "vehiculo":  "Volkswagen Golf Mk7 (2012–2020)",
+                          "detalle":  "Para pista o proyecto, porque reemplaza el faro completo. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-301",
+                          "autos":  [
+                                        "Volkswagen|Golf|2012|2020"
+                                    ]
+                      },
+                      {
+                          "id":  2178720,
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "nombre":  "Toma de aire en el faro con direccional ajustable – BMW E36",
+                          "desc":  "Mete aire de frente a la admisión sin perder la direccional.",
+                          "vehiculo":  "BMW Serie 3 E36 (1990–2000)",
+                          "detalle":  "Mándenos una foto del faro y díganos de qué lado la necesita. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-302",
+                          "ext":  "jpg",
+                          "autos":  [
+                                        "BMW|Serie 3|1990|2000"
+                                    ]
+                      },
+                      {
+                          "id":  "c1209579",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Ducto de freno de repuesto – BMW Serie 3 E90 facelift",
+                          "desc":  "Repone el ducto que lleva aire del bumper a los frenos.",
+                          "vehiculo":  "BMW Serie 3 E90 y E91 facelift (2009–2012)",
+                          "detalle":  "Mándenos una foto de su bumper y díganos de qué lado lo necesita. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-303",
+                          "autos":  [
+                                        "BMW|Serie 3|2009|2012"
+                                    ]
+                      },
+                      {
+                          "id":  "c5232865",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Tapas de espejo estilo M3 – BMW Serie 3 E90 / E91",
+                          "desc":  "Cambian la tapa del espejo por la de estilo M3.",
+                          "vehiculo":  "BMW Serie 3 E90 y E91 (2009–2012)",
+                          "detalle":  "Se hacen en par, izquierda y derecha. Se pueden pintar. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-304",
+                          "autos":  [
+                                        "BMW|Serie 3|2009|2012"
+                                    ]
+                      },
+                      {
+                          "id":  "c1998516",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Ducto de aire frío – BMW 330i F30",
+                          "desc":  "Lleva más aire fresco del frente a la caja del filtro.",
+                          "vehiculo":  "BMW 330i y 330i xDrive F30 (2016–2018), motor B48",
+                          "detalle":  "Es para el motor B48. Díganos el año y el motor para confirmar. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-305",
+                          "autos":  [
+                                        "BMW|Serie 3|2016|2018"
+                                    ]
+                      },
+                      {
+                          "id":  "c5343154",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Ducto de freno izquierdo – BMW Serie 5 E60 / E61 M Sport",
+                          "desc":  "Repone el ducto que lleva aire del bumper a los frenos.",
+                          "vehiculo":  "BMW Serie 5 E60 y E61 con bumper M Sport (2003–2010)",
+                          "detalle":  "Es el del lado izquierdo. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-306",
+                          "autos":  [
+                                        "BMW|Serie 5|2003|2010"
+                                    ]
+                      },
+                      {
+                          "id":  "c2935515",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Rejilla de neblinera estilo M5 – BMW Serie 5 E60",
+                          "desc":  "Le da el look del M5 a las entradas del bumper delantero.",
+                          "vehiculo":  "BMW Serie 5 E60 y E61 (2003–2010)",
+                          "detalle":  "Mándenos una foto de su bumper para confirmar. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-307",
+                          "autos":  [
+                                        "BMW|Serie 5|2003|2010"
+                                    ]
+                      },
+                      {
+                          "id":  "c4826583",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Punta izquierda del bumper trasero – Jeep Wrangler JL / Gladiator",
+                          "desc":  "Repone la punta del bumper trasero cuando se quiebra o se pierde.",
+                          "vehiculo":  "Jeep Wrangler JL y Gladiator JT Rubicon (2018 en adelante)",
+                          "detalle":  "Es la del lado izquierdo. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-308",
+                          "autos":  [
+                                        "Jeep|Wrangler|2018|",
+                                        "Jeep|Gladiator|2019|"
+                                    ]
+                      },
+                      {
+                          "id":  "c4218109",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Tapa de la punta del bumper trasero – Jeep Cherokee XJ",
+                          "desc":  "Repone la tapa plástica de la punta del bumper trasero.",
+                          "vehiculo":  "Jeep Cherokee XJ (1984–1996)",
+                          "detalle":  "Díganos de qué lado la necesita. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-309",
+                          "autos":  [
+                                        "Jeep|Cherokee|1984|1996"
+                                    ]
+                      },
+                      {
+                          "id":  "c4103610",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Tapa de la punta del bumper delantero – Jeep Cherokee XJ",
+                          "desc":  "Repone la tapa plástica de la punta del bumper delantero.",
+                          "vehiculo":  "Jeep Cherokee XJ (1984–1996)",
+                          "detalle":  "Díganos de qué lado la necesita. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-310",
+                          "autos":  [
+                                        "Jeep|Cherokee|1984|1996"
+                                    ]
+                      },
+                      {
+                          "id":  "c1715104",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Tapa de la puerta delantera izquierda – Mercedes-Benz Clase E W211",
+                          "desc":  "Repone la tapa interior de la puerta cuando se quiebra o se pierde.",
+                          "vehiculo":  "Mercedes-Benz Clase E W211 (2002–2009)",
+                          "detalle":  "Es la del lado izquierdo. Mándenos una foto para confirmar. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-311",
+                          "autos":  [
+                                        "Mercedes-Benz|Clase E|2002|2009"
+                                    ]
+                      },
+                      {
+                          "id":  "c3577588",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Rejilla de neblinera – Mercedes-Benz Clase E W211",
+                          "desc":  "Repone la rejilla del bumper delantero cuando se quiebra o se pierde.",
+                          "vehiculo":  "Mercedes-Benz Clase E W211 (2007–2009)",
+                          "detalle":  "Díganos de qué lado la necesita y mándenos una foto para confirmar. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-312",
+                          "autos":  [
+                                        "Mercedes-Benz|Clase E|2007|2009"
+                                    ]
+                      },
+                      {
+                          "id":  "c4595911",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Rejilla de neblinera estilo RS3 – Audi A3 8V",
+                          "desc":  "Le da el look del RS3 a las entradas del bumper delantero.",
+                          "vehiculo":  "Audi A3 8V facelift (2017–2020)",
+                          "detalle":  "Mándenos una foto de su bumper para confirmar. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-313",
+                          "autos":  [
+                                        "Audi|A3|2017|2020"
+                                    ]
                       }
                   ],
     "destacadas":  [
@@ -5802,7 +6289,7 @@
                    ],
     "ultimoCodigo":  {
                          "CAM":  8,
-                         "CARRO":  281,
+                         "CARRO":  313,
                          "COC":  13,
                          "GAME":  17,
                          "HOG":  10,
