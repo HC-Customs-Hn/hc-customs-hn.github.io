@@ -5448,6 +5448,346 @@ window.HCC = {
                           "autos":  [
                                         "Volkswagen|Golf|2003|2008"
                                     ]
+                      },
+                      {
+                          "id":  "c4449386",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Tapa de neblinera F-Sport – Lexus IS 250 (2014–2016)",
+                          "desc":  "Repone la tapa de la neblinera cuando se quiebra o se pierde en un golpe.",
+                          "vehiculo":  "Lexus IS 250 F-Sport (2014–2016)",
+                          "detalle":  "Se hace para el lado izquierdo o el derecho. Se puede pintar.",
+                          "asa":  true,
+                          "codigo":  "CARRO-260",
+                          "autos":  [
+                                        "Lexus|IS|2014|2016"
+                                    ]
+                      },
+                      {
+                          "id":  "c4916820",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  7,
+                          "ext":  "jpg",
+                          "nombre":  "Toma de aire en lugar del faro, con direccional – Audi A3 / S3 8L",
+                          "desc":  "Va en el lugar del faro y mete aire fresco de frente a la admisión.",
+                          "vehiculo":  "Audi A3 y S3 8L (1996–2003)",
+                          "detalle":  "Conexión de 4 pulgadas (102 mm). Para pista o proyecto, porque ocupa el espacio del faro.",
+                          "asa":  true,
+                          "codigo":  "CARRO-261",
+                          "autos":  [
+                                        "Audi|A3|1996|2003"
+                                    ]
+                      },
+                      {
+                          "id":  "c2780252",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  8,
+                          "ext":  "jpg",
+                          "nombre":  "Canards para el bumper M – BMW E36",
+                          "desc":  "Aletas para las esquinas del bumper delantero, de look deportivo.",
+                          "vehiculo":  "BMW Serie 3 E36 (1990–2000) con bumper M",
+                          "detalle":  "Se hacen en par, izquierda y derecha. Miden unos 21 × 17 × 4 cm y se pegan con cinta de doble cara.",
+                          "asa":  true,
+                          "codigo":  "CARRO-262",
+                          "autos":  [
+                                        "BMW|Serie 3|1990|2000"
+                                    ]
+                      },
+                      {
+                          "id":  "c1110446",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  6,
+                          "ext":  "jpg",
+                          "nombre":  "Cubierta del marco de la manija exterior – BMW E36",
+                          "desc":  "Cubre el contorno de la manija de afuera cuando el original está quebrado o quemado por el sol.",
+                          "vehiculo":  "BMW Serie 3 E36 (1990–2000), puerta delantera",
+                          "detalle":  "Se hace para el lado izquierdo o el derecho. Se puede pintar.",
+                          "asa":  true,
+                          "codigo":  "CARRO-263",
+                          "autos":  [
+                                        "BMW|Serie 3|1990|2000"
+                                    ]
+                      },
+                      {
+                          "id":  "c1784079",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  6,
+                          "ext":  "jpg",
+                          "nombre":  "Marcos de la manija interior – BMW E36 / Z3",
+                          "desc":  "Reponen el marco de la manija de adentro, que se quiebra de los ganchos con el uso.",
+                          "vehiculo":  "BMW Serie 3 E36 (1992–1999) y Z3 (1996–2002)",
+                          "detalle":  "Se hacen en par, izquierdo y derecho, con los ganchos reforzados.",
+                          "asa":  true,
+                          "codigo":  "CARRO-264",
+                          "autos":  [
+                                        "BMW|Serie 3|1992|1999",
+                                        "BMW|Z3|1996|2002"
+                                    ]
+                      },
+                      {
+                          "id":  "c2757226",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  9,
+                          "ext":  "jpg",
+                          "nombre":  "Tapa del motor del quemacocos – BMW E36 sedán",
+                          "desc":  "Repone la tapa del techo que cubre el motor del quemacocos.",
+                          "vehiculo":  "BMW Serie 3 E36 sedán (1990–2000)",
+                          "detalle":  "Se hace con o sin el hueco del interruptor. Sigue la curva del techo y se puede tapizar.",
+                          "asa":  true,
+                          "codigo":  "CARRO-265",
+                          "autos":  [
+                                        "BMW|Serie 3|1990|2000"
+                                    ]
+                      },
+                      {
+                          "id":  "c1951878",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  7,
+                          "ext":  "jpg",
+                          "nombre":  "Tapa trasera del gancho de remolque – BMW E36",
+                          "desc":  "Repone la tapita del bumper que casi siempre se pierde.",
+                          "vehiculo":  "BMW Serie 3 E36 (1990–2000) con bumper trasero de serie",
+                          "detalle":  "No le sirve al bumper M3. Se puede pintar del color del carro.",
+                          "asa":  true,
+                          "codigo":  "CARRO-266",
+                          "autos":  [
+                                        "BMW|Serie 3|1990|2000"
+                                    ]
+                      },
+                      {
+                          "id":  "c2025147",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  6,
+                          "ext":  "jpg",
+                          "nombre":  "Tapa de la caja de fusibles – BMW E36",
+                          "desc":  "Repone la tapa de la caja de fusibles del motor cuando se quiebra o se pierde.",
+                          "vehiculo":  "BMW Serie 3 E36 (1990–2000)",
+                          "detalle":  "Entra a presión en su ranura, igual que la original. En material que aguanta el calor del motor.",
+                          "asa":  true,
+                          "codigo":  "CARRO-267",
+                          "autos":  [
+                                        "BMW|Serie 3|1990|2000"
+                                    ]
+                      },
+                      {
+                          "id":  "c2096656",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  7,
+                          "ext":  "jpg",
+                          "nombre":  "Toma de aire detrás de la parrilla – BMW E36",
+                          "desc":  "Va detrás de la parrilla y dirige el aire fresco hacia el filtro.",
+                          "vehiculo":  "BMW Serie 3 E36 (1990–2000)",
+                          "detalle":  "Fácil de instalar. Mándenos una foto de su filtro o caja de aire para confirmar.",
+                          "asa":  true,
+                          "codigo":  "CARRO-268",
+                          "autos":  [
+                                        "BMW|Serie 3|1990|2000"
+                                    ]
+                      },
+                      {
+                          "id":  "c3372789",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  6,
+                          "ext":  "jpg",
+                          "nombre":  "Marcos dobles de neblinera estilo M3 – BMW E46",
+                          "desc":  "Marcos con dos huecos: uno para la neblinera y otro para meter aire.",
+                          "vehiculo":  "BMW M3 E46 (2001–2006) y Serie 3 E46 con bumper estilo M3",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Mándenos una foto de su bumper para confirmar.",
+                          "asa":  true,
+                          "codigo":  "CARRO-269",
+                          "autos":  [
+                                        "BMW|Serie 3|1998|2006",
+                                        "BMW|M3|2001|2006"
+                                    ]
+                      },
+                      {
+                          "id":  "c754261",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Tapas de las torres de amortiguador – BMW",
+                          "desc":  "Tapan el centro de la torre para que no entre polvo ni agua.",
+                          "vehiculo":  "BMW E30, E36, E39, E46, E60, E64, E90 y Z3",
+                          "detalle":  "Entran a presión. Díganos el modelo y cuántas necesita.",
+                          "asa":  true,
+                          "codigo":  "CARRO-270",
+                          "autos":  [
+                                        "BMW|Serie 3|1982|2013",
+                                        "BMW|Serie 5|1995|2010",
+                                        "BMW|Serie 6|2003|2010",
+                                        "BMW|Z3|1995|2002"
+                                    ]
+                      },
+                      {
+                          "id":  "c3758135",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Engranaje del motor del elevavidrios – BMW E46",
+                          "desc":  "Repone el piñón del motor cuando el vidrio ya no sube y el motor suena.",
+                          "vehiculo":  "BMW Serie 3 E46 (1998–2006), ventanas delanteras",
+                          "detalle":  "Mándenos una foto del engranaje dañado para confirmar que es el mismo.",
+                          "asa":  true,
+                          "codigo":  "CARRO-271",
+                          "autos":  [
+                                        "BMW|Serie 3|1998|2006"
+                                    ]
+                      },
+                      {
+                          "id":  "c1730171",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  6,
+                          "ext":  "jpg",
+                          "nombre":  "Tomas de aire detrás de la parrilla – BMW Serie 3 E90 / E91 / E92 / E93",
+                          "desc":  "Llevan más aire de la parrilla a la entrada de la admisión.",
+                          "vehiculo":  "BMW Serie 3 E90, E91, E92 y E93 (2005–2013)",
+                          "detalle":  "Se atornillan. Sirven para todos los motores de la serie.",
+                          "asa":  true,
+                          "codigo":  "CARRO-272",
+                          "autos":  [
+                                        "BMW|Serie 3|2005|2013"
+                                    ]
+                      },
+                      {
+                          "id":  "c4725533",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  7,
+                          "ext":  "jpg",
+                          "nombre":  "Tapas de espejo estilo M – BMW Serie 1 a 4 (F20 a F36), X1 E84 e i3",
+                          "desc":  "Cambian la tapa del espejo por la de estilo M3 / M4, con punta.",
+                          "vehiculo":  "BMW F20, F21, F22, F23, F30, F31, F32, F33, F34, F36, M2 F87, X1 E84 e i3",
+                          "detalle":  "Se hacen en par, izquierda y derecha, con sus ganchos. Listas para pintar.",
+                          "asa":  true,
+                          "codigo":  "CARRO-273",
+                          "autos":  [
+                                        "BMW|Serie 1|2012|2019",
+                                        "BMW|Serie 2|2014|2021",
+                                        "BMW|Serie 3|2012|2019",
+                                        "BMW|Serie 4|2014|2020",
+                                        "BMW|X1|2010|2015",
+                                        "BMW|i3|2014|2021"
+                                    ]
+                      },
+                      {
+                          "id":  "c1684741",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  1,
+                          "ext":  "jpg",
+                          "nombre":  "Rejillas de las tomas del capó Redeye – Dodge Challenger",
+                          "desc":  "Evitan que entren hojas y basura por las tomas de aire del capó.",
+                          "vehiculo":  "Dodge Challenger (2015 en adelante) con capó estilo Redeye",
+                          "detalle":  "Se pegan por detrás de las tomas.",
+                          "asa":  true,
+                          "codigo":  "CARRO-274",
+                          "autos":  [
+                                        "Dodge|Challenger|2015|"
+                                    ]
+                      },
+                      {
+                          "id":  "c2564367",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Protector de calor para filtro de alto flujo – BMW E46",
+                          "desc":  "Separa el filtro del calor del motor para que respire aire más fresco.",
+                          "vehiculo":  "BMW Serie 3 E46 (1998–2006)",
+                          "detalle":  "Depende del tubo de admisión que tenga instalado: mándenos fotos del motor para confirmar.",
+                          "asa":  true,
+                          "codigo":  "CARRO-275",
+                          "autos":  [
+                                        "BMW|Serie 3|1998|2006"
+                                    ]
+                      },
+                      {
+                          "id":  "c5504443",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  5,
+                          "ext":  "jpg",
+                          "nombre":  "Marco de la palanca del asiento – Jeep Wrangler JL",
+                          "desc":  "Repone el marco de la palanca que reclina el asiento.",
+                          "vehiculo":  "Jeep Wrangler JL (2018–2025)",
+                          "detalle":  "Hecho a partir de la pieza original. Díganos de qué lado la necesita.",
+                          "asa":  true,
+                          "codigo":  "CARRO-276",
+                          "autos":  [
+                                        "Jeep|Wrangler|2018|2025"
+                                    ]
+                      },
+                      {
+                          "id":  "c4294237",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Ductos de entrada de aire – Lexus IS 300 / IS 350",
+                          "desc":  "Reponen el ducto que lleva el aire del frente a la caja del filtro.",
+                          "vehiculo":  "Lexus IS 300 e IS 350 (2021–2025)",
+                          "detalle":  "Se hace el lado izquierdo, el derecho o los dos.",
+                          "asa":  true,
+                          "codigo":  "CARRO-277",
+                          "autos":  [
+                                        "Lexus|IS|2021|2025"
+                                    ]
+                      },
+                      {
+                          "id":  "c2206033",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Tapa del motor VVT-i – Lexus IS 200",
+                          "desc":  "Repone la tapa de plástico que va encima del motor.",
+                          "vehiculo":  "Lexus IS 200 (1999–2005)",
+                          "detalle":  "Con o sin letras. Mándenos una foto del motor para confirmar la versión.",
+                          "asa":  true,
+                          "codigo":  "CARRO-278",
+                          "autos":  [
+                                        "Lexus|IS|1999|2005"
+                                    ]
+                      },
+                      {
+                          "id":  "c967994",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Tapa delantera del gancho de remolque – Mercedes-Benz Clase E W211",
+                          "desc":  "Repone la tapita del bumper delantero que se pierde o se quiebra.",
+                          "vehiculo":  "Mercedes-Benz Clase E W211 (2002–2009)",
+                          "detalle":  "El bumper cambió según el año y la versión: mándenos una foto. Se puede pintar.",
+                          "asa":  true,
+                          "codigo":  "CARRO-279",
+                          "autos":  [
+                                        "Mercedes-Benz|Clase E|2002|2009"
+                                    ]
+                      },
+                      {
+                          "id":  "c2442192",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Repuesto de la manija para abrir el capó – Audi TT",
+                          "desc":  "Repone la pieza que une la manija con el mecanismo que abre el capó.",
+                          "vehiculo":  "Audi TT",
+                          "detalle":  "Mándenos una foto de la pieza quebrada y el año para confirmar.",
+                          "asa":  true,
+                          "codigo":  "CARRO-280",
+                          "autos":  [
+                                        "Audi|TT||"
+                                    ]
+                      },
+                      {
+                          "id":  "c3395705",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  8,
+                          "ext":  "jpg",
+                          "nombre":  "Tomas de aire detrás del faro – Mercedes-Benz E55 AMG W211",
+                          "desc":  "Llevan aire del frente a la admisión del motor.",
+                          "vehiculo":  "Mercedes-Benz E55 AMG W211 (2003–2006)",
+                          "detalle":  "Se montan en el soporte interior del faro, sin perforar ni cortar.",
+                          "asa":  true,
+                          "codigo":  "CARRO-281",
+                          "autos":  [
+                                        "Mercedes-Benz|Clase E|2003|2006"
+                                    ]
                       }
                   ],
     "destacadas":  [
@@ -5462,7 +5802,7 @@ window.HCC = {
                    ],
     "ultimoCodigo":  {
                          "CAM":  8,
-                         "CARRO":  259,
+                         "CARRO":  281,
                          "COC":  13,
                          "GAME":  17,
                          "HOG":  10,
