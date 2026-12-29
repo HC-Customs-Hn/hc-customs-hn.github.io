@@ -6662,6 +6662,1451 @@
                                         "Lexus|LX450|1996|1997"
                                     ],
                           "uso":  "repuesto"
+                      },
+                      {
+                          "id":  "c4917272",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Guardafango delantero – CFMOTO 250SR / 300SR",
+                          "desc":  "Repone el guardafango de adelante cuando se quiebra o se pierde.",
+                          "vehiculo":  "CFMOTO 250SR y 300SR",
+                          "detalle":  "Se puede pintar del color de su moto. Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "repuesto",
+                          "asa":  true,
+                          "codigo":  "MOTO-089",
+                          "autos":  [
+                                        "CFMOTO|250SR||",
+                                        "CFMOTO|300SR||"
+                                    ]
+                      },
+                      {
+                          "id":  "c3763947",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  1,
+                          "ext":  "jpg",
+                          "nombre":  "Winglets para carenado de carrera – CFMOTO 250SR / 300SR",
+                          "desc":  "Alerones laterales hechos para el carenado de carrera.",
+                          "vehiculo":  "CFMOTO 250SR y 300SR con carenado de carrera",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Solo para carenado de carrera. Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-090",
+                          "autos":  [
+                                        "CFMOTO|250SR||",
+                                        "CFMOTO|300SR||"
+                                    ]
+                      },
+                      {
+                          "id":  "c4812744",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Winglets racing – CFMOTO 250SR / 300SR",
+                          "desc":  "Alerones de estilo racing para el frente, debajo de los faros.",
+                          "vehiculo":  "CFMOTO 250SR y 300SR",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-091",
+                          "autos":  [
+                                        "CFMOTO|250SR||",
+                                        "CFMOTO|300SR||"
+                                    ]
+                      },
+                      {
+                          "id":  "c2900752",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  5,
+                          "ext":  "jpg",
+                          "nombre":  "Tapas de los espejos – CFMOTO 250SR",
+                          "desc":  "Cubren la parte de atrás del espejo y tapan los rayones.",
+                          "vehiculo":  "CFMOTO 250SR",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Se puede pintar del color de su moto. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-092",
+                          "autos":  [
+                                        "CFMOTO|250SR||"
+                                    ]
+                      },
+                      {
+                          "id":  "c3528940",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  1,
+                          "ext":  "jpg",
+                          "nombre":  "Carenado trasero – CFMOTO 250SR",
+                          "desc":  "Repone el plástico de la cola cuando se quiebra.",
+                          "vehiculo":  "CFMOTO 250SR",
+                          "detalle":  "Díganos de qué lado lo necesita. Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "repuesto",
+                          "asa":  true,
+                          "codigo":  "MOTO-093",
+                          "autos":  [
+                                        "CFMOTO|250SR||"
+                                    ]
+                      },
+                      {
+                          "id":  2218946,
+                          "cat":  "piezas-para-moto",
+                          "fotos":  1,
+                          "nombre":  "Tapas para quitar los espejos – CFMOTO 250SR / 300SR",
+                          "desc":  "Tapan los agujeros que quedan en el carenado al quitar los espejos.",
+                          "vehiculo":  "CFMOTO 250SR y 300SR",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Para pista: en la calle ocupa los espejos. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-094",
+                          "autos":  [
+                                        "CFMOTO|250SR||",
+                                        "CFMOTO|300SR||"
+                                    ]
+                      },
+                      {
+                          "id":  "c4656029",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Kit de winglets delanteros – CFMOTO 450SR",
+                          "desc":  "Alerones que siguen la línea de los faros y le dan un frente más agresivo.",
+                          "vehiculo":  "CFMOTO 450SR",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-095",
+                          "autos":  [
+                                        "CFMOTO|450SR||"
+                                    ]
+                      },
+                      {
+                          "id":  "c4812814",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  5,
+                          "ext":  "jpg",
+                          "nombre":  "Winglets racing – CFMOTO 450SR",
+                          "desc":  "Alerones de estilo racing para el frente de la 450SR.",
+                          "vehiculo":  "CFMOTO 450SR",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-096",
+                          "autos":  [
+                                        "CFMOTO|450SR||"
+                                    ]
+                      },
+                      {
+                          "id":  "c2347216",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Carenado frontal – CFMOTO 450SR",
+                          "desc":  "Repone la parte de arriba del carenado, entre los faros y el parabrisas.",
+                          "vehiculo":  "CFMOTO 450SR",
+                          "detalle":  "Se puede pintar del color de su moto. Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "repuesto",
+                          "asa":  true,
+                          "codigo":  "MOTO-097",
+                          "autos":  [
+                                        "CFMOTO|450SR||"
+                                    ]
+                      },
+                      {
+                          "id":  3498879,
+                          "cat":  "piezas-para-moto",
+                          "fotos":  5,
+                          "nombre":  "Winglets – CFMOTO 675SR / 675SS",
+                          "desc":  "Alerones para el frente, debajo de los faros.",
+                          "vehiculo":  "CFMOTO 675SR y 675SS",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-098",
+                          "autos":  [
+                                        "CFMOTO|675SR||",
+                                        "CFMOTO|675SS||"
+                                    ]
+                      },
+                      {
+                          "id":  2074304,
+                          "cat":  "piezas-para-moto",
+                          "fotos":  3,
+                          "nombre":  "Tapas para quitar los espejos – CFMOTO 675SR / 675SS",
+                          "desc":  "Tapan los agujeros que quedan en el carenado al quitar los espejos.",
+                          "vehiculo":  "CFMOTO 675SR y 675SS",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Para pista: en la calle ocupa los espejos. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-099",
+                          "autos":  [
+                                        "CFMOTO|675SR||",
+                                        "CFMOTO|675SS||"
+                                    ]
+                      },
+                      {
+                          "id":  "c1848911",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  8,
+                          "ext":  "jpg",
+                          "nombre":  "Winglets – Yamaha FZ6 Fazer",
+                          "desc":  "Alerones para los lados del carenado delantero.",
+                          "vehiculo":  "Yamaha FZ6 Fazer",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-100",
+                          "autos":  [
+                                        "Yamaha|FZ6||"
+                                    ]
+                      },
+                      {
+                          "id":  "c3665416",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  6,
+                          "ext":  "jpg",
+                          "nombre":  "Winglets debajo del faro – Yamaha MT-03 / MT-25",
+                          "desc":  "Alerones para el frente, debajo del faro.",
+                          "vehiculo":  "Yamaha MT-03 y MT-25",
+                          "detalle":  "Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-101",
+                          "autos":  [
+                                        "Yamaha|MT-03||",
+                                        "Yamaha|MT-25||"
+                                    ]
+                      },
+                      {
+                          "id":  "c3959452",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Entrada de aire para filtro original – Yamaha MT-07 / R7",
+                          "desc":  "Entrada de boca ancha para la caja de aire, sin cambiar el filtro original.",
+                          "vehiculo":  "Yamaha MT-07, FZ-07, R7, Tracer 7, XSR700 y Ténéré 700",
+                          "detalle":  "Díganos el modelo y el año para confirmar. El filtro no va incluido. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-102",
+                          "autos":  [
+                                        "Yamaha|MT-07||",
+                                        "Yamaha|R7||",
+                                        "Yamaha|Tracer 7||",
+                                        "Yamaha|XSR||",
+                                        "Yamaha|Ténéré 700||"
+                                    ]
+                      },
+                      {
+                          "id":  "c4130508",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Ventila lateral del tanque – Yamaha MT-07",
+                          "desc":  "Repone la ventila plástica del costado del tanque.",
+                          "vehiculo":  "Yamaha MT-07",
+                          "detalle":  "Díganos el año y de qué lado la necesita. Imágenes de muestra.",
+                          "uso":  "repuesto",
+                          "asa":  true,
+                          "codigo":  "MOTO-103",
+                          "autos":  [
+                                        "Yamaha|MT-07||"
+                                    ]
+                      },
+                      {
+                          "id":  "c4277183",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Winglets estilo MotoGP – Yamaha MT-09 (2017–2020)",
+                          "desc":  "Alerones de estilo MotoGP para el frente, debajo de los faros.",
+                          "vehiculo":  "Yamaha MT-09 2017–2020",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-104",
+                          "autos":  [
+                                        "Yamaha|MT-09|2017|2020"
+                                    ]
+                      },
+                      {
+                          "id":  "c4524011",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Máscara del faro – Yamaha MT-09 (2016–2019)",
+                          "desc":  "Cubierta del frente que rodea los dos faros.",
+                          "vehiculo":  "Yamaha MT-09 2016–2019",
+                          "detalle":  "Los faros no van incluidos. Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-105",
+                          "autos":  [
+                                        "Yamaha|MT-09|2016|2019"
+                                    ]
+                      },
+                      {
+                          "id":  "c5254549",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  8,
+                          "ext":  "jpg",
+                          "nombre":  "Ducto de aire para los frenos – Yamaha MT-09 SP",
+                          "desc":  "Lleva aire fresco directo a los frenos delanteros.",
+                          "vehiculo":  "Yamaha MT-09 SP",
+                          "detalle":  "Díganos el año y si lo quiere de un lado o en par. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-106",
+                          "autos":  [
+                                        "Yamaha|MT-09||"
+                                    ]
+                      },
+                      {
+                          "id":  "c3843502",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Winglets V2 – Yamaha MT-10 (2022–2024)",
+                          "desc":  "Alerones para el frente, debajo de los faros.",
+                          "vehiculo":  "Yamaha MT-10 2022–2024",
+                          "detalle":  "Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-107",
+                          "autos":  [
+                                        "Yamaha|MT-10|2022|2024"
+                                    ]
+                      },
+                      {
+                          "id":  "c2538760",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Visera del tablero – Yamaha MT-10 / Tracer 900 GT / R1",
+                          "desc":  "Le da sombra al tablero para que se lea mejor con el sol.",
+                          "vehiculo":  "Yamaha MT-10, Tracer 900 GT y R1",
+                          "detalle":  "Díganos el modelo y el año para confirmar. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-108",
+                          "autos":  [
+                                        "Yamaha|MT-10||",
+                                        "Yamaha|Tracer 9 / 900||",
+                                        "Yamaha|R1||"
+                                    ]
+                      },
+                      {
+                          "id":  "c4594421",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Carenado interior del ducto de aire – Yamaha MT-10 (2017–2021)",
+                          "desc":  "Repone el plástico interior del ducto de aire cuando se quiebra.",
+                          "vehiculo":  "Yamaha MT-10 y MT-10 SP 2017–2021",
+                          "detalle":  "Hay izquierdo y derecho: díganos cuál necesita. El emblema no va incluido. Imágenes de muestra.",
+                          "uso":  "repuesto",
+                          "asa":  true,
+                          "codigo":  "MOTO-109",
+                          "autos":  [
+                                        "Yamaha|MT-10|2017|2021"
+                                    ]
+                      },
+                      {
+                          "id":  "c3200075",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  15,
+                          "ext":  "jpg",
+                          "nombre":  "Doble winglet del faro – Yamaha MT-15 / MT-125",
+                          "desc":  "Doble alerón que va alrededor del faro.",
+                          "vehiculo":  "Yamaha MT-15 y MT-125",
+                          "detalle":  "Hay dos versiones. Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-110",
+                          "autos":  [
+                                        "Yamaha|MT-15||",
+                                        "Yamaha|MT-125||"
+                                    ]
+                      },
+                      {
+                          "id":  1928402,
+                          "cat":  "piezas-para-moto",
+                          "fotos":  16,
+                          "nombre":  "Ducto de freno izquierdo – Yamaha R1",
+                          "desc":  "Lleva aire fresco directo a la pinza de freno.",
+                          "vehiculo":  "Yamaha R1",
+                          "detalle":  "Es el del lado izquierdo; el derecho va aparte. Díganos el año y mándenos una foto de la pinza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-111",
+                          "autos":  [
+                                        "Yamaha|R1||"
+                                    ]
+                      },
+                      {
+                          "id":  1928442,
+                          "cat":  "piezas-para-moto",
+                          "fotos":  17,
+                          "nombre":  "Ducto de freno derecho – Yamaha R1",
+                          "desc":  "Lleva aire fresco directo a la pinza de freno.",
+                          "vehiculo":  "Yamaha R1",
+                          "detalle":  "Es el del lado derecho; el izquierdo va aparte. Díganos el año y mándenos una foto de la pinza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-112",
+                          "autos":  [
+                                        "Yamaha|R1||"
+                                    ]
+                      },
+                      {
+                          "id":  "c1571919",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Alerones laterales – Yamaha R1 (2018–2023)",
+                          "desc":  "Alerones para los costados del carenado.",
+                          "vehiculo":  "Yamaha R1 2018–2023",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-113",
+                          "autos":  [
+                                        "Yamaha|R1|2018|2023"
+                                    ]
+                      },
+                      {
+                          "id":  "c1615406",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Winglets Crossplane – Yamaha R1 (2009)",
+                          "desc":  "Alerones para el frente de la R1 Crossplane.",
+                          "vehiculo":  "Yamaha R1 Crossplane 2009",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-114",
+                          "autos":  [
+                                        "Yamaha|R1|2009|2009"
+                                    ]
+                      },
+                      {
+                          "id":  "c3449200",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Winglets estilo MotoGP – Yamaha R15 V4",
+                          "desc":  "Alerones de estilo MotoGP para el frente.",
+                          "vehiculo":  "Yamaha R15 V4",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-115",
+                          "autos":  [
+                                        "Yamaha|R15||"
+                                    ]
+                      },
+                      {
+                          "id":  "c5314499",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Winglets estilo M1000RR – Yamaha R3 / R25",
+                          "desc":  "Alerones con el estilo de la BMW M1000RR.",
+                          "vehiculo":  "Yamaha R3 y R25",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Díganos el año para confirmar. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-116",
+                          "autos":  [
+                                        "Yamaha|R3||",
+                                        "Yamaha|R25||"
+                                    ]
+                      },
+                      {
+                          "id":  "c2578807",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  5,
+                          "ext":  "jpg",
+                          "nombre":  "Winglets Superleggera – Yamaha R3 (2017–2020)",
+                          "desc":  "Alerones de estilo Superleggera para los costados.",
+                          "vehiculo":  "Yamaha R3 2017–2020",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-117",
+                          "autos":  [
+                                        "Yamaha|R3|2017|2020"
+                                    ]
+                      },
+                      {
+                          "id":  2353982,
+                          "cat":  "piezas-para-moto",
+                          "fotos":  5,
+                          "nombre":  "Ducto de freno de doble boca – Yamaha R6 (2006–2016)",
+                          "desc":  "Dos bocas que llevan aire fresco a la pinza de freno.",
+                          "vehiculo":  "Yamaha R6 2006–2016",
+                          "detalle":  "Díganos de qué lado lo necesita y mándenos una foto de la pinza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-118",
+                          "autos":  [
+                                        "Yamaha|R6|2006|2016"
+                                    ]
+                      },
+                      {
+                          "id":  2327157,
+                          "cat":  "piezas-para-moto",
+                          "fotos":  15,
+                          "nombre":  "Ducto de freno izquierdo – Yamaha R6 (2006–2014)",
+                          "desc":  "Lleva aire fresco directo a la pinza de freno.",
+                          "vehiculo":  "Yamaha R6 2006–2014",
+                          "detalle":  "Es el del lado izquierdo; el derecho va aparte. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-119",
+                          "autos":  [
+                                        "Yamaha|R6|2006|2014"
+                                    ]
+                      },
+                      {
+                          "id":  2327382,
+                          "cat":  "piezas-para-moto",
+                          "fotos":  9,
+                          "nombre":  "Ducto de freno derecho – Yamaha R6 (2006–2014)",
+                          "desc":  "Lleva aire fresco directo a la pinza de freno.",
+                          "vehiculo":  "Yamaha R6 2006–2014",
+                          "detalle":  "Es el del lado derecho; el izquierdo va aparte. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-120",
+                          "autos":  [
+                                        "Yamaha|R6|2006|2014"
+                                    ]
+                      },
+                      {
+                          "id":  "c2578868",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Winglets – Yamaha R6 (2006–2016)",
+                          "desc":  "Alerones para el frente, debajo de los faros.",
+                          "vehiculo":  "Yamaha R6 2006–2016",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Díganos el año para confirmar. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-121",
+                          "autos":  [
+                                        "Yamaha|R6|2006|2016"
+                                    ]
+                      },
+                      {
+                          "id":  "c3622861",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  5,
+                          "ext":  "jpg",
+                          "nombre":  "Winglets Aero RS – Yamaha R6 (2012–2016)",
+                          "desc":  "Alerones para el frente con el estilo de la M1000RR.",
+                          "vehiculo":  "Yamaha R6 2012–2016",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Díganos el año para confirmar. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-122",
+                          "autos":  [
+                                        "Yamaha|R6|2012|2016"
+                                    ]
+                      },
+                      {
+                          "id":  "c4176651",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  5,
+                          "ext":  "jpg",
+                          "nombre":  "Winglets debajo del faro – Yamaha R7",
+                          "desc":  "Alerones para el frente, debajo del faro.",
+                          "vehiculo":  "Yamaha R7",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-123",
+                          "autos":  [
+                                        "Yamaha|R7||"
+                                    ]
+                      },
+                      {
+                          "id":  "c1865202",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  6,
+                          "ext":  "jpg",
+                          "nombre":  "Protector de la tapa del clutch – Yamaha YZ250 / YZ450F / WR",
+                          "desc":  "Va sobre la tapa del clutch y la protege de golpes y rayones.",
+                          "vehiculo":  "Yamaha YZ250, YZ450F, WR250 y WR450",
+                          "detalle":  "Díganos el modelo y el año para confirmar. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-124",
+                          "autos":  [
+                                        "Yamaha|YZ250||",
+                                        "Yamaha|YZ450F||",
+                                        "Yamaha|WR250||",
+                                        "Yamaha|WR450||"
+                                    ]
+                      },
+                      {
+                          "id":  "c2773199",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  1,
+                          "ext":  "jpg",
+                          "nombre":  "Protector de la tapa del motor – Yamaha YZ250 (2004)",
+                          "desc":  "Va sobre la tapa del motor y la protege de golpes y rayones.",
+                          "vehiculo":  "Yamaha YZ250 2004",
+                          "detalle":  "Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-125",
+                          "autos":  [
+                                        "Yamaha|YZ250|2004|2004"
+                                    ]
+                      },
+                      {
+                          "id":  1959466,
+                          "cat":  "piezas-para-moto",
+                          "fotos":  3,
+                          "nombre":  "Protector del cárter – Yamaha YZ125",
+                          "desc":  "Va sobre la tapa del motor y la protege de golpes y rayones.",
+                          "vehiculo":  "Yamaha YZ125",
+                          "detalle":  "Díganos el año para confirmar. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-126",
+                          "autos":  [
+                                        "Yamaha|YZ125||"
+                                    ]
+                      },
+                      {
+                          "id":  2466817,
+                          "cat":  "piezas-para-moto",
+                          "fotos":  9,
+                          "nombre":  "Ducto de freno derecho – Honda CB1000R (2008–2017)",
+                          "desc":  "Lleva aire fresco directo a la pinza de freno.",
+                          "vehiculo":  "Honda CB1000R 2008–2017 sin ABS, con pinza radial",
+                          "detalle":  "Es el del lado derecho; el izquierdo va aparte. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-127",
+                          "autos":  [
+                                        "Honda|CB1000R|2008|2017"
+                                    ]
+                      },
+                      {
+                          "id":  2466910,
+                          "cat":  "piezas-para-moto",
+                          "fotos":  3,
+                          "nombre":  "Ducto de freno izquierdo – Honda CB1000R (2008–2017)",
+                          "desc":  "Lleva aire fresco directo a la pinza de freno.",
+                          "vehiculo":  "Honda CB1000R 2008–2017, con pinza radial",
+                          "detalle":  "Es el del lado izquierdo; el derecho va aparte. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-128",
+                          "autos":  [
+                                        "Honda|CB1000R|2008|2017"
+                                    ]
+                      },
+                      {
+                          "id":  2483797,
+                          "cat":  "piezas-para-moto",
+                          "fotos":  8,
+                          "nombre":  "Ducto de freno – Honda CBR600RR (2024–2026)",
+                          "desc":  "Dos bocas que llevan aire fresco a la pinza de freno.",
+                          "vehiculo":  "Honda CBR600RR 2024–2026",
+                          "detalle":  "Díganos si lo quiere de un lado o en par. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-129",
+                          "autos":  [
+                                        "Honda|CBR600RR|2024|2026"
+                                    ]
+                      },
+                      {
+                          "id":  2009240,
+                          "cat":  "piezas-para-moto",
+                          "fotos":  17,
+                          "nombre":  "Ducto de freno izquierdo – Honda CBR600RR / CB1000R",
+                          "desc":  "Lleva aire fresco directo a la pinza de freno.",
+                          "vehiculo":  "Honda CBR600RR y CB1000R",
+                          "detalle":  "Es el del lado izquierdo; el derecho va aparte. Díganos el año y mándenos una foto de la pinza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-130",
+                          "autos":  [
+                                        "Honda|CBR600RR||",
+                                        "Honda|CB1000R||"
+                                    ]
+                      },
+                      {
+                          "id":  2009047,
+                          "cat":  "piezas-para-moto",
+                          "fotos":  16,
+                          "nombre":  "Ducto de freno derecho – Honda CBR600RR / CB1000R",
+                          "desc":  "Lleva aire fresco directo a la pinza de freno.",
+                          "vehiculo":  "Honda CBR600RR y CB1000R",
+                          "detalle":  "Es el del lado derecho; el izquierdo va aparte. Díganos el año y mándenos una foto de la pinza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-131",
+                          "autos":  [
+                                        "Honda|CBR600RR||",
+                                        "Honda|CB1000R||"
+                                    ]
+                      },
+                      {
+                          "id":  3690027,
+                          "cat":  "piezas-para-moto",
+                          "fotos":  4,
+                          "nombre":  "Bases para direccionales – Honda CBR600RR PC37",
+                          "desc":  "Tapan el agujero del carenado y dejan montar direccionales de tornillo M10.",
+                          "vehiculo":  "Honda CBR600RR PC37 (2003–2006)",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Los direccionales no van incluidos. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-132",
+                          "autos":  [
+                                        "Honda|CBR600RR|2003|2006"
+                                    ]
+                      },
+                      {
+                          "id":  1701589,
+                          "cat":  "piezas-para-moto",
+                          "fotos":  4,
+                          "nombre":  "Tapas para quitar los direccionales – Honda CBR600RR (2003)",
+                          "desc":  "Tapan el espacio que queda en el carenado al quitar los direccionales.",
+                          "vehiculo":  "Honda CBR600RR 2003",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Para pista. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-133",
+                          "autos":  [
+                                        "Honda|CBR600RR|2003|2003"
+                                    ]
+                      },
+                      {
+                          "id":  3523916,
+                          "cat":  "piezas-para-moto",
+                          "fotos":  5,
+                          "nombre":  "Winglets – Honda CBR1000RR SC59",
+                          "desc":  "Alerones para los costados del carenado.",
+                          "vehiculo":  "Honda CBR1000RR Fireblade SC59 (2008–2016)",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Díganos el año para confirmar. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-134",
+                          "autos":  [
+                                        "Honda|CBR1000RR|2008|2016"
+                                    ]
+                      },
+                      {
+                          "id":  "c3446641",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Winglets – Honda CBR1000RR-R SP",
+                          "desc":  "Alerones para los costados del carenado.",
+                          "vehiculo":  "Honda CBR1000RR-R Fireblade SP",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Díganos el año para confirmar. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-135",
+                          "autos":  [
+                                        "Honda|CBR1000RR-R||"
+                                    ]
+                      },
+                      {
+                          "id":  1076771,
+                          "cat":  "piezas-para-moto",
+                          "fotos":  1,
+                          "nombre":  "Tapas para quitar los espejos – Honda CBR1000RR SC57",
+                          "desc":  "Tapan los agujeros que quedan en el carenado al quitar los espejos.",
+                          "vehiculo":  "Honda CBR1000RR Fireblade SC57 (2004–2007)",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Para pista: en la calle ocupa los espejos. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-136",
+                          "autos":  [
+                                        "Honda|CBR1000RR|2004|2007"
+                                    ]
+                      },
+                      {
+                          "id":  2720419,
+                          "cat":  "piezas-para-moto",
+                          "fotos":  5,
+                          "nombre":  "Tapas para quitar los espejos – Honda CBR1000RR / RR-R",
+                          "desc":  "Tapan los agujeros que quedan en el carenado al quitar los espejos.",
+                          "vehiculo":  "Honda CBR1000RR y CBR1000RR-R",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Para pista: en la calle ocupa los espejos. Díganos el año para confirmar. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-137",
+                          "autos":  [
+                                        "Honda|CBR1000RR||",
+                                        "Honda|CBR1000RR-R||"
+                                    ]
+                      },
+                      {
+                          "id":  "c5571714",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  8,
+                          "ext":  "jpg",
+                          "nombre":  "Winglets frontales – Kawasaki Ninja 500",
+                          "desc":  "Alerones para el frente, debajo de los faros.",
+                          "vehiculo":  "Kawasaki Ninja 500",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-138",
+                          "autos":  [
+                                        "Kawasaki|Ninja 500||"
+                                    ]
+                      },
+                      {
+                          "id":  "c4692007",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  11,
+                          "ext":  "jpg",
+                          "nombre":  "Winglets – Kawasaki Z900 (2021–2024)",
+                          "desc":  "Alerones para el frente, debajo del faro.",
+                          "vehiculo":  "Kawasaki Z900 2021–2024",
+                          "detalle":  "Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-139",
+                          "autos":  [
+                                        "Kawasaki|Z900|2021|2024"
+                                    ]
+                      },
+                      {
+                          "id":  "c4339831",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Winglets – Kawasaki ZX-6R",
+                          "desc":  "Alerones para el frente, debajo de los faros.",
+                          "vehiculo":  "Kawasaki Ninja ZX-6R",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Díganos el año para confirmar. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-140",
+                          "autos":  [
+                                        "Kawasaki|ZX-6R||"
+                                    ]
+                      },
+                      {
+                          "id":  "c4908365",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  10,
+                          "ext":  "jpg",
+                          "nombre":  "Tapa de asiento con winglets – Kawasaki ZX-6R (2009–2018)",
+                          "desc":  "Va en lugar del asiento trasero y lleva alerones a los lados.",
+                          "vehiculo":  "Kawasaki Ninja ZX-6R 2009–2018",
+                          "detalle":  "Se puede pintar del color de su moto. Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-141",
+                          "autos":  [
+                                        "Kawasaki|ZX-6R|2009|2018"
+                                    ]
+                      },
+                      {
+                          "id":  "c4457220",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  7,
+                          "ext":  "jpg",
+                          "nombre":  "Winglets – Suzuki GSX-R 1000 K5 / K6",
+                          "desc":  "Alerones para los costados del carenado.",
+                          "vehiculo":  "Suzuki GSX-R 1000 K5 y K6 (2005–2006)",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-142",
+                          "autos":  [
+                                        "Suzuki|GSX-R|2005|2006"
+                                    ]
+                      },
+                      {
+                          "id":  "c4112452",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Winglets estilo 40 aniversario – Suzuki GSX-R",
+                          "desc":  "Alerones con el estilo de la edición de 40 aniversario.",
+                          "vehiculo":  "Suzuki GSX-R",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Díganos el modelo y el año para confirmar. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-143",
+                          "autos":  [
+                                        "Suzuki|GSX-R||"
+                                    ]
+                      },
+                      {
+                          "id":  "c2817265",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  6,
+                          "ext":  "jpg",
+                          "nombre":  "Ducto de freno – Suzuki GSX-R K7 / K8",
+                          "desc":  "Lleva aire fresco a la pinza y al disco de freno.",
+                          "vehiculo":  "Suzuki GSX-R K7 y K8 (2007–2008)",
+                          "detalle":  "Díganos la cilindrada y si lo quiere de un lado o en par. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-144",
+                          "autos":  [
+                                        "Suzuki|GSX-R|2007|2008"
+                                    ]
+                      },
+                      {
+                          "id":  "c3284067",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Winglets – Suzuki Hayabusa Gen 3",
+                          "desc":  "Alerones para el frente de la Hayabusa.",
+                          "vehiculo":  "Suzuki Hayabusa Gen 3 (2021 en adelante)",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-145",
+                          "autos":  [
+                                        "Suzuki|Hayabusa|2021|"
+                                    ]
+                      },
+                      {
+                          "id":  "c4392575",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Alerones Superbusa – Suzuki Hayabusa Gen 3",
+                          "desc":  "Alerones grandes de estilo Superbusa para el frente.",
+                          "vehiculo":  "Suzuki Hayabusa Gen 3 (2021 en adelante)",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-146",
+                          "autos":  [
+                                        "Suzuki|Hayabusa|2021|"
+                                    ]
+                      },
+                      {
+                          "id":  "c812443",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  12,
+                          "ext":  "jpg",
+                          "nombre":  "Tapas laterales del radiador – Suzuki SV650 (2016 en adelante)",
+                          "desc":  "Cubren los costados del radiador.",
+                          "vehiculo":  "Suzuki SV650 2016 en adelante",
+                          "detalle":  "Díganos si las quiere en par o solo de un lado. Imágenes de muestra.",
+                          "uso":  "repuesto",
+                          "asa":  true,
+                          "codigo":  "MOTO-147",
+                          "autos":  [
+                                        "Suzuki|SV650|2016|"
+                                    ]
+                      },
+                      {
+                          "id":  3386579,
+                          "cat":  "piezas-para-moto",
+                          "fotos":  2,
+                          "nombre":  "Winglets – KTM Duke 125",
+                          "desc":  "Alerones que van a los lados del radiador, debajo del tanque.",
+                          "vehiculo":  "KTM Duke 125",
+                          "detalle":  "Se hacen en par y se pegan con cinta doble cara de alta temperatura. Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-148",
+                          "autos":  [
+                                        "KTM|Duke 125||"
+                                    ]
+                      },
+                      {
+                          "id":  "c3263668",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Ventilación de frenos – KTM Duke 790 / 890",
+                          "desc":  "Lleva aire fresco a los frenos delanteros.",
+                          "vehiculo":  "KTM Duke 790 y 890",
+                          "detalle":  "Díganos el modelo y el año para confirmar. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-149",
+                          "autos":  [
+                                        "KTM|Duke 790||",
+                                        "KTM|Duke 890||"
+                                    ]
+                      },
+                      {
+                          "id":  "c791590",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Tapa de la caja de aire – KTM Duke",
+                          "desc":  "Tapa abierta para la caja del filtro, que deja entrar más aire.",
+                          "vehiculo":  "KTM Duke",
+                          "detalle":  "Díganos el modelo y el año, y mándenos una foto de su caja. El filtro no va incluido. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-150",
+                          "autos":  [
+                                        "KTM|Duke||"
+                                    ]
+                      },
+                      {
+                          "id":  "c2826705",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  8,
+                          "ext":  "jpg",
+                          "nombre":  "Winglets estilo RC16 – KTM RC 200 / 390 (2014–2021)",
+                          "desc":  "Alerones con el estilo de la KTM de MotoGP.",
+                          "vehiculo":  "KTM RC 200 y RC 390 2014–2021",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-151",
+                          "autos":  [
+                                        "KTM|RC 200|2014|2021",
+                                        "KTM|RC 390|2014|2021"
+                                    ]
+                      },
+                      {
+                          "id":  "c3056090",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  7,
+                          "ext":  "jpg",
+                          "nombre":  "Winglets V1 estilo MotoGP – KTM RC 200 / 390 (2022–2024)",
+                          "desc":  "Alerones para los costados del carenado, con el estilo de la KTM de MotoGP.",
+                          "vehiculo":  "KTM RC 200 y RC 390 2022–2024",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-152",
+                          "autos":  [
+                                        "KTM|RC 200|2022|2024",
+                                        "KTM|RC 390|2022|2024"
+                                    ]
+                      },
+                      {
+                          "id":  "c1579055",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  5,
+                          "ext":  "jpg",
+                          "nombre":  "Winglets – KTM RC 200 / 390 (2022–2024)",
+                          "desc":  "Alerones para los costados del carenado.",
+                          "vehiculo":  "KTM RC 200 y RC 390 2022–2024",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-153",
+                          "autos":  [
+                                        "KTM|RC 200|2022|2024",
+                                        "KTM|RC 390|2022|2024"
+                                    ]
+                      },
+                      {
+                          "id":  "c3855710",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  6,
+                          "ext":  "jpg",
+                          "nombre":  "Winglets laterales estilo MotoGP – KTM RC 200 / 390 (2022–2024)",
+                          "desc":  "Alerones laterales para la parte de arriba del carenado.",
+                          "vehiculo":  "KTM RC 200 y RC 390 2022–2024",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-154",
+                          "autos":  [
+                                        "KTM|RC 200|2022|2024",
+                                        "KTM|RC 390|2022|2024"
+                                    ]
+                      },
+                      {
+                          "id":  "c4718314",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Ducto de enfriamiento de freno – KTM RC 390",
+                          "desc":  "Dos bocas que llevan aire fresco a la pinza y al disco de freno.",
+                          "vehiculo":  "KTM RC 390",
+                          "detalle":  "Va sujeto con cinchos. Díganos el año para confirmar. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-155",
+                          "autos":  [
+                                        "KTM|RC 390||"
+                                    ]
+                      },
+                      {
+                          "id":  "c995999",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  9,
+                          "ext":  "jpg",
+                          "nombre":  "Porta placa corto (tail tidy) – Husqvarna 401 (2020 en adelante)",
+                          "desc":  "Quita el guardafango largo y deja la cola más limpia.",
+                          "vehiculo":  "Husqvarna Svartpilen y Vitpilen 401, 2020 en adelante",
+                          "detalle":  "Las luces no van incluidas. Lo ajustamos al tamaño de la placa de aquí. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-156",
+                          "autos":  [
+                                        "Husqvarna|Svartpilen / Vitpilen 401|2020|"
+                                    ]
+                      },
+                      {
+                          "id":  "c2894408",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  8,
+                          "ext":  "jpg",
+                          "nombre":  "Ductos de freno para soportes Spider – Ducati Panigale V4",
+                          "desc":  "Reponen los ductos que llevan aire a los frenos.",
+                          "vehiculo":  "Ducati Panigale V4, V4 S y V4 R con soportes Spider de 100 mm",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Los soportes Spider no van incluidos. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-157",
+                          "autos":  [
+                                        "Ducati|Panigale||"
+                                    ]
+                      },
+                      {
+                          "id":  2758727,
+                          "cat":  "piezas-para-moto",
+                          "fotos":  10,
+                          "nombre":  "Ductos de aire con placa de montaje – Ducati Panigale V4",
+                          "desc":  "Llevan aire fresco a los frenos y traen su placa de montaje.",
+                          "vehiculo":  "Ducati Panigale V4 con suspensión Showa y pinzas Brembo",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Mándenos una foto de la suspensión y la pinza para confirmar. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-158",
+                          "autos":  [
+                                        "Ducati|Panigale||"
+                                    ]
+                      },
+                      {
+                          "id":  1556628,
+                          "cat":  "piezas-para-moto",
+                          "fotos":  17,
+                          "nombre":  "Ducto de freno izquierdo – Ducati Hypermotard / 899 y MV Agusta",
+                          "desc":  "Lleva aire fresco directo a la pinza de freno.",
+                          "vehiculo":  "Ducati Hypermotard y 899 Panigale, y MV Agusta",
+                          "detalle":  "Es el del lado izquierdo. Díganos el modelo y mándenos una foto de la pinza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-159",
+                          "autos":  [
+                                        "Ducati|Hypermotard||",
+                                        "Ducati|Panigale||",
+                                        "MV Agusta|||"
+                                    ]
+                      },
+                      {
+                          "id":  "c1836254",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  5,
+                          "ext":  "jpg",
+                          "nombre":  "Winglets estilo Panigale V4 2024 – Ducati Panigale V4",
+                          "desc":  "Alerones con el estilo de la Panigale V4 2024.",
+                          "vehiculo":  "Ducati Panigale V4 2024; en la foto, adaptados a otra moto",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Díganos en qué moto los quiere y mándenos una foto para confirmar. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-160",
+                          "autos":  [
+                                        "Ducati|Panigale|2024|2024"
+                                    ]
+                      },
+                      {
+                          "id":  "c2468941",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  7,
+                          "ext":  "jpg",
+                          "nombre":  "Aletas estilo Stegosaurus de MotoGP – Ducati Panigale V4",
+                          "desc":  "Aletas para la cola, como las que usa Ducati en MotoGP.",
+                          "vehiculo":  "Ducati Panigale V4",
+                          "detalle":  "Díganos el año para confirmar. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-161",
+                          "autos":  [
+                                        "Ducati|Panigale||"
+                                    ]
+                      },
+                      {
+                          "id":  "c1681720",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  7,
+                          "ext":  "jpg",
+                          "nombre":  "Winglets – Ducati Panigale V2 / V4",
+                          "desc":  "Alerones para los costados del carenado.",
+                          "vehiculo":  "Ducati Panigale V2 y V4",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Díganos el modelo y el año para confirmar. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-162",
+                          "autos":  [
+                                        "Ducati|Panigale||"
+                                    ]
+                      },
+                      {
+                          "id":  "c3351869",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  11,
+                          "ext":  "jpg",
+                          "nombre":  "Toma de aire del cilindro vertical – Ducati Monster",
+                          "desc":  "Dirige aire fresco al cilindro que va parado.",
+                          "vehiculo":  "Ducati Monster enfriada por aire",
+                          "detalle":  "Va cerca del motor: recomendamos PAHT-CF. Díganos el modelo y el año. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-163",
+                          "autos":  [
+                                        "Ducati|Monster||"
+                                    ]
+                      },
+                      {
+                          "id":  1317639,
+                          "cat":  "piezas-para-moto",
+                          "fotos":  9,
+                          "nombre":  "Ducto de freno izquierdo – BMW M1000RR / M1000R",
+                          "desc":  "Lleva aire fresco directo a la pinza de freno.",
+                          "vehiculo":  "BMW M1000RR y M1000R",
+                          "detalle":  "Es el del lado izquierdo; el derecho va aparte. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-164",
+                          "autos":  [
+                                        "BMW|M1000RR||",
+                                        "BMW|M1000R||"
+                                    ]
+                      },
+                      {
+                          "id":  1317658,
+                          "cat":  "piezas-para-moto",
+                          "fotos":  8,
+                          "nombre":  "Ducto de freno derecho – BMW M1000RR / M1000R / XR",
+                          "desc":  "Lleva aire fresco directo a la pinza de freno.",
+                          "vehiculo":  "BMW M1000RR, M1000R y XR",
+                          "detalle":  "Es el del lado derecho; el izquierdo va aparte. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-165",
+                          "autos":  [
+                                        "BMW|M1000RR||",
+                                        "BMW|M1000R||",
+                                        "BMW|M1000XR||"
+                                    ]
+                      },
+                      {
+                          "id":  "c1095864",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  1,
+                          "ext":  "jpg",
+                          "nombre":  "Tapas para quitar los espejos – BMW S1000RR",
+                          "desc":  "Tapan los agujeros que quedan en el carenado al quitar los espejos.",
+                          "vehiculo":  "BMW S1000RR",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Para pista: en la calle ocupa los espejos. Díganos el año para confirmar. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-166",
+                          "autos":  [
+                                        "BMW|S1000RR||"
+                                    ]
+                      },
+                      {
+                          "id":  1633423,
+                          "cat":  "piezas-para-moto",
+                          "fotos":  3,
+                          "nombre":  "Tapas para quitar los espejos – BMW S1000RR K67",
+                          "desc":  "Tapan los agujeros que quedan en el carenado al quitar los espejos.",
+                          "vehiculo":  "BMW S1000RR K67 (2019 en adelante)",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Para pista: en la calle ocupa los espejos. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-167",
+                          "autos":  [
+                                        "BMW|S1000RR|2019|"
+                                    ]
+                      },
+                      {
+                          "id":  "c1681711",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Winglets – BMW S1000RR (2012–2016)",
+                          "desc":  "Alerones para los costados del frente.",
+                          "vehiculo":  "BMW S1000RR 2012–2016",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Díganos el año para confirmar. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-168",
+                          "autos":  [
+                                        "BMW|S1000RR|2012|2016"
+                                    ]
+                      },
+                      {
+                          "id":  "c4229574",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  5,
+                          "ext":  "jpg",
+                          "nombre":  "Winglets estilo GP – BMW S1000RR",
+                          "desc":  "Alerones de doble pared, como los de MotoGP.",
+                          "vehiculo":  "BMW S1000RR",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Díganos el año para confirmar. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-169",
+                          "autos":  [
+                                        "BMW|S1000RR||"
+                                    ]
+                      },
+                      {
+                          "id":  "c2865716",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  5,
+                          "ext":  "jpg",
+                          "nombre":  "Winglets – BMW S1000RR / M1000RR",
+                          "desc":  "Alerones para los costados del carenado.",
+                          "vehiculo":  "BMW S1000RR y las primeras M1000RR",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Díganos el año para confirmar. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-170",
+                          "autos":  [
+                                        "BMW|S1000RR||",
+                                        "BMW|M1000RR||"
+                                    ]
+                      },
+                      {
+                          "id":  "c4028188",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Pico del carenado frontal – BMW S1000RR (2020–2022)",
+                          "desc":  "Pico para la punta del carenado, entre los faros.",
+                          "vehiculo":  "BMW S1000RR 2020–2022",
+                          "detalle":  "Se puede pintar del color de su moto. Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-171",
+                          "autos":  [
+                                        "BMW|S1000RR|2020|2022"
+                                    ]
+                      },
+                      {
+                          "id":  "c4277955",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  5,
+                          "ext":  "jpg",
+                          "nombre":  "Tapa de asiento monoplaza – BMW S1000RR (2020–2025)",
+                          "desc":  "Va en lugar del asiento trasero y deja la cola limpia.",
+                          "vehiculo":  "BMW S1000RR 2020–2025",
+                          "detalle":  "Se puede pintar del color de su moto. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-172",
+                          "autos":  [
+                                        "BMW|S1000RR|2020|2025"
+                                    ]
+                      },
+                      {
+                          "id":  "c3699183",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Tapa de asiento trasero – BMW S1000RR / M1000RR K67",
+                          "desc":  "Va en lugar del asiento trasero y le da el look de monoplaza.",
+                          "vehiculo":  "BMW S1000RR y M1000RR K67 (2019 en adelante)",
+                          "detalle":  "Se puede pintar del color de su moto. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-173",
+                          "autos":  [
+                                        "BMW|S1000RR|2019|",
+                                        "BMW|M1000RR||"
+                                    ]
+                      },
+                      {
+                          "id":  1346885,
+                          "cat":  "piezas-para-moto",
+                          "fotos":  2,
+                          "nombre":  "Ducto de freno derecho – BMW M1000R",
+                          "desc":  "Lleva aire fresco directo a la pinza de freno.",
+                          "vehiculo":  "BMW M1000R",
+                          "detalle":  "Es el del lado derecho; el izquierdo va aparte. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-174",
+                          "autos":  [
+                                        "BMW|M1000R||"
+                                    ]
+                      },
+                      {
+                          "id":  1500378,
+                          "cat":  "piezas-para-moto",
+                          "fotos":  8,
+                          "nombre":  "Ducto de freno de doble boca, izquierdo – BMW M1000R",
+                          "desc":  "Dos bocas que llevan aire fresco a la pinza de freno.",
+                          "vehiculo":  "BMW M1000R",
+                          "detalle":  "Es el del lado izquierdo; el derecho va aparte. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-175",
+                          "autos":  [
+                                        "BMW|M1000R||"
+                                    ]
+                      },
+                      {
+                          "id":  1500414,
+                          "cat":  "piezas-para-moto",
+                          "fotos":  9,
+                          "nombre":  "Ducto de freno de doble boca, derecho – BMW M1000R",
+                          "desc":  "Dos bocas que llevan aire fresco a la pinza de freno.",
+                          "vehiculo":  "BMW M1000R",
+                          "detalle":  "Es el del lado derecho; el izquierdo va aparte. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-176",
+                          "autos":  [
+                                        "BMW|M1000R||"
+                                    ]
+                      },
+                      {
+                          "id":  "c4140665",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Alerones estilo M1000RR – BMW S1000R (2015–2018)",
+                          "desc":  "Alerones con el estilo de la M1000RR.",
+                          "vehiculo":  "BMW S1000R 2015–2018",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-177",
+                          "autos":  [
+                                        "BMW|S1000R|2015|2018"
+                                    ]
+                      },
+                      {
+                          "id":  "c2130907",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  6,
+                          "ext":  "jpg",
+                          "nombre":  "Winglet frontal estilo Puig, versión 2 – Bajaj Pulsar NS200",
+                          "desc":  "Alerón para el frente, a los lados del faro.",
+                          "vehiculo":  "Bajaj Pulsar NS200",
+                          "detalle":  "Mándenos una foto de su moto para confirmar que calza. Imágenes de muestra.",
+                          "uso":  "performance",
+                          "asa":  true,
+                          "codigo":  "MOTO-178",
+                          "autos":  [
+                                        "Bajaj|Pulsar NS||"
+                                    ]
                       }
                   ],
     "destacadas":  [
@@ -6681,7 +8126,7 @@
                          "GAME":  17,
                          "HOG":  10,
                          "LIB":  6,
-                         "MOTO":  88,
+                         "MOTO":  178,
                          "NAV":  13,
                          "REG":  27,
                          "TALLER":  3
