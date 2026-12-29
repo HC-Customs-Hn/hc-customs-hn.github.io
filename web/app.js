@@ -13,7 +13,7 @@
   document.querySelectorAll(".js-wa").forEach(a => { a.href = general; a.target = "_blank"; a.rel = "noopener"; });
 
   // Estado de la vista
-  const S = { area: AREAS[0].id, cat: "todo", q: "", tema: "", marca: "", modelo: "", anio: "", n: POR_PAGINA };
+  const S = { area: AREAS[0].id, cat: "todo", q: "", tema: "", tipo: "", marca: "", modelo: "", anio: "", n: POR_PAGINA };
   const filtrando = () => !!(S.q.trim() || S.tema || S.marca);
 
   // ---------- Precios ----------
@@ -79,14 +79,21 @@
 
   // ---------- Buscador por vehículo ----------
   const fMarca = $("fMarca"), fModelo = $("fModelo"), fAnio = $("fAnio"), fVer = $("fVer");
-  const deVehiculo = (marca, modelo, anio) => ITEMS.filter(p => p.autosL.some(v => v.marca === marca && (!modelo || v.modelo === modelo) && (!anio || enRango(v, +anio))));
+  // Primero se elige carro o moto, para que Honda, Suzuki o BMW no mezclen las dos cosas.
+  // En las piezas que no son de una sola categoría (cámaras, taller) es moto si el modelo ya existe entre las piezas para moto.
+  const CAT_TIPO = { "piezas-para-moto": "moto", "piezas-para-carro": "carro" }, claveV = v => v.marca + "|" + v.modelo;
+  const DE_MOTO = new Set(ITEMS.filter(p => p.cat === "piezas-para-moto").flatMap(p => p.autosL.map(claveV)));
+  ITEMS.forEach(p => p.autosL.forEach(v => { v.tipo = CAT_TIPO[p.cat] || (DE_MOTO.has(claveV(v)) ? "moto" : "carro"); }));
+  const fTipos = [...document.querySelectorAll("#fTipo button")];
+  const deVehiculo = (marca, modelo, anio, tipo = S.tipo) => ITEMS.filter(p => p.autosL.some(v => v.marca === marca && (!tipo || v.tipo === tipo) && (!modelo || v.modelo === modelo) && (!anio || enRango(v, +anio))));
   const opciones = (l, vacio) => `<option value="">${vacio}</option>` + l.map(([v, n]) => `<option value="${esc(v)}">${esc(v)}${n ? ` (${n})` : ""}</option>`).join("");
-  const MARCAS = [...new Set(ITEMS.flatMap(p => p.autosL.map(v => v.marca)))].map(m => [m, deVehiculo(m).length]).sort((a, b) => b[1] - a[1]);
-  fMarca.innerHTML = opciones(MARCAS, "Elige");
+  const marcasDe = tipo => [...new Set(ITEMS.flatMap(p => p.autosL.filter(v => !tipo || v.tipo === tipo).map(v => v.marca)))].map(m => [m, deVehiculo(m, "", "", tipo).length]).sort((a, b) => a[0].localeCompare(b[0], "es"));
+  const MARCAS = marcasDe("");
   function pintarFinder() {
-    const { marca, modelo, anio } = S;
-    fMarca.value = marca;
-    const modelos = marca ? [...new Set(deVehiculo(marca).flatMap(p => p.autosL.filter(v => v.marca === marca && v.modelo).map(v => v.modelo)))].map(m => [m, deVehiculo(marca, m).length]).sort((a, b) => a[0].localeCompare(b[0], "es", { numeric: true })) : [];
+    const { tipo, marca, modelo, anio } = S;
+    fTipos.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.tipo === tipo)));
+    fMarca.innerHTML = opciones(tipo ? marcasDe(tipo) : [], tipo ? "Elige" : "—"); fMarca.disabled = !tipo; fMarca.value = marca;
+    const modelos = marca ? [...new Set(deVehiculo(marca).flatMap(p => p.autosL.filter(v => v.marca === marca && v.tipo === tipo && v.modelo).map(v => v.modelo)))].map(m => [m, deVehiculo(marca, m).length]).sort((a, b) => a[0].localeCompare(b[0], "es", { numeric: true })) : [];
     fModelo.innerHTML = opciones(modelos, marca ? "Todos" : "—"); fModelo.disabled = !modelos.length; fModelo.value = modelo;
     let anios = [];
     if (modelo) {
@@ -95,9 +102,10 @@
     }
     fAnio.innerHTML = opciones(anios, modelo ? "Todos" : "—"); fAnio.disabled = !anios.length; fAnio.value = anio;
     const n = marca ? deVehiculo(marca, modelo, anio).length : 0;
-    fVer.disabled = !marca; fVer.textContent = !marca ? "Elige una marca" : n ? `Ver ${n} pieza${n === 1 ? "" : "s"}` : "Pedirla a medida";
+    fVer.disabled = !marca; fVer.textContent = !tipo ? "Elige carro o moto" : !marca ? "Elige una marca" : n ? `Ver ${n} pieza${n === 1 ? "" : "s"}` : "Pedirla a medida";
   }
   const vehTexto = () => [S.marca, S.modelo, S.anio].filter(Boolean).join(" ");
+  fTipos.forEach(b => b.onclick = () => { if (S.tipo === b.dataset.tipo) return; Object.assign(S, { tipo: b.dataset.tipo, marca: "", modelo: "", anio: "", n: POR_PAGINA }); pintar(); });
   fMarca.onchange = () => { Object.assign(S, { marca: fMarca.value, modelo: "", anio: "", q: "", tema: "", n: POR_PAGINA }); $("q").value = ""; pintar(); };
   fModelo.onchange = () => { S.modelo = fModelo.value; S.anio = ""; S.n = POR_PAGINA; pintar(); };
   fAnio.onchange = () => { S.anio = fAnio.value; S.n = POR_PAGINA; pintar(); };
@@ -255,7 +263,11 @@
   // Inicio: siempre Automotriz, salvo que el link diga otra cosa (?marca=Honda&modelo=Civic&anio=1995 o ?q=…)
   const u = new URLSearchParams(location.search), h0 = decodeURIComponent(location.hash.slice(1));
   ver(POR[h0] ? areaDe[POR[h0].cat] : h0);
-  if (u.get("marca") && MARCAS.some(m => m[0] === u.get("marca"))) { Object.assign(S, { marca: u.get("marca"), modelo: u.get("modelo") || "", anio: u.get("anio") || "" }); pintar(); }
+  if (u.get("marca") && MARCAS.some(m => m[0] === u.get("marca"))) {
+    const m = u.get("marca"), mod = u.get("modelo") || "", hay = t => deVehiculo(m, mod, "", t).length;
+    const tipo = ["carro", "moto"].includes(u.get("tipo")) ? u.get("tipo") : hay("carro") >= hay("moto") ? "carro" : "moto";
+    Object.assign(S, { tipo, marca: m, modelo: mod, anio: u.get("anio") || "" }); pintar();
+  }
   else if (u.get("q")) { S.q = $("q").value = u.get("q"); pintar(); }
   if (u.toString()) document.querySelector(".filters").scrollIntoView();
   if (POR[h0]) abrir(h0, 0, true);
