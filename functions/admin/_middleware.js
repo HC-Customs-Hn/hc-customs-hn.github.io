@@ -20,6 +20,6 @@ export async function onRequest(ctx) {
   r.headers.set("X-Robots-Tag", "noindex, nofollow");
   r.headers.set("X-Content-Type-Options", "nosniff");
   r.headers.set("Referrer-Policy", "same-origin");
-  r.headers.set("Content-Security-Policy", `default-src 'none'; script-src 'self'; style-src ${correo ? "'self' https://fonts.googleapis.com" : "'unsafe-inline'"}; font-src https://fonts.gstatic.com; img-src 'self' https://images.cults3d.com; connect-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'`);
+  r.headers.set("Content-Security-Policy", `default-src 'none'; script-src 'self'; style-src ${correo ? "'self' https://fonts.googleapis.com" : "'unsafe-inline'"}; font-src https://fonts.gstatic.com; img-src 'self' https://images.cults3d.com https://makerworld.bblmw.com; connect-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'`);
   return r;
 }
