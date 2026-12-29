@@ -7,6 +7,9 @@
 .tarjeta { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; content-visibility: auto; contain-intrinsic-size: auto 460px; }
 .tarjeta .foto { position: relative; display: block; aspect-ratio: 4 / 3; background: #e9e9e4; }
 .tarjeta .foto img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.fotos { display: grid; grid-auto-flow: column; grid-auto-columns: 100%; overflow-x: auto; scroll-snap-type: x mandatory; background: #e9e9e4; }
+.fotos a { scroll-snap-align: start; aspect-ratio: 1; display: block; }
+.fotos img { width: 100%; height: 100%; object-fit: contain; display: block; }
 .tarjeta .txt { flex: 1; padding: 14px 16px 12px; display: grid; gap: 6px; align-content: start; }
 .tarjeta b { font: 700 16px/1.3 var(--display); overflow-wrap: anywhere; }
 .tarjeta .carro { font-size: 14px; font-weight: 500; }
