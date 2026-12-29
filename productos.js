@@ -5039,7 +5039,7 @@ window.HCC = {
                           "nombre":  "Spoiler ducktail – BMW E46 sedán",
                           "desc":  "Alerón corto que sigue la línea del baúl, diseñado sobre un escaneo del carro.",
                           "vehiculo":  "BMW Serie 3 E46 sedán (1998–2005)",
-                          "detalle":  "Se hace en secciones que se unen; se lija y se pinta antes de instalarlo.",
+                          "detalle":  "Se entrega armado y lijado, listo para ponerle pintura; no lleva acabado final.",
                           "asa":  true,
                           "codigo":  "CARRO-232",
                           "autos":  [
@@ -5067,7 +5067,7 @@ window.HCC = {
                           "nombre":  "Lip delantero – Honda Civic EK / EJ facelift (1999–2000)",
                           "desc":  "Labio completo para el bumper delantero que baja la línea del carro.",
                           "vehiculo":  "Honda Civic EK / EJ facelift (1999–2000)",
-                          "detalle":  "Son 8 secciones con pines que se pegan y se masillan; queda listo para pintar.",
+                          "detalle":  "Se entrega armado, masillado y lijado, listo para ponerle pintura; no lleva acabado final.",
                           "asa":  true,
                           "codigo":  "CARRO-234",
                           "autos":  [
