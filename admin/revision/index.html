@@ -22,10 +22,11 @@
   <p class="aviso" id="aviso" role="alert" hidden></p>
   <div id="panel" hidden>
     <div class="buscar tres">
-      <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><span class="sr">Buscar pieza</span><input id="q" type="search" placeholder="Pieza o carro" autocomplete="off"></label>
-      <label class="cats"><span class="sr">Carro</span><select id="modelo"></select></label>
+      <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><span class="sr">Buscar pieza</span><input id="q" type="search" placeholder="Pieza, carro o moto" autocomplete="off"></label>
+      <label class="cats"><span class="sr">Modelo</span><select id="modelo"></select></label>
       <label class="cats"><span class="sr">Tipo</span><select id="tipo"></select></label>
     </div>
+    <div class="chips" id="clases" role="group" aria-label="Carros o motos"></div>
     <div class="chips" id="filtros" role="group" aria-label="Filtrar"></div>
     <ul class="tarjetas" id="lista"></ul>
     <p class="vacio" id="vacio" hidden>No hay piezas con ese filtro.</p>

@@ -31,7 +31,7 @@ export async function onRequestPut({ request, env, data }) {
     for (const p of b.agregar) {
       const link = enlace(p?.link, ["cults3d.com", "makerworld.com"]);
       if (!p || !esId(p.id) || !texto(p.nombre, 160) || !link) return responder({ error: `Revise la pieza ${texto(p?.id, 60) || "sin código"}.` }, 400);
-      const datos = { nombre: texto(p.nombre, 160), vehiculo: texto(p.vehiculo, 160), marca: texto(p.marca, 40), modelo: texto(p.modelo, 60), tipo: texto(p.tipo, 40), desc: texto(p.desc, 400), autor: texto(p.autor, 80), archivo: Number.isFinite(+p.archivo) ? +p.archivo : 0, descargas: Math.max(0, Math.round(+p.descargas || 0)), link, foto: enlace(p.foto, ["cults3d.com", "bblmw.com"]) };
+      const datos = { nombre: texto(p.nombre, 160), vehiculo: texto(p.vehiculo, 160), marca: texto(p.marca, 40), modelo: texto(p.modelo, 60), tipo: texto(p.tipo, 40), clase: p.clase === "moto" ? "moto" : "", desc: texto(p.desc, 400), autor: texto(p.autor, 80), archivo: Number.isFinite(+p.archivo) ? +p.archivo : 0, descargas: Math.max(0, Math.round(+p.descargas || 0)), link, foto: enlace(p.foto, ["cults3d.com", "bblmw.com"]) };
       filas.push(env.DB.prepare("INSERT INTO revision (id, datos, orden, agregada, estado) VALUES (?1, ?2, ?3, ?4, ?5) ON CONFLICT (id) DO UPDATE SET datos = ?2, orden = ?3").bind(p.id, JSON.stringify(datos), Math.round(+p.orden || 0), ahora, p.estado === "foto" ? "foto" : ""));
     }
     await env.DB.batch(filas);

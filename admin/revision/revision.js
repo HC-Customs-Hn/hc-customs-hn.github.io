@@ -1,6 +1,7 @@
 /* Piezas por aprobar: el dueño dice Sí, Falta foto o No, y queda guardado. */
 const { esc, norm } = window.HC, $ = id => document.getElementById(id);
-let piezas = [], filtro = "faltan";
+let piezas = [], filtro = "faltan", clase = "";
+const CLASES = [["", "Todo"], ["carro", "Carros"], ["moto", "Motos"]], deClase = p => p.clase || "carro";
 
 async function api(cuerpo, ruta = "/admin/api/revision") {
   let r;
@@ -28,10 +29,11 @@ const tarjeta = p => `<li class="tarjeta" data-id="${esc(p.id)}">
 
 function base() {
   const ts = norm($("q").value).split(/[^a-z0-9]+/).filter(Boolean), m = $("modelo").value, t = $("tipo").value;
-  return piezas.filter(p => (!m || p.marca === m || carro(p) === m) && (!t || p.tipo === t) && ts.every(x => norm([p.nombre, p.vehiculo, p.marca, p.modelo, p.tipo].join(" ")).includes(x)));
+  return piezas.filter(p => (!clase || deClase(p) === clase) && (!m || p.marca === m || carro(p) === m) && (!t || p.tipo === t) && ts.every(x => norm([p.nombre, p.vehiculo, p.marca, p.modelo, p.tipo].join(" ")).includes(x)));
 }
 function contar() {
   const b = base();
+  $("clases").innerHTML = CLASES.map(([id, n]) => `<button class="chip" type="button" data-c="${id}" aria-pressed="${id === clase}">${n}<small>${piezas.filter(p => !p.estado && (!id || deClase(p) === id)).length}</small></button>`).join("");
   $("filtros").innerHTML = FILTROS.map(f => [f, ...f]).map(([f, id, n]) => `<button class="chip" type="button" data-f="${id}" aria-pressed="${id === filtro}">${n}<small>${b.filter(p => cae(p, f)).length}</small></button>`).join("");
   $("resumen").textContent = piezas.length ? `${piezas.filter(p => p.estado).length} de ${piezas.length} revisadas. Nada de aquí sale en la página.` : "Todavía no hay piezas en la lista.";
 }
@@ -43,10 +45,10 @@ function pintar() {
 }
 function opciones() {
   const antes = [$("modelo").value, $("tipo").value], orden = (a, b) => a.localeCompare(b, "es");
-  const marcas = [...new Set(piezas.map(p => p.marca))].filter(Boolean).sort(orden);
-  $("modelo").innerHTML = `<option value="">Todos los carros</option>` + marcas.map(m => `<optgroup label="${esc(m)}"><option value="${esc(m)}">Todo ${esc(m)}</option>${[...new Set(piezas.filter(p => p.marca === m && p.modelo).map(carro))].sort(orden).map(c => `<option value="${esc(c)}">${esc(c)}</option>`).join("")}</optgroup>`).join("");
-  $("tipo").innerHTML = `<option value="">Todos los tipos</option>` + [...new Set(piezas.map(p => p.tipo))].filter(Boolean).sort(orden).map(t => `<option value="${esc(t)}">${esc(t)}</option>`).join("");
-  [$("modelo").value, $("tipo").value] = antes;
+  const suyas = piezas.filter(p => !clase || deClase(p) === clase), marcas = [...new Set(suyas.map(p => p.marca))].filter(Boolean).sort(orden);
+  $("modelo").innerHTML = `<option value="">Todos los modelos</option>` + marcas.map(m => `<optgroup label="${esc(m)}"><option value="${esc(m)}">Todo ${esc(m)}</option>${[...new Set(suyas.filter(p => p.marca === m && p.modelo).map(carro))].sort(orden).map(c => `<option value="${esc(c)}">${esc(c)}</option>`).join("")}</optgroup>`).join("");
+  $("tipo").innerHTML = `<option value="">Todos los tipos</option>` + [...new Set(suyas.map(p => p.tipo))].filter(Boolean).sort(orden).map(t => `<option value="${esc(t)}">${esc(t)}</option>`).join("");
+  for (const [i, id] of ["modelo", "tipo"].entries()) { $(id).value = antes[i]; if ($(id).selectedIndex < 0) $(id).value = ""; }
 }
 async function cargar() {
   try { piezas = (await api()).piezas; opciones(); $("panel").hidden = !piezas.length; $("aviso").hidden = true; pintar(); }
@@ -56,6 +58,7 @@ async function cargar() {
 $("q").addEventListener("input", pintar);
 $("modelo").addEventListener("change", pintar);
 $("tipo").addEventListener("change", pintar);
+$("clases").addEventListener("click", e => { const b = e.target.closest("[data-c]"); if (b) { clase = b.dataset.c; opciones(); pintar(); } });
 $("filtros").addEventListener("click", e => { const b = e.target.closest("[data-f]"); if (b) { filtro = b.dataset.f; pintar(); } });
 $("lista").addEventListener("click", async e => {
   const b = e.target.closest("[data-e]"); if (!b) return;
