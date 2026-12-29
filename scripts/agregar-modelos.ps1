@@ -80,7 +80,7 @@ function Carpeta-De($id) {
 }
 
 function Aplicar-Lote($prod, $e) {
-  foreach ($k in 'nombre', 'desc', 'vehiculo', 'detalle') {
+  foreach ($k in 'nombre', 'desc', 'vehiculo', 'detalle', 'uso') {
     if ($e.$k) { $prod | Add-Member -Force -NotePropertyName $k -NotePropertyValue $e.$k }
   }
   if ($e.cat) { $prod.cat = $e.cat }

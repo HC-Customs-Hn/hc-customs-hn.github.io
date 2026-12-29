@@ -132,7 +132,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Suzuki Gixxer SF 150 y Gixxer SF 250",
                           "detalle":  "Diseño de Aerodinamic Parts probado sobre carenados reales. Le dan al frente un aspecto de superbike sin cambiar la línea original de la moto.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  2522459,
@@ -143,7 +144,8 @@
                           "fotos":  3,
                           "vehiculo":  "Yamaha MT-09 2017–2020 (segunda fase)",
                           "detalle":  "Se instalan sin ninguna modificación.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  3178943,
@@ -154,7 +156,8 @@
                           "fotos":  7,
                           "vehiculo":  "Yamaha MT-09 2024–2026 (Gen 4)",
                           "detalle":  "Se instala en un minuto; recomendamos cinta doble cara por dentro para que no vibre con el viento.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  2163691,
@@ -165,7 +168,8 @@
                           "fotos":  12,
                           "vehiculo":  "Yamaha MT-09 y Tracer 9, 2024–2026",
                           "detalle":  "Solo lado derecho; requiere una abrazadera al frente. Revisa en las fotos el tipo de estribo para confirmar que le queda a tu moto.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4464905",
@@ -184,7 +188,8 @@
                                         "Yamaha|R1||"
                                     ],
                           "detalle":  "Tiene ranuras al frente para revisar el nivel del líquido sin quitarla.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4113804",
@@ -207,7 +212,8 @@
                                         "Yamaha|R1|2004|2014"
                                     ],
                           "detalle":  "Disponibles con logo Yamaha, con logo MT o lisas.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c1174041",
@@ -219,7 +225,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha MT-09 2021–2023 (RN69)",
                           "detalle":  "Se instala a presión desde abajo, sin tornillos: la misma elasticidad de la pieza la mantiene en su lugar.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c1174066",
@@ -231,7 +238,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha MT-09 2021–2023 (RN69)",
                           "detalle":  "Se instala a presión desde abajo, sin tornillos ni modificaciones.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c550802",
@@ -243,7 +251,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha MT-09 2013–2016 (RN29)",
                           "detalle":  "Se atornillan con los dos tornillos originales y se pueden usar con o sin la rejilla de fábrica. El diseño se ha instalado en más de 60 motos.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c2375784",
@@ -255,7 +264,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha MT-09 2021–2023 (RN69)",
                           "detalle":  "Se monta en la rosca del espejo original, por lo que se usa con espejos en los extremos del manubrio. Incluye adaptador de rosca M10×1.25 izquierda a M6.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3033927",
@@ -267,7 +277,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha MT-09 2024–2026 (Gen 4)",
                           "detalle":  "Diseñados para el frente de la Gen 4.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3053496",
@@ -279,7 +290,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha MT-09 2024–2026 (Gen 4)",
                           "detalle":  "Le da un frente más agresivo a la Gen 4 y se instala sin cortar ni perforar.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3078813",
@@ -291,7 +303,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha MT-09",
                           "detalle":  "Diseñadas sobre un escaneo 3D de la moto para un ajuste exacto.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3469400",
@@ -303,7 +316,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha MT-09 2024–2026 (Gen 4)",
                           "detalle":  "Sigue la forma del faro original para un ajuste preciso.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4205007",
@@ -315,7 +329,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha MT-09 2024 en adelante",
                           "detalle":  "Se instalan sin modificar la moto, así que no afectan la garantía.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4192505",
@@ -327,7 +342,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha MT-09 2024 en adelante",
                           "detalle":  "Livianos y resistentes, con acabado limpio listo para usar o pintar.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3095119",
@@ -339,7 +355,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha MT-09 2024–2026 (Gen 4)",
                           "detalle":  "Los tapones de fijación se imprimen en TPU flexible para que no rayen la pintura.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3973957",
@@ -351,7 +368,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha MT-09 Tracer (Tracer 900)",
                           "detalle":  "Dos puntos de fijación por difusor y opción de unirlos al centro con un separador. Diseño afinado con casi 10 prototipos.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c2350824",
@@ -363,7 +381,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha MT-09 2024–2026 (Gen 4)",
                           "detalle":  "Se colocan a presión en los orificios de fábrica.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4175139",
@@ -375,7 +394,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha MT-09",
                           "detalle":  "Diseño sencillo de instalar en el frente de la moto.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4467210",
@@ -387,7 +407,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha MT-09 y Tracer 900, 2016–2020",
                           "detalle":  "Versión con superficie lisa.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4819727",
@@ -399,7 +420,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Bajaj Pulsar NS200 UG2",
                           "detalle":  "Ajuste comprobado en la moto real. Fáciles de instalar.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c2938517",
@@ -411,7 +433,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Bajaj Pulsar NS200",
                           "detalle":  "Diseñado para ajustar perfecto en la base del faro original.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4048383",
@@ -423,7 +446,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Bajaj Pulsar NS",
                           "detalle":  "Escríbenos con el modelo y año de tu NS para confirmar el ajuste.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c2974943",
@@ -435,7 +459,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Bajaj Pulsar RS200",
                           "detalle":  "Lleva un soporte central atornillado y los laterales se fijan con cinta adhesiva 3M.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3070613",
@@ -447,7 +472,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Bajaj Pulsar RS200",
                           "detalle":  "No hay que perforar: soporte central atornillado y laterales con cinta 3M. Al ir en segmentos, cada parte se imprime por separado y se ensambla con precisión.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4462333",
@@ -459,7 +485,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Bajaj Pulsar RS200",
                           "detalle":  "Integración con apariencia de fábrica. Impresos en ASA-CF quedan con un acabado mate muy parecido al carbono real.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c2578838",
@@ -471,7 +498,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Bajaj Pulsar RS200",
                           "detalle":  "Diseño de Aerodinamic Parts probado sobre carenados reales.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3610007",
@@ -483,7 +511,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Bajaj Pulsar RS200",
                           "detalle":  "Al partir del escaneo de la moto real, se instala sin hacer ajustes al carenado.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4705391",
@@ -495,7 +524,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda XR150L, XR190L y XR250 Tornado",
                           "detalle":  "Es una pieza estética: no está hecha para trabajar en contacto con la cadena. Si al instalarla queda muy cerca, se separa con un par de arandelas para evitar roces.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c657661",
@@ -507,7 +537,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda XR150L",
                           "detalle":  "Se pega sobre la tapa original con silicón adhesivo tipo Fastix; no hay que perforar ni desarmar el motor.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c1658428",
@@ -519,7 +550,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda XR150L, XR190L, XR250 Tornado y modelos de diseño similar (Skua, ZR)",
                           "detalle":  "Ajusta en la Tornado y en varios modelos parecidos. Si tu moto no aparece en la lista, mándanos una foto de la zona de la cadena y te confirmamos.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c1321301",
@@ -531,7 +563,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda XR250 Tornado",
                           "detalle":  "Se coloca sobre la tapa original para renovar el aspecto del motor sin desarmarlo.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c2869513",
@@ -543,7 +576,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda XR250 Tornado",
                           "detalle":  "Se colocan sobre las tapas originales; puedes elegir el color de cada una.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c5143928",
@@ -555,7 +589,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda XR250 Tornado",
                           "detalle":  "Se fija con los 4 tornillos originales y calza en el espacio de fábrica. Es un diseño ya probado en motos en uso.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c647623",
@@ -567,7 +602,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Bajaj Dominar 400",
                           "detalle":  "Es una pieza estética, no un protector contra golpes. Disponible con logo Dominar o lisa.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4766524",
@@ -579,7 +615,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha R3 2015–2018 (V1)",
                           "detalle":  "Se monta en los puntos originales, sin modificaciones permanentes. Es una pieza decorativa.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4622866",
@@ -591,7 +628,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha MT-03 y MT-25",
                           "detalle":  "Le dan al frente de la naked un aspecto más deportivo sin cambiar piezas originales.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3991066",
@@ -603,7 +641,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha R3 2025–2026",
                           "detalle":  "Diseñados específicamente para el carenado del modelo 2025–2026.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3676708",
@@ -615,7 +654,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha R3 y R25 (generación 2019–2024)",
                           "detalle":  "Hechos para el modelo 2021; confirma con nosotros si tu moto es de otro año.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4455216",
@@ -627,7 +667,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha R1, R6 y R3",
                           "detalle":  "Ideal para motos de exhibición, pista o proyectos personalizados.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  3013207,
@@ -638,7 +679,8 @@
                           "fotos":  5,
                           "vehiculo":  "Yamaha MT-15",
                           "detalle":  "Sigue las líneas afiladas de la MT-15 y viene en varias versiones.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c5056027",
@@ -650,7 +692,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha R15 V4",
                           "detalle":  "Diseño de Aerodinamic Parts integrado a las líneas del carenado.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c5056105",
@@ -662,7 +705,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha MT-15",
                           "detalle":  "Diseño de Aerodinamic Parts: silueta compacta, sin exageraciones.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  2315215,
@@ -673,7 +717,8 @@
                           "fotos":  5,
                           "vehiculo":  "Yamaha MT-07 2018–2020 (Gen 2)",
                           "detalle":  "Usa la ubicación del tornillo original, así que la instalación es limpia y reversible.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  792828,
@@ -684,7 +729,8 @@
                           "fotos":  4,
                           "vehiculo":  "Yamaha MT-07 2019–2024",
                           "detalle":  "Hechas para la generación 2019–2024.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c2851262",
@@ -696,7 +742,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha MT-07",
                           "detalle":  "Pensados para mejorar la estabilidad a alta velocidad y en curvas.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4477229",
@@ -708,7 +755,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha MT-07 y FZ-07",
                           "detalle":  "Pensadas para restauración y reemplazo de las originales. El diseñador las preparó específicamente para imprimir en ASA.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c3694109",
@@ -720,7 +768,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha MT-07 2025",
                           "detalle":  "Diseñados para el frente del modelo 2025.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4442034",
@@ -732,7 +781,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha MT-07 2016–2020",
                           "detalle":  "Hecho para la generación 2016–2020.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4291467",
@@ -744,7 +794,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "CFMOTO 300SR",
                           "detalle":  "Le dan a la moto un perfil de superbike.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c5122634",
@@ -756,7 +807,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "CFMOTO 300SR y CFLITE 250SR",
                           "detalle":  "La 300SR / 250SR es la única deportiva de CFMOTO que no trae alerones de fábrica; este diseño completa ese detalle.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c5000743",
@@ -768,7 +820,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "CFMOTO 450NK",
                           "detalle":  "No hay que perforar: se instalan con cinta doble cara de alta resistencia.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4965825",
@@ -780,7 +833,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "CFMOTO 250SR y 250SR Lite",
                           "detalle":  "Liviano y resistente, con acabado limpio.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3281955",
@@ -792,7 +846,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "CFMOTO 250SR",
                           "detalle":  "Le da a la moto un perfil más deportivo.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3565031",
@@ -804,7 +859,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda CRF300L y CRF300 Rally",
                           "detalle":  "Tiene espacio para la luz de placa y el reflector, y mantiene la placa con una inclinación menor a 30°.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4027488",
@@ -816,7 +872,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda CRF300L 2021–2026",
                           "detalle":  "Diseño de DoEnduro probado por varios pilotos en uso real. Antes de pedirlo, confirma que el faro de tu moto sea igual al de las fotos: la CRF300L trae faros distintos según el mercado (EE. UU., Europa o Asia). El faro LED no está incluido.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4027268",
@@ -828,7 +885,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda CRF300L 2021–2026",
                           "detalle":  "Diseño de DoEnduro probado en uso real. Incluye dos marcos para distintos tamaños de lámpara LED. Confirma que el faro de tu moto sea igual al de las fotos, porque cambia según el mercado. El faro LED no está incluido.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4356809",
@@ -840,7 +898,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda CRF300L 2025–2026",
                           "detalle":  "El faro LED no está incluido. Escríbenos con la medida de la lámpara que vas a usar y te confirmamos el ajuste.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4146120",
@@ -852,7 +911,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda Navi 110",
                           "detalle":  "Se fija con cinta doble cara automotriz, sin perforar. Se puede imprimir en dos colores para que resalten las letras.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c2836707",
@@ -864,7 +924,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Kawasaki Ninja 400 (EX400) 2018–2023",
                           "detalle":  "Incluye dos versiones del alerón. Si tu moto es de otro año, escríbenos.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4622819",
@@ -876,7 +937,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Kawasaki Ninja 400",
                           "detalle":  "Superficie con textura tipo carbono; se pueden dejar así o pintar al color de la moto.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3378152",
@@ -888,7 +950,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Kawasaki Ninja 400",
                           "detalle":  "Diseño de Aerodinamic Parts probado sobre carenados reales.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4790652",
@@ -900,7 +963,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Kawasaki Ninja 400 (EX400) 2018–2023",
                           "detalle":  "Si tu moto es de otro año, escríbenos y revisamos si le queda.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c5112086",
@@ -912,7 +976,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha YZF-R7 2022–2024",
                           "detalle":  "Geometría de superficies curvas y líneas deportivas pensada para la R7.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3219395",
@@ -924,7 +989,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha YZF-R7 2025",
                           "detalle":  "Diseño de Aerodinamic Parts probado sobre carenados reales.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  3031465,
@@ -935,7 +1001,8 @@
                           "fotos":  4,
                           "vehiculo":  "Yamaha YZF-R6 2006–2021",
                           "detalle":  "Diseñada específicamente para la R6 de esos años.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c1532787",
@@ -947,7 +1014,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha YZF-R6 2017–2022",
                           "detalle":  "Diseño de Aerodinamic Parts probado sobre carenados reales.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3147956",
@@ -959,7 +1027,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha R6 2010–2017 con carenado de pista",
                           "detalle":  "Se fijan con tornillos e insertos roscados M4, e incluyen una guía para marcar dónde perforar el carenado. Se pueden lijar y pintar al color de la moto.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4692485",
@@ -971,7 +1040,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha YZF-R6 2008–2016",
                           "detalle":  "Livianos y pensados para un frente de superbike moderna.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4275571",
@@ -983,7 +1053,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha R1 y R1M, 2015 en adelante",
                           "detalle":  "Ajuste específico para la R1 2015+ e instalación sencilla.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c1482869",
@@ -995,7 +1066,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha YZF-R1 2007–2008",
                           "detalle":  "Por estar cerca del escape, la recomendamos en ASA-CF. Escríbenos antes de pedirla para revisar la temperatura de tu sistema de escape.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3879418",
@@ -1007,7 +1079,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha R1 2021–2023",
                           "detalle":  "Diseñados para el carenado del modelo 2021–2023.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3778627",
@@ -1019,7 +1092,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha R1",
                           "detalle":  "Se imprime en 3 partes que se unen con pines. Aporta carga aerodinámica y un look más agresivo.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c1889516",
@@ -1031,7 +1105,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha R1 Crossplane",
                           "detalle":  "Diseño de Aerodinamic Parts probado sobre carenados reales.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c214551",
@@ -1046,7 +1121,8 @@
                                         "Yamaha|R1||"
                                     ],
                           "detalle":  "Elimina la guía de cable original y se atornilla directo, sin adaptaciones.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c4865051",
@@ -1058,7 +1134,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha R1 2015–2026 (tablero original)",
                           "detalle":  "Se cierra con 3 tornillos y 3 tuercas M5, y deja libre la fijación original del tablero. Compatible con soporte de tablero racing.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3450354",
@@ -1070,7 +1147,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha YZF-R1 2004–2006",
                           "detalle":  "Para instalarlos hay que perforar el carenado.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3450330",
@@ -1082,7 +1160,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha YZF-R1 2009–2014",
                           "detalle":  "No requieren perforar: se fijan con cinta 3M de silicona.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4488667",
@@ -1094,7 +1173,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Yamaha YZF-R1 2004–2006",
                           "detalle":  "Se instalan con cinta 3M doble cara de alta resistencia o con tornillos, según prefieras.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  3420530,
@@ -1117,7 +1197,8 @@
                           "fotos":  5,
                           "vehiculo":  "Universal – casi cualquier moto (en el faro o en el carenado)",
                           "detalle":  "Se pegan con cinta 3M doble cara de alta resistencia.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  1568134,
@@ -1128,7 +1209,8 @@
                           "fotos":  3,
                           "vehiculo":  "Vespa y Piaggio clásicas con carburador Dellorto 19.19E",
                           "detalle":  "Se desliza sobre la boca del carburador con un ajuste firme; mejora el flujo de aire y la respuesta del acelerador.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  1930241,
@@ -1139,7 +1221,8 @@
                           "fotos":  3,
                           "vehiculo":  "Ducati Panigale",
                           "detalle":  "Le da el aspecto de las motos de competición de Ducati.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  1498821,
@@ -1150,7 +1233,8 @@
                           "fotos":  1,
                           "vehiculo":  "BMW R1200GS",
                           "detalle":  "Pensada para uso en carretera y fuera de ella.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  2682717,
@@ -1161,7 +1245,8 @@
                           "fotos":  6,
                           "vehiculo":  "Kawasaki ZX-4RR",
                           "detalle":  "El ajuste de los alerones laterales está comprobado; los frontales aún no están confirmados por el diseñador.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  1514367,
@@ -1187,7 +1272,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "BMW S1000RR 2019–2022",
                           "detalle":  "Diseño de Aerodinamic Parts probado sobre carenados reales.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  3084712,
@@ -1198,7 +1284,8 @@
                           "fotos":  6,
                           "vehiculo":  "Honda Civic EG 1992–1995 (ranura 1 DIN)",
                           "detalle":  "Encaja a presión y queda al ras del tablero, sin espacios en los bordes.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  2051973,
@@ -1209,7 +1296,8 @@
                           "fotos":  3,
                           "vehiculo":  "Honda Civic 2017–2019 (10.ª generación)",
                           "detalle":  "Reemplaza la tapa del radar del bisel (OEM 71108-TGG-A30). Si tu Civic tiene Honda Sensing, hay que reubicar el sensor. No está confirmado en el Type R FK8.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c2483932",
@@ -1221,7 +1309,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda Civic hatchback europeo FN / FK / FN2 (2006–2011)",
                           "detalle":  "Usa el tornillo original con una tuerca remachable M6; la versión 2 trae malla a la salida.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c2262518",
@@ -1233,7 +1322,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda Civic EK (EK4, EK9, EK1; 1996–2000)",
                           "detalle":  "Reutiliza el soporte original del resonador; versión reforzada con mejor sello en la caja.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3215211",
@@ -1245,7 +1335,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda Civic EK facelift (1999–2000)",
                           "detalle":  "Hechos para los modelos EK facelift.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c2737353",
@@ -1257,7 +1348,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda Civic EG 1992–1995",
                           "detalle":  "Viene en versión sin ducto o con ducto de 3\", en una pieza o en dos mitades.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c2373323",
@@ -1269,7 +1361,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda Civic EJ / EK 1996–2000",
                           "detalle":  "Se pintan al color del carro o se dejan en negro mate.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4852999",
@@ -1281,7 +1374,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda Civic EG (EG3, EG4, EG5, EG6, EG8, EG9) 1992–1995",
                           "detalle":  "Lado izquierdo y derecho. Ideal para pista: se quita y se pone rápido.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c5269873",
@@ -1293,7 +1387,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda Civic EG, EH, EJ1 y EJ2 (1991–1995)",
                           "detalle":  "Tiene la misma textura del tablero original, así no se nota que es pieza agregada.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3829447",
@@ -1305,7 +1400,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda Civic EG hatchback y sedán, 1992–1995",
                           "detalle":  "Para relojes de presión, voltaje, temperatura u otros accesorios.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4593759",
@@ -1317,7 +1413,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda Civic EG 1992–1995",
                           "detalle":  "Lado izquierdo y derecho.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4721122",
@@ -1332,7 +1429,8 @@
                                         "Honda|Civic|1992|1995"
                                     ],
                           "detalle":  "Los relojes quedan orientados 15° hacia el conductor.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4709249",
@@ -1344,7 +1442,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda Civic Si 2009–2011",
                           "detalle":  "Le dan un look de pista al frente del Civic Si.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3737458",
@@ -1356,7 +1455,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda Civic EK 1996–1998",
                           "detalle":  "Pensado para carros de pista o arrancones con motor B16 VTEC; para K-series se imprime en espejo.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4536142",
@@ -1368,7 +1468,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda Civic EF y CRX 1988–1989 (no compatible con parachoques Si)",
                           "detalle":  "Para tubo de 50 mm. Pensada para uso en pista.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4083147",
@@ -1380,7 +1481,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda Civic EG 1992–1995",
                           "detalle":  "Viene sin ducto o con ducto de 3\", en una pieza o en mitades.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4270363",
@@ -1395,7 +1497,8 @@
                                         "Honda|Civic|2019|2021"
                                     ],
                           "detalle":  "Funciona con acople Spectre 9791 o sin ducto. Se hace espejo para el lado derecho.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3850919",
@@ -1407,7 +1510,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda Civic 2016–2021 y Type R FK8 (coupé y sedán)",
                           "detalle":  "Viene en 1, 2 o 3 partes; versiones para volante a la izquierda y a la derecha.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4115309",
@@ -1419,7 +1523,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda Civic EG 1992–1995",
                           "detalle":  "Boca de 3\" (76 mm) de diámetro.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4889566",
@@ -1431,7 +1536,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda Civic 8.ª generación sedán, versión americana (2006–2011)",
                           "detalle":  "Viene cortada en partes para impresoras pequeñas. Se hace espejo para el otro lado.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4210927",
@@ -1443,7 +1549,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda Civic EK, EJ y EM 1996–1998",
                           "detalle":  "Entra en un agujero de 90 mm y se fija con rosca.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c1826559",
@@ -1455,7 +1562,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda Civic (confirma el año con una foto de tu faro)",
                           "detalle":  "Viene con una plantilla para cortar fácil. Diseñado a partir de un escaneo para que calce exacto.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4546920",
@@ -1467,7 +1575,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda Civic EK pre-facelift 1996–1998",
                           "detalle":  "Sirve como admisión de aire frío o para enfriar frenos. Salida de 56 mm.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4889567",
@@ -1479,7 +1588,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda Civic 8.ª generación sedán, versión americana (2006–2011)",
                           "detalle":  "Viene cortada en partes para impresoras pequeñas. Se hace espejo para el otro lado.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3663449",
@@ -1491,7 +1601,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Toyota 4Runner y Hilux Surf de 2.ª generación (1989–1995)",
                           "detalle":  "Encajan a presión, probadas y funcionales.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c3663368",
@@ -1503,7 +1614,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Toyota 4Runner y Hilux Surf de 2.ª generación (1989–1995)",
                           "detalle":  "Encaja a presión y queda funcional.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c5185765",
@@ -1515,7 +1627,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Toyota Hilux (confirma el año con una foto de tu manija)",
                           "detalle":  "Diseño estilo original, con la misma apariencia de fábrica.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c4080577",
@@ -1527,7 +1640,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Toyota Hilux Vigo / SR5 MK7 2004–2015",
                           "detalle":  "Se hace izquierda y derecha (una es espejo de la otra).",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c3952782",
@@ -1539,7 +1653,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Toyota Hilux (confirma el año con una foto de tu tablero)",
                           "detalle":  "Ideal cuando las aletas originales se quebraron o ya no sostienen la dirección.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c2203120",
@@ -1551,7 +1666,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Toyota Hilux 2005–2015",
                           "detalle":  "Reemplazo directo para perillas quebradas, flojas o perdidas.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c1694636",
@@ -1563,7 +1679,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Toyota Corolla E12 2004–2007 (OEM 52127-02130 y 52127-02160)",
                           "detalle":  "Medidas exactas, impresas y probadas.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c1977266",
@@ -1575,7 +1692,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Toyota Land Cruiser",
                           "detalle":  "Se hace para el lado izquierdo y el derecho.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c196515",
@@ -1587,7 +1705,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Toyota Land Cruiser",
                           "detalle":  "Escríbenos con el año de tu Land Cruiser para confirmar el modelo de rejilla.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c1119790",
@@ -1599,7 +1718,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Toyota Land Cruiser Prado serie 90 / 95, 1996–2002 (3 y 5 puertas)",
                           "detalle":  "Sirve para versiones gasolina y diésel (VX, RZ, RV, TZ).",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c4006837",
@@ -1611,7 +1731,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Toyota Land Cruiser",
                           "detalle":  "Réplica exacta para reponer la tapa perdida.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c1715337",
@@ -1627,7 +1748,8 @@
                                         "Lexus|LX450|1996|1997"
                                     ],
                           "detalle":  "Reemplazo directo de la pieza original.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c4046954",
@@ -1639,7 +1761,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Toyota Land Cruiser Prado 1996–2002",
                           "detalle":  "Reutiliza las carcasas originales y reemplaza las aletas quebradas.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c4781006",
@@ -1651,7 +1774,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Toyota Land Cruiser FJ60, BJ60, HJ60 y FJ62 (1982–1990)",
                           "detalle":  "Incluye la pestaña trasera de sujeción original, un detalle que otras réplicas no traen.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c4807099",
@@ -1666,7 +1790,8 @@
                                         "Toyota|Land Cruiser||"
                                     ],
                           "detalle":  "Reproduce el marco, las aletas horizontales y las verticales de la pieza de fábrica.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c4468551",
@@ -1678,7 +1803,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Toyota Land Cruiser Prado 150 (GDJ150W)",
                           "detalle":  "Réplica de la tapa original (OEM 4260B-60290).",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c4796750",
@@ -1693,7 +1819,8 @@
                                         "Toyota|Land Cruiser||"
                                     ],
                           "detalle":  "Solución completa para reemplazar una consola original quebrada o perdida.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c4879727",
@@ -1705,7 +1832,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Toyota Land Cruiser serie 80 (FJ80, FZJ80, HDJ80, HZJ80) con tablero 1995–1998",
                           "detalle":  "Para el tablero cuadrado de 1995 en adelante. Reemplaza las rejillas flojas o quebradas por el sol.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c4609420",
@@ -1717,7 +1845,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Toyota Land Cruiser Prado 250 (LC250, 2024 en adelante)",
                           "detalle":  "Protegen la estructura del espejo y le dan el acabado de fábrica. Se pueden pintar al color del carro.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c4609411",
@@ -1729,7 +1858,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Toyota Land Cruiser Prado 250 (LC250, 2024 en adelante)",
                           "detalle":  "Sellan la base del espejo contra agua, polvo y vibración. Recomendado en TPU flexible.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c3790277",
@@ -1744,7 +1874,8 @@
                                         "Toyota|Land Cruiser|1980|1990"
                                     ],
                           "detalle":  "Izquierda y derecha (una es espejo de la otra). Se recomienda pintarlas para protegerlas del sol.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c2330976",
@@ -1759,7 +1890,8 @@
                                         "Toyota|RAV4|1994|2000"
                                     ],
                           "detalle":  "Es más larga que las del conductor y las centrales. Incluye el clip que evita vibraciones. Se instala igual que la original.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c5063827",
@@ -1771,7 +1903,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Toyota RAV4 XA30 (3.ª generación, 2006–2012)",
                           "detalle":  "Hecho a partir de un escaneo 3D del original: los botones de fábrica se pasan al marco nuevo.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c3944709",
@@ -1783,7 +1916,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Toyota RAV4 2013–2018 (4.ª generación)",
                           "detalle":  "Se hace izquierda y derecha (una es espejo de la otra). Se pinta al color del carro.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c3981850",
@@ -1795,7 +1929,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Mitsubishi L200 2006–2009 (OEM 6400C917HA)",
                           "detalle":  "Ideal si el marco se quebró o se perdió en un golpe del parachoques.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c5098375",
@@ -1807,7 +1942,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Mitsubishi L200, Triton y Storm 1997–2004",
                           "detalle":  "Funcionales y con el ajuste original; reemplazan las aletas quebradas sin cambiar todo el tablero.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c1225141",
@@ -1819,7 +1955,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Mitsubishi Montero / Pajero 4.ª generación (V93, V97; 2006–2021)",
                           "detalle":  "Incluye el diseño completo y el kit de reparación del original.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c4747007",
@@ -1831,7 +1968,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Mitsubishi Montero Sport / Pajero Sport 3.ª generación (2016–2024)",
                           "detalle":  "Tiene los huecos para los 4 botones de vidrios, el bloqueo de ventanas y el seguro central; los botones originales se pasan al panel nuevo. Le devuelve el aspecto original a la puerta sin comprar el panel de agencia.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c2270780",
@@ -1843,7 +1981,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Mitsubishi Montero / Pajero 2.ª generación (V20–V40, 1991–1999)",
                           "detalle":  "Se hacen izquierda y derecha (una es espejo de la otra). Reemplazan las rejillas quebradas o con aletas sueltas.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c2825755",
@@ -1855,7 +1994,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Mitsubishi Montero Sport GLS 4x4 2005–2008",
                           "detalle":  "Reemplaza la rejilla original quebrada.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c4819971",
@@ -1867,7 +2007,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Mitsubishi Montero / Pajero 1990–2004",
                           "detalle":  "Reemplazo para la consola central del aire de la Montero.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c1465275",
@@ -1879,7 +2020,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Nissan Frontier D40 2005–2021",
                           "detalle":  "Se pega con cinta 3M VHB automotriz; ajuste confirmado en modelos 2009–2021.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c3839316",
@@ -1891,7 +2033,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Nissan Frontier 2005–2019",
                           "detalle":  "Reemplazo económico cuando el original se raja o se pierde.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c2764398",
@@ -1903,7 +2046,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Nissan Frontier D22 (OEM 68750-VJ200)",
                           "detalle":  "Reemplaza la rejilla original cuando las aletas ya no sostienen la posición.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c4845255",
@@ -1915,7 +2059,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Nissan Navara / Frontier D40 (motores YD25 y VQ40)",
                           "detalle":  "Sirve para reemplazar la carcasa quebrada o para proyectos de admisión, turbo o intercooler.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c1788110",
@@ -1927,7 +2072,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Suzuki Samurai y Jimny (OEM 73200-70A00-5PK)",
                           "detalle":  "Fácil de armar; solo se pega la perilla a la aleta.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c1237689",
@@ -1939,7 +2085,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Suzuki Jimny",
                           "detalle":  "Reemplaza las piezas internas que se quiebran sin cambiar toda la rejilla.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c2794977",
@@ -1951,7 +2098,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Suzuki Jimny 5 puertas (JC74, 2023 en adelante)",
                           "detalle":  "Réplica del modelo original.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c2310788",
@@ -1963,7 +2111,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Suzuki Jimny y Chevrolet Jimny",
                           "detalle":  "Funcional, con la misma medida de la de fábrica.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c5130675",
@@ -1975,7 +2124,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Suzuki Jimny (OEM 76215-81A00-P4Z)",
                           "detalle":  "Cubre la abertura del panel interior trasero y le devuelve el acabado de fábrica.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c4981353",
@@ -1987,7 +2137,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Suzuki Jimny y Sierra JB23 / JB43, 1998–2005",
                           "detalle":  "Entra en los espacios originales del tablero: sin cortar, pegar ni modificar nada.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c2659607",
@@ -1999,7 +2150,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Suzuki Jimny SJ410 / Samurai",
                           "detalle":  "Se fija con 4 cinchos.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4132789",
@@ -2011,7 +2163,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Honda CR-V (confirmar año con foto de tu manija)",
                           "detalle":  "Mándanos una foto de tu manija para confirmar que es la misma generación.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c2283600",
@@ -2023,7 +2176,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Mitsubishi Lancer 2000–2006 y Lancer Evolution 7, 8 y 9",
                           "detalle":  "Reemplazo directo; trae todas las piezas: rejilla, aletas, retenedores y varilla.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c2590927",
@@ -2035,7 +2189,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Mitsubishi Lancer Evolution X 2008–2015",
                           "detalle":  "Réplica escaneada de la pieza original.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c2859755",
@@ -2050,7 +2205,8 @@
                                         "Mitsubishi|Lancer||"
                                     ],
                           "detalle":  "Viene en versión espejo para montar dos.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c2401006",
@@ -2062,7 +2218,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Mitsubishi Lancer 1998–2001",
                           "detalle":  "Le da un look más agresivo al frente.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4778952",
@@ -2074,7 +2231,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Mitsubishi Lancer y Lancer Evolution X",
                           "detalle":  "Capta aire fresco del frente y lo lleva directo a la admisión.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3579410",
@@ -2086,7 +2244,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Mitsubishi Lancer Evolution 7, 8 y 9",
                           "detalle":  "Viene en una pieza o en tres partes con anillo y pines para armar.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c1504755",
@@ -2101,7 +2260,8 @@
                                         "Suzuki|Grand Vitara||"
                                     ],
                           "detalle":  "Reemplazo económico cuando el aro original se quiebra o se suelta.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c2032963",
@@ -2116,7 +2276,8 @@
                                         "Suzuki|Grand Vitara||"
                                     ],
                           "detalle":  "Encaja perfecto en su lugar; se puede lijar y pintar para un acabado de fábrica.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c2749152",
@@ -2128,7 +2289,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Ford F-150, F-250, F-350 y Bronco 1992–1997",
                           "detalle":  "Impresas y probadas: 100 % funcionales, con las aletas que se mueven como las de fábrica.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c4433728",
@@ -2140,7 +2302,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Ford F-150 2015–2020",
                           "detalle":  "Se hacen izquierda y derecha (una es espejo de la otra). Juego completo.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4660290",
@@ -2152,7 +2315,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Ford F-150 2018–2021 con parrilla estilo Raptor de reemplazo (no original)",
                           "detalle":  "Reemplazan las tapas que traen esas parrillas, que suelen verse mal. No son para la parrilla original de fábrica.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c5134885",
@@ -2164,7 +2328,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Isuzu D-Max / KB 2010",
                           "detalle":  "Se imprime a la medida de la original y queda lista para colocar a presión.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c2872481",
@@ -2176,7 +2341,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Isuzu TFR, Faster y Pickup 1989–1996 (también Holden Rodeo)",
                           "detalle":  "Incluye una tapa con el logo de Isuzu como detalle extra.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c3967121",
@@ -2188,7 +2354,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Nissan D21 Hardbody con tablero cuadrado",
                           "detalle":  "Las rejillas encajan a presión y los marcos calzan como los originales.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c2792283",
@@ -2200,7 +2367,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Nissan Patrol",
                           "detalle":  "Réplica exacta para reemplazar el marco quebrado.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c4120311",
@@ -2215,7 +2383,8 @@
                                         "Nissan|Patrol|1987|1997"
                                     ],
                           "detalle":  "La original es de esqueleto delgado con espuma; esta es maciza y aguanta el peso de las puertas del Patrol.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c4922420",
@@ -2227,7 +2396,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Nissan X-Trail y Rogue T33 (2021 en adelante; OEM 96374-6RR1D)",
                           "detalle":  "Ideal después de un raspón o golpe en el espejo; se pinta al color del carro.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c3757155",
@@ -2251,7 +2421,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Jeep Wrangler TJ 1997–2006 (incluye Rubicon)",
                           "detalle":  "Calza directo en el eje del panel de clima; reemplaza perillas rajadas, flojas o perdidas.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  3149625,
@@ -2265,7 +2436,8 @@
                                         "Ford|Focus|2012|2018"
                                     ],
                           "detalle":  "Son dos piezas que reutilizan los clips originales y se apoyan en el pilar delantero para no forzarse a alta velocidad.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  2914667,
@@ -2276,7 +2448,8 @@
                           "fotos":  5,
                           "vehiculo":  "Ford Focus hatchback 2013–2018",
                           "detalle":  "Incluye dos versiones: tapón sólido y tapón con rosca para válvula Schrader.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  2242769,
@@ -2299,7 +2472,8 @@
                           "ext":  "jpg",
                           "vehiculo":  "Toyota Tundra 2000–2006 (1.ª generación)",
                           "detalle":  "Reemplazo directo para perillas quebradas o perdidas.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  3179948,
@@ -2313,7 +2487,8 @@
                                         "Honda|S2000|1999|2009"
                                     ],
                           "detalle":  "Para instalarlo hay que cortar el tubo de 90° de la tapa de la caja de aire.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  3260521,
@@ -2327,7 +2502,8 @@
                                         "Toyota|GR86|2022|"
                                     ],
                           "detalle":  "Desarrollado específicamente para el GR86 de segunda generación.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  1892045,
@@ -2341,7 +2517,8 @@
                                         "Honda|S2000|1999|2009"
                                     ],
                           "detalle":  "Viene con dos bases: la A para la tapa de caja original y la B si la caja ya está modificada.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  1148048,
@@ -2357,7 +2534,8 @@
                                         "Scion|FR-S|2012|2016"
                                     ],
                           "detalle":  "Sigue tomando aire fresco desde el parachoques y se conecta a la caja de aire original.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  1926239,
@@ -2373,7 +2551,8 @@
                                         "Scion|FR-S|2012|2016"
                                     ],
                           "detalle":  "Versión lisa, sin logo. Lleva bujes de aluminio de 10 mm en los tornillos, igual que las originales.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  1536228,
@@ -2387,7 +2566,8 @@
                                         "BMW|Serie 3|1997|2006"
                                     ],
                           "detalle":  "Queda integrado al tablero sin cortar nada.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c2382053",
@@ -2431,7 +2611,8 @@
                                         "BMW|Serie 3|2012|2018"
                                     ],
                           "detalle":  "Se imprime con paredes completas para que quede sólida.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  933536,
@@ -2445,7 +2626,8 @@
                                         "BMW|Serie 3|2012|2018"
                                     ],
                           "detalle":  "Diseño original de Lyrix, con bordes afinados para un mejor acabado.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  3133511,
@@ -2459,7 +2641,8 @@
                                         "BMW|Serie 2|2014|2021"
                                     ],
                           "detalle":  "Probado y confirmado en un BMW M235i 2015 manual.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  1591114,
@@ -2470,7 +2653,8 @@
                           "fotos":  10,
                           "vehiculo":  "Audi A4 B5",
                           "detalle":  "Queda integrado al tablero con apariencia de fábrica.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  2842657,
@@ -2481,7 +2665,8 @@
                           "fotos":  3,
                           "vehiculo":  "Mercedes-Benz Clase E W212 facelift Sport (2013–2016)",
                           "detalle":  "Incluye versión con malla y versión sólida.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  1635846,
@@ -2495,7 +2680,8 @@
                                         "Chevrolet|Corvette|1997|2004"
                                     ],
                           "detalle":  "Usa los puntos de fijación originales. El diseñador lo usa impreso en ASA-CF por su resistencia a la intemperie.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  833415,
@@ -2506,7 +2692,8 @@
                           "fotos":  7,
                           "vehiculo":  "Universal – relojes e indicadores de 52 mm",
                           "detalle":  "Escríbenos con el lugar donde lo quieres montar y te confirmamos el ajuste.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  1061527,
@@ -2517,7 +2704,8 @@
                           "fotos":  6,
                           "vehiculo":  "Universal – relojes de 60 mm (también se hace para 52 mm)",
                           "detalle":  "También la podemos hacer a la medida de relojes de 52 mm.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  1676874,
@@ -2528,7 +2716,8 @@
                           "fotos":  4,
                           "vehiculo":  "Universal – manguera corrugada de 1.25\"",
                           "detalle":  "Útil para frenos, intercoolers pequeños o electrónica en carros de pista.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  697234,
@@ -2539,7 +2728,8 @@
                           "fotos":  13,
                           "vehiculo":  "Universal – se hace a la medida de tu toma o carburador",
                           "detalle":  "Es un diseño paramétrico: la ajustamos al diámetro de tu toma.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4913161",
@@ -2554,7 +2744,8 @@
 
                                     ],
                           "detalle":  "Vienen en dos largos (43 mm y 65 mm), ambos de 70 mm de diámetro exterior. El diseñador las usa impresas en ASA. Para sellar, se recomienda cinta en la unión y una abrazadera.",
-                          "asa":  true
+                          "asa":  true,
+                          "uso":  "performance"
                       },
                       {
                           "id":  2961955,
@@ -3436,7 +3627,8 @@
                           "autos":  [
                                         "MINI|Cooper R56|2007|2013"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c5162735",
@@ -3453,7 +3645,8 @@
                                         "MINI|Cooper R56|2007|2013",
                                         "MINI|John Cooper Works|2008|2013"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c5039969",
@@ -3470,7 +3663,8 @@
                                         "MINI|Cooper R56|2007|2013",
                                         "MINI|John Cooper Works|2008|2013"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c2030724",
@@ -3487,7 +3681,8 @@
                                         "MINI|Cooper R56|2007|2013",
                                         "MINI|John Cooper Works|2008|2013"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4691133",
@@ -3504,7 +3699,8 @@
                                         "MINI|Cooper R56|2007|2013",
                                         "MINI|John Cooper Works|2008|2013"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "performance"
                       },
                       {
                           "id":  779892,
@@ -3519,7 +3715,8 @@
                           "autos":  [
                                         "MINI|Cooper R56|2007|2013"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "performance"
                       },
                       {
                           "id":  3215253,
@@ -3534,7 +3731,8 @@
                           "autos":  [
                                         "MINI|Cooper R56|2007|2013"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "performance"
                       },
                       {
                           "id":  1715861,
@@ -3549,7 +3747,8 @@
                           "autos":  [
                                         "MINI|Cooper R56|2007|2013"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "performance"
                       },
                       {
                           "id":  1536150,
@@ -3564,7 +3763,8 @@
                           "autos":  [
                                         "MINI|Cooper R56|2007|2013"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c1605243",
@@ -3580,7 +3780,8 @@
                           "autos":  [
                                         "MINI|Cooper R56|2007|2013"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "performance"
                       },
                       {
                           "id":  2514463,
@@ -3595,7 +3796,8 @@
                           "autos":  [
                                         "MINI|Cooper R56|2007|2013"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c2788044",
@@ -3611,7 +3813,8 @@
                           "autos":  [
                                         "MINI|Cooper R56|2007|2013"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c158711",
@@ -3628,7 +3831,8 @@
                                         "MINI|Cooper R56|2007|2013",
                                         "MINI|John Cooper Works|2008|2013"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4058675",
@@ -3645,7 +3849,8 @@
                                         "MINI|Cooper R56|2007|2013",
                                         "MINI|John Cooper Works|2008|2013"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  2092394,
@@ -3660,7 +3865,8 @@
                           "autos":  [
                                         "MINI|Cooper R56|2007|2013"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c3673472",
@@ -3676,7 +3882,8 @@
                           "autos":  [
                                         "MINI|Cooper R56|2007|2013"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  1764739,
@@ -3691,7 +3898,8 @@
                           "autos":  [
                                         "MINI|Cooper R56|2007|2013"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  1144337,
@@ -3706,7 +3914,8 @@
                           "autos":  [
                                         "MINI|Cooper R56|2007|2013"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c931531",
@@ -3722,7 +3931,8 @@
                           "autos":  [
                                         "MINI|Cooper R56|2007|2013"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  2207583,
@@ -3737,7 +3947,8 @@
                           "autos":  [
                                         "MINI|Cooper R56|2007|2013"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  748974,
@@ -3752,7 +3963,8 @@
                           "autos":  [
                                         "MINI|Cooper R56|2007|2013"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  3072202,
@@ -3767,7 +3979,8 @@
                           "autos":  [
                                         "MINI|Cooper R56|2007|2013"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c4231946",
@@ -3783,7 +3996,8 @@
                           "autos":  [
                                         "MINI|Cooper R56|2007|2010"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c1302664",
@@ -3799,7 +4013,8 @@
                           "autos":  [
                                         "MINI|Cooper R56|2007|2010"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c3321571",
@@ -3816,7 +4031,8 @@
                                         "MINI|Cooper R56|2007|2013",
                                         "MINI|John Cooper Works|2008|2013"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c4739529",
@@ -3832,7 +4048,8 @@
                           "autos":  [
                                         "MINI|Cooper R56|2007|2013"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c4790829",
@@ -3848,7 +4065,8 @@
                           "autos":  [
                                         "MINI|Cooper R56|2007|2013"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  2486638,
@@ -3863,7 +4081,8 @@
                           "autos":  [
                                         "MINI|Cooper R56|2007|2013"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c4115929",
@@ -3879,7 +4098,8 @@
                           "autos":  [
                                         "MINI|Cooper R56|2007|2013"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c985056",
@@ -3895,7 +4115,8 @@
                           "autos":  [
                                         "MINI|Cooper R56|2007|2013"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  2597650,
@@ -3910,7 +4131,8 @@
                           "autos":  [
                                         "MINI|Cooper R56|2007|2013"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  3140669,
@@ -3942,7 +4164,8 @@
                           "autos":  [
                                         "MINI|Cooper R53|2002|2006"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c5008202",
@@ -3959,7 +4182,8 @@
                                         "MINI|Cooper R53|2002|2006",
                                         "MINI|John Cooper Works|2002|2006"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3850947",
@@ -3976,7 +4200,8 @@
                                         "MINI|Cooper R53|2002|2006",
                                         "MINI|Cooper R52 convertible|2005|2008"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c482487",
@@ -3992,7 +4217,8 @@
                           "autos":  [
                                         "MINI|Cooper R53|2002|2006"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3030198",
@@ -4008,7 +4234,8 @@
                           "autos":  [
                                         "MINI|Cooper R53|2002|2006"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4637991",
@@ -4024,7 +4251,8 @@
                           "autos":  [
                                         "MINI|Cooper R53|2002|2006"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c5137202",
@@ -4040,7 +4268,8 @@
                           "autos":  [
                                         "MINI|Cooper R53|2002|2006"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "performance"
                       },
                       {
                           "id":  1061746,
@@ -4056,7 +4285,8 @@
                                         "MINI|Cooper R53|2002|2006",
                                         "MINI|Cooper R52 convertible|2005|2008"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c3827422",
@@ -4073,7 +4303,8 @@
                                         "MINI|Cooper R53|2004|2006",
                                         "MINI|John Cooper Works|2004|2006"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4835229",
@@ -4089,7 +4320,8 @@
                           "autos":  [
                                         "MINI|Cooper R53|2002|2006"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c2273416",
@@ -4105,7 +4337,8 @@
                           "autos":  [
                                         "MINI|Cooper R53|2002|2006"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c1508203",
@@ -4121,7 +4354,8 @@
                           "autos":  [
                                         "MINI|Cooper R53|2002|2006"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c1503605",
@@ -4137,7 +4371,8 @@
                           "autos":  [
                                         "MINI|Cooper R53|2002|2006"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "performance"
                       },
                       {
                           "id":  1780267,
@@ -4153,7 +4388,8 @@
                                         "MINI|Cooper R53|2002|2006",
                                         "MINI|Cooper R52 convertible|2005|2008"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "performance"
                       },
                       {
                           "id":  1654560,
@@ -4169,7 +4405,8 @@
                                         "MINI|Cooper R53|2002|2006",
                                         "MINI|Cooper R52 convertible|2005|2008"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "performance"
                       },
                       {
                           "id":  2480769,
@@ -4185,7 +4422,8 @@
                                         "MINI|Cooper R53|2002|2006",
                                         "MINI|Cooper R52 convertible|2005|2008"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "performance"
                       },
                       {
                           "id":  3107437,
@@ -4200,7 +4438,8 @@
                           "autos":  [
                                         "MINI|Cooper R53|2002|2006"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c807554",
@@ -4233,7 +4472,8 @@
                                         "MINI|Cooper R53|2002|2006",
                                         "MINI|Cooper R52 convertible|2005|2008"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "performance"
                       },
                       {
                           "id":  1510043,
@@ -4248,7 +4488,8 @@
                           "autos":  [
                                         "MINI|Cooper R53|2002|2006"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  1316926,
@@ -4264,7 +4505,8 @@
                                         "MINI|Cooper R53|2002|2006",
                                         "MINI|Cooper R52 convertible|2005|2008"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  1316147,
@@ -4280,7 +4522,8 @@
                                         "MINI|Cooper R53|2002|2006",
                                         "MINI|Cooper R52 convertible|2005|2008"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c3983127",
@@ -4297,7 +4540,8 @@
                                         "MINI|Cooper R53|2002|2006",
                                         "MINI|Cooper R52 convertible|2005|2008"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  2645977,
@@ -4313,7 +4557,8 @@
                                         "MINI|Cooper R53|2002|2006",
                                         "MINI|Cooper R52 convertible|2005|2008"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c3033252",
@@ -4329,7 +4574,8 @@
                           "autos":  [
                                         "MINI|Cooper R53|2002|2006"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "performance"
                       },
                       {
                           "id":  2324406,
@@ -4344,7 +4590,8 @@
                           "autos":  [
                                         "MINI|Cooper R53|2002|2006"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c3500411",
@@ -4360,7 +4607,8 @@
                           "autos":  [
                                         "MINI|Cooper R52 convertible|2005|2008"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  2511145,
@@ -4375,7 +4623,8 @@
                           "autos":  [
                                         "MINI|Cooper R52 convertible|2005|2008"
                                     ],
-                          "temporal":  "mini"
+                          "temporal":  "mini",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c1736663",
@@ -4391,7 +4640,8 @@
                           "autos":  [
                                         "Ford|Mustang S550|2018|2023"
                                     ],
-                          "temporal":  "mustang"
+                          "temporal":  "mustang",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3562560",
@@ -4407,7 +4657,8 @@
                           "autos":  [
                                         "Ford|Mustang S550|2018|2021"
                                     ],
-                          "temporal":  "mustang"
+                          "temporal":  "mustang",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4166025",
@@ -4423,7 +4674,8 @@
                           "autos":  [
                                         "Ford|Mustang S197|2011|2012"
                                     ],
-                          "temporal":  "mustang"
+                          "temporal":  "mustang",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c2474033",
@@ -4439,7 +4691,8 @@
                           "autos":  [
                                         "Ford|Mustang S550|2018|2023"
                                     ],
-                          "temporal":  "mustang"
+                          "temporal":  "mustang",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3981597",
@@ -4455,7 +4708,8 @@
                           "autos":  [
                                         "Ford|Mustang S197|2011|2014"
                                     ],
-                          "temporal":  "mustang"
+                          "temporal":  "mustang",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4215215",
@@ -4472,7 +4726,8 @@
                                         "Ford|Mustang S550|2015|2023",
                                         "Ford|Mustang S650|2024|"
                                     ],
-                          "temporal":  "mustang"
+                          "temporal":  "mustang",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c1659253",
@@ -4488,7 +4743,8 @@
                           "autos":  [
                                         "Ford|Mustang S550|2015|2023"
                                     ],
-                          "temporal":  "mustang"
+                          "temporal":  "mustang",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c1659259",
@@ -4504,7 +4760,8 @@
                           "autos":  [
                                         "Ford|Mustang S550|2015|2023"
                                     ],
-                          "temporal":  "mustang"
+                          "temporal":  "mustang",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c2814206",
@@ -4520,7 +4777,8 @@
                           "autos":  [
                                         "Ford|Mustang S550|2015|2023"
                                     ],
-                          "temporal":  "mustang"
+                          "temporal":  "mustang",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3987904",
@@ -4537,7 +4795,8 @@
                                         "Ford|Mustang S550|2015|2023",
                                         "Ford|Mustang S650|2024|2025"
                                     ],
-                          "temporal":  "mustang"
+                          "temporal":  "mustang",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4003151",
@@ -4553,7 +4812,8 @@
                           "autos":  [
                                         "Ford|Mustang S550|2015|2017"
                                     ],
-                          "temporal":  "mustang"
+                          "temporal":  "mustang",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3897317",
@@ -4569,7 +4829,8 @@
                           "autos":  [
                                         "Ford|Mustang S197|2011|2014"
                                     ],
-                          "temporal":  "mustang"
+                          "temporal":  "mustang",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3856723",
@@ -4585,7 +4846,8 @@
                           "autos":  [
                                         "Ford|Mustang S197|2011|2012"
                                     ],
-                          "temporal":  "mustang"
+                          "temporal":  "mustang",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3733780",
@@ -4601,7 +4863,8 @@
                           "autos":  [
                                         "Ford|Mustang S197|2011|2014"
                                     ],
-                          "temporal":  "mustang"
+                          "temporal":  "mustang",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4066325",
@@ -4617,7 +4880,8 @@
                           "autos":  [
                                         "Ford|Mustang S197|2011|2014"
                                     ],
-                          "temporal":  "mustang"
+                          "temporal":  "mustang",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3986402",
@@ -4633,7 +4897,8 @@
                           "autos":  [
                                         "Ford|Mustang S197|2011|2014"
                                     ],
-                          "temporal":  "mustang"
+                          "temporal":  "mustang",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c1405703",
@@ -4649,7 +4914,8 @@
                           "autos":  [
                                         "Ford|Mustang S197|2011|2014"
                                     ],
-                          "temporal":  "mustang"
+                          "temporal":  "mustang",
+                          "uso":  "performance"
                       },
                       {
                           "id":  77252,
@@ -4664,7 +4930,8 @@
                           "autos":  [
                                         "Ford|Mustang S550|2015|2023"
                                     ],
-                          "temporal":  "mustang"
+                          "temporal":  "mustang",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c5329332",
@@ -4680,7 +4947,8 @@
                           "autos":  [
                                         "Ford|Mustang S550|2015|2023"
                                     ],
-                          "temporal":  "mustang"
+                          "temporal":  "mustang",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c2282012",
@@ -4696,7 +4964,8 @@
                           "autos":  [
                                         "Ford|Mustang S550|2015|2017"
                                     ],
-                          "temporal":  "mustang"
+                          "temporal":  "mustang",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c2918686",
@@ -4712,7 +4981,8 @@
                           "autos":  [
                                         "Ford|Mustang S550|2015|2020"
                                     ],
-                          "temporal":  "mustang"
+                          "temporal":  "mustang",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c2918713",
@@ -4728,7 +4998,8 @@
                           "autos":  [
                                         "Ford|Mustang S550|2015|2020"
                                     ],
-                          "temporal":  "mustang"
+                          "temporal":  "mustang",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c2047306",
@@ -4744,7 +5015,8 @@
                           "autos":  [
                                         "Ford|Mustang S550|2018|2023"
                                     ],
-                          "temporal":  "mustang"
+                          "temporal":  "mustang",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c5480464",
@@ -4760,7 +5032,8 @@
                           "autos":  [
                                         "Ford|Mustang S550|2015|2023"
                                     ],
-                          "temporal":  "mustang"
+                          "temporal":  "mustang",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  1792324,
@@ -4775,7 +5048,8 @@
                           "autos":  [
                                         "Ford|Mustang S550|2021|2023"
                                     ],
-                          "temporal":  "mustang"
+                          "temporal":  "mustang",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c1574748",
@@ -4791,7 +5065,8 @@
                           "autos":  [
                                         "Ford|Mustang S197|2011|2014"
                                     ],
-                          "temporal":  "mustang"
+                          "temporal":  "mustang",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c4069682",
@@ -4807,7 +5082,8 @@
                           "autos":  [
                                         "Ford|Mustang S197|2011|2012"
                                     ],
-                          "temporal":  "mustang"
+                          "temporal":  "mustang",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4254479",
@@ -4823,7 +5099,8 @@
                           "autos":  [
                                         "Ford|Mustang S197|2013|2014"
                                     ],
-                          "temporal":  "mustang"
+                          "temporal":  "mustang",
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c2715394",
@@ -4839,7 +5116,8 @@
                           "autos":  [
                                         "Ford|Mustang S197|2011|2014"
                                     ],
-                          "temporal":  "mustang"
+                          "temporal":  "mustang",
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c1922094",
@@ -4855,7 +5133,8 @@
                           "autos":  [
                                         "Ford|Mustang S197|2011|2014"
                                     ],
-                          "temporal":  "mustang"
+                          "temporal":  "mustang",
+                          "uso":  "performance"
                       },
                       {
                           "id":  3016759,
@@ -4870,7 +5149,8 @@
                           "autos":  [
                                         "Ford|Mustang S197|2011|2014"
                                     ],
-                          "temporal":  "mustang"
+                          "temporal":  "mustang",
+                          "uso":  "performance"
                       },
                       {
                           "id":  1089261,
@@ -4884,7 +5164,8 @@
                           "codigo":  "CARRO-221",
                           "autos":  [
                                         "Volkswagen|Golf|2009|2014"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  1340569,
@@ -4898,7 +5179,8 @@
                           "codigo":  "CARRO-222",
                           "autos":  [
                                         "BMW|Serie 3|1990|2000"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  1340585,
@@ -4912,7 +5194,8 @@
                           "codigo":  "CARRO-223",
                           "autos":  [
                                         "BMW|Serie 3|1990|2000"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  158033,
@@ -4926,7 +5209,8 @@
                           "codigo":  "CARRO-224",
                           "autos":  [
                                         "Mazda|MX-5 Miata||"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  1844780,
@@ -4940,7 +5224,8 @@
                           "codigo":  "CARRO-225",
                           "autos":  [
                                         "Honda|Civic|1992|1995"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c489696",
@@ -4955,7 +5240,8 @@
                           "codigo":  "CARRO-226",
                           "autos":  [
                                         "Subaru|WRX / STI|2015|2021"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  2181118,
@@ -4970,7 +5256,8 @@
                           "autos":  [
                                         "Toyota|GR86|2022|",
                                         "Subaru|BRZ|2022|"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  2340770,
@@ -4985,7 +5272,8 @@
                           "autos":  [
                                         "Volkswagen|Golf|1983|1992",
                                         "Volkswagen|Jetta|1983|1992"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  2534977,
@@ -5002,7 +5290,8 @@
                                         "BMW|Serie 2|2014|2021",
                                         "BMW|Serie 3|2012|2019",
                                         "BMW|Serie 4|2014|2020"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  2771143,
@@ -5016,7 +5305,8 @@
                           "codigo":  "CARRO-230",
                           "autos":  [
                                         "BMW|Serie 3|1990|2000"
-                                    ]
+                                    ],
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  2970913,
@@ -5030,7 +5320,8 @@
                           "codigo":  "CARRO-231",
                           "autos":  [
                                         "Subaru|Impreza|2000|2002"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  3054337,
@@ -5044,7 +5335,8 @@
                           "codigo":  "CARRO-232",
                           "autos":  [
                                         "BMW|Serie 3|1998|2005"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  3103423,
@@ -5058,7 +5350,8 @@
                           "codigo":  "CARRO-233",
                           "autos":  [
                                         "Volkswagen|Golf|2004|2008"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  3360460,
@@ -5073,7 +5366,8 @@
                           "autos":  [
                                         "Honda|Civic|1999|2000"
                                     ],
-                          "ext":  "jpg"
+                          "ext":  "jpg",
+                          "uso":  "performance"
                       },
                       {
                           "id":  3527344,
@@ -5087,7 +5381,8 @@
                           "codigo":  "CARRO-235",
                           "autos":  [
                                         "Honda|Civic|1996|2000"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  946340,
@@ -5101,7 +5396,8 @@
                           "codigo":  "CARRO-236",
                           "autos":  [
                                         "BMW|Serie 3|2005|2013"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c1946733",
@@ -5116,7 +5412,8 @@
                           "codigo":  "CARRO-237",
                           "autos":  [
                                         "Toyota|GR Supra|2019|"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3453822",
@@ -5131,7 +5428,8 @@
                           "codigo":  "CARRO-238",
                           "autos":  [
                                         "Audi|TT|2014|2023"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4470519",
@@ -5146,7 +5444,8 @@
                           "codigo":  "CARRO-239",
                           "autos":  [
                                         "BMW|Serie 3|1990|2000"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c1653374",
@@ -5161,7 +5460,8 @@
                           "codigo":  "CARRO-240",
                           "autos":  [
                                         "BMW|Serie 3|1990|2000"
-                                    ]
+                                    ],
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c2152557",
@@ -5177,7 +5477,8 @@
                           "autos":  [
                                         "BMW|Serie 3|1990|2000",
                                         "BMW|Z3|1996|2002"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c1736479",
@@ -5192,7 +5493,8 @@
                           "codigo":  "CARRO-242",
                           "autos":  [
                                         "BMW|Serie 3|1990|2000"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c1859239",
@@ -5207,7 +5509,8 @@
                           "codigo":  "CARRO-243",
                           "autos":  [
                                         "BMW|Serie 3|1982|2000"
-                                    ]
+                                    ],
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c4198163",
@@ -5222,7 +5525,8 @@
                           "codigo":  "CARRO-244",
                           "autos":  [
                                         "BMW|Serie 3|2000|2006"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4819719",
@@ -5237,12 +5541,13 @@
                           "codigo":  "CARRO-245",
                           "autos":  [
                                         "BMW|Serie 3|2007|2013"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c2220980",
                           "cat":  "piezas-para-carro",
-                          "fotos":  1,
+                          "fotos":  2,
                           "ext":  "jpg",
                           "nombre":  "Rejilla redonda de aire del tablero – Mercedes-Benz Clase C W204",
                           "desc":  "Reemplaza la rejilla de las esquinas del tablero cuando se quiebra o se pierde.",
@@ -5252,7 +5557,8 @@
                           "codigo":  "CARRO-246",
                           "autos":  [
                                         "Mercedes-Benz|Clase C|2007|2014"
-                                    ]
+                                    ],
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c2286712",
@@ -5267,7 +5573,8 @@
                           "codigo":  "CARRO-247",
                           "autos":  [
                                         "Ford|Fiesta|2011|2019"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c5051233",
@@ -5282,7 +5589,8 @@
                           "codigo":  "CARRO-248",
                           "autos":  [
                                         "Subaru|WRX / STI|2008|2014"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c2795832",
@@ -5297,7 +5605,8 @@
                           "codigo":  "CARRO-249",
                           "autos":  [
                                         "BMW|Serie 3|1990|2000"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c2795891",
@@ -5312,7 +5621,8 @@
                           "codigo":  "CARRO-250",
                           "autos":  [
                                         "Mitsubishi|Lancer|2008|2015"
-                                    ]
+                                    ],
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c3846457",
@@ -5327,7 +5637,8 @@
                           "codigo":  "CARRO-251",
                           "autos":  [
                                         "Subaru|Impreza|2003|2005"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3780914",
@@ -5342,7 +5653,8 @@
                           "codigo":  "CARRO-252",
                           "autos":  [
                                         "Subaru|Impreza|2000|2002"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4597232",
@@ -5357,7 +5669,8 @@
                           "codigo":  "CARRO-253",
                           "autos":  [
                                         "Subaru|Impreza|2000|2002"
-                                    ]
+                                    ],
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c4749452",
@@ -5372,7 +5685,8 @@
                           "codigo":  "CARRO-254",
                           "autos":  [
                                         "Subaru|WRX / STI|2008|2014"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4807142",
@@ -5387,7 +5701,8 @@
                           "codigo":  "CARRO-255",
                           "autos":  [
                                         "Subaru|WRX / STI|2015|2017"
-                                    ]
+                                    ],
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c1710766",
@@ -5402,7 +5717,8 @@
                           "codigo":  "CARRO-256",
                           "autos":  [
                                         "Toyota|GR Supra|2019|"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4920395",
@@ -5418,7 +5734,8 @@
                           "autos":  [
                                         "Volkswagen|Golf|2003|2013",
                                         "Audi|A3|2003|2013"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4604416",
@@ -5433,7 +5750,8 @@
                           "codigo":  "CARRO-258",
                           "autos":  [
                                         "Volkswagen|Golf|2008|2013"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4015496",
@@ -5448,7 +5766,8 @@
                           "codigo":  "CARRO-259",
                           "autos":  [
                                         "Volkswagen|Golf|2003|2008"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4449386",
@@ -5463,7 +5782,8 @@
                           "codigo":  "CARRO-260",
                           "autos":  [
                                         "Lexus|IS|2014|2016"
-                                    ]
+                                    ],
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c4916820",
@@ -5478,7 +5798,8 @@
                           "codigo":  "CARRO-261",
                           "autos":  [
                                         "Audi|A3|1996|2003"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c2780252",
@@ -5493,7 +5814,8 @@
                           "codigo":  "CARRO-262",
                           "autos":  [
                                         "BMW|Serie 3|1990|2000"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c1110446",
@@ -5508,7 +5830,8 @@
                           "codigo":  "CARRO-263",
                           "autos":  [
                                         "BMW|Serie 3|1990|2000"
-                                    ]
+                                    ],
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c1784079",
@@ -5524,7 +5847,8 @@
                           "autos":  [
                                         "BMW|Serie 3|1992|1999",
                                         "BMW|Z3|1996|2002"
-                                    ]
+                                    ],
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c2757226",
@@ -5539,7 +5863,8 @@
                           "codigo":  "CARRO-265",
                           "autos":  [
                                         "BMW|Serie 3|1990|2000"
-                                    ]
+                                    ],
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c1951878",
@@ -5554,7 +5879,8 @@
                           "codigo":  "CARRO-266",
                           "autos":  [
                                         "BMW|Serie 3|1990|2000"
-                                    ]
+                                    ],
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c2025147",
@@ -5569,7 +5895,8 @@
                           "codigo":  "CARRO-267",
                           "autos":  [
                                         "BMW|Serie 3|1990|2000"
-                                    ]
+                                    ],
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c2096656",
@@ -5584,7 +5911,8 @@
                           "codigo":  "CARRO-268",
                           "autos":  [
                                         "BMW|Serie 3|1990|2000"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3372789",
@@ -5600,7 +5928,8 @@
                           "autos":  [
                                         "BMW|Serie 3|1998|2006",
                                         "BMW|M3|2001|2006"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c754261",
@@ -5618,7 +5947,8 @@
                                         "BMW|Serie 5|1995|2010",
                                         "BMW|Serie 6|2003|2010",
                                         "BMW|Z3|1995|2002"
-                                    ]
+                                    ],
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c3758135",
@@ -5633,7 +5963,8 @@
                           "codigo":  "CARRO-271",
                           "autos":  [
                                         "BMW|Serie 3|1998|2006"
-                                    ]
+                                    ],
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c1730171",
@@ -5648,7 +5979,8 @@
                           "codigo":  "CARRO-272",
                           "autos":  [
                                         "BMW|Serie 3|2005|2013"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4725533",
@@ -5668,7 +6000,8 @@
                                         "BMW|Serie 4|2014|2020",
                                         "BMW|X1|2010|2015",
                                         "BMW|i3|2014|2021"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c1684741",
@@ -5683,7 +6016,8 @@
                           "codigo":  "CARRO-274",
                           "autos":  [
                                         "Dodge|Challenger|2015|"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c2564367",
@@ -5698,7 +6032,8 @@
                           "codigo":  "CARRO-275",
                           "autos":  [
                                         "BMW|Serie 3|1998|2006"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c5504443",
@@ -5713,7 +6048,8 @@
                           "codigo":  "CARRO-276",
                           "autos":  [
                                         "Jeep|Wrangler|2018|2025"
-                                    ]
+                                    ],
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c4294237",
@@ -5728,7 +6064,8 @@
                           "codigo":  "CARRO-277",
                           "autos":  [
                                         "Lexus|IS|2021|2025"
-                                    ]
+                                    ],
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c2206033",
@@ -5743,7 +6080,8 @@
                           "codigo":  "CARRO-278",
                           "autos":  [
                                         "Lexus|IS|1999|2005"
-                                    ]
+                                    ],
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c967994",
@@ -5758,7 +6096,8 @@
                           "codigo":  "CARRO-279",
                           "autos":  [
                                         "Mercedes-Benz|Clase E|2002|2009"
-                                    ]
+                                    ],
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c2442192",
@@ -5773,7 +6112,8 @@
                           "codigo":  "CARRO-280",
                           "autos":  [
                                         "Audi|TT||"
-                                    ]
+                                    ],
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c3395705",
@@ -5788,7 +6128,8 @@
                           "codigo":  "CARRO-281",
                           "autos":  [
                                         "Mercedes-Benz|Clase E|2003|2006"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4705182",
@@ -5803,7 +6144,8 @@
                           "codigo":  "CARRO-282",
                           "autos":  [
                                         "Subaru|Impreza|2002|2003"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c1879781",
@@ -5819,7 +6161,8 @@
                           "autos":  [
                                         "Volkswagen|Golf|1983|1992",
                                         "Volkswagen|Jetta|1983|1992"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3334937",
@@ -5834,7 +6177,8 @@
                           "codigo":  "CARRO-284",
                           "autos":  [
                                         "BMW|Serie 3|1982|1994"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c5155430",
@@ -5850,7 +6194,8 @@
                           "autos":  [
                                         "Audi|A3|1996|2003",
                                         "Audi|TT|1998|2006"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c1248960",
@@ -5865,7 +6210,8 @@
                           "codigo":  "CARRO-286",
                           "autos":  [
                                         "Nissan|350Z|2003|2008"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c2010807",
@@ -5880,7 +6226,8 @@
                           "codigo":  "CARRO-287",
                           "autos":  [
                                         "Ford|Fiesta||"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3167575",
@@ -5895,7 +6242,8 @@
                           "codigo":  "CARRO-288",
                           "autos":  [
                                         "Volkswagen|Golf|1997|2004"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4984208",
@@ -5911,7 +6259,8 @@
                           "autos":  [
                                         "Toyota|Altezza||",
                                         "Lexus|IS||"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c2400035",
@@ -5926,7 +6275,8 @@
                           "codigo":  "CARRO-290",
                           "autos":  [
                                         "Honda|S2000|1999|2003"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4588577",
@@ -5941,7 +6291,8 @@
                           "codigo":  "CARRO-291",
                           "autos":  [
                                         "Hyundai|Veloster|2018|2022"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c1742777",
@@ -5956,7 +6307,8 @@
                           "codigo":  "CARRO-292",
                           "autos":  [
                                         "MINI|Cooper R56|2010|2013"
-                                    ]
+                                    ],
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c5028440",
@@ -5972,7 +6324,8 @@
                           "autos":  [
                                         "MINI|Cooper R56||",
                                         "MINI|John Cooper Works||"
-                                    ]
+                                    ],
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c3479646",
@@ -5987,7 +6340,8 @@
                           "codigo":  "CARRO-294",
                           "autos":  [
                                         "Honda|S2000|1999|2003"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c2937775",
@@ -6002,7 +6356,8 @@
                           "codigo":  "CARRO-295",
                           "autos":  [
                                         "Subaru|Impreza|1992|2000"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4162322",
@@ -6017,7 +6372,8 @@
                           "codigo":  "CARRO-296",
                           "autos":  [
                                         "Subaru|Impreza|1996|1998"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c2350699",
@@ -6032,7 +6388,8 @@
                           "codigo":  "CARRO-297",
                           "autos":  [
                                         "Subaru|Impreza|1998|2000"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c3990884",
@@ -6047,7 +6404,8 @@
                           "codigo":  "CARRO-298",
                           "autos":  [
                                         "Subaru|WRX / STI|2008|2014"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c2292933",
@@ -6064,7 +6422,8 @@
                                         "Toyota|GT86|2012|2020",
                                         "Subaru|BRZ|2012|2020",
                                         "Scion|FR-S|2013|2016"
-                                    ]
+                                    ],
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c3992060",
@@ -6079,7 +6438,8 @@
                           "codigo":  "CARRO-300",
                           "autos":  [
                                         "Volkswagen|Golf|2012|2020"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4700979",
@@ -6094,7 +6454,8 @@
                           "codigo":  "CARRO-301",
                           "autos":  [
                                         "Volkswagen|Golf|2012|2020"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  2178720,
@@ -6109,7 +6470,8 @@
                           "ext":  "jpg",
                           "autos":  [
                                         "BMW|Serie 3|1990|2000"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c1209579",
@@ -6124,7 +6486,8 @@
                           "codigo":  "CARRO-303",
                           "autos":  [
                                         "BMW|Serie 3|2009|2012"
-                                    ]
+                                    ],
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c5232865",
@@ -6139,7 +6502,8 @@
                           "codigo":  "CARRO-304",
                           "autos":  [
                                         "BMW|Serie 3|2009|2012"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c1998516",
@@ -6154,7 +6518,8 @@
                           "codigo":  "CARRO-305",
                           "autos":  [
                                         "BMW|Serie 3|2016|2018"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c5343154",
@@ -6169,7 +6534,8 @@
                           "codigo":  "CARRO-306",
                           "autos":  [
                                         "BMW|Serie 5|2003|2010"
-                                    ]
+                                    ],
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c2935515",
@@ -6184,7 +6550,8 @@
                           "codigo":  "CARRO-307",
                           "autos":  [
                                         "BMW|Serie 5|2003|2010"
-                                    ]
+                                    ],
+                          "uso":  "performance"
                       },
                       {
                           "id":  "c4826583",
@@ -6200,7 +6567,8 @@
                           "autos":  [
                                         "Jeep|Wrangler|2018|",
                                         "Jeep|Gladiator|2019|"
-                                    ]
+                                    ],
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c4218109",
@@ -6215,7 +6583,8 @@
                           "codigo":  "CARRO-309",
                           "autos":  [
                                         "Jeep|Cherokee|1984|1996"
-                                    ]
+                                    ],
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c4103610",
@@ -6230,7 +6599,8 @@
                           "codigo":  "CARRO-310",
                           "autos":  [
                                         "Jeep|Cherokee|1984|1996"
-                                    ]
+                                    ],
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c1715104",
@@ -6245,7 +6615,8 @@
                           "codigo":  "CARRO-311",
                           "autos":  [
                                         "Mercedes-Benz|Clase E|2002|2009"
-                                    ]
+                                    ],
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c3577588",
@@ -6260,7 +6631,8 @@
                           "codigo":  "CARRO-312",
                           "autos":  [
                                         "Mercedes-Benz|Clase E|2007|2009"
-                                    ]
+                                    ],
+                          "uso":  "repuesto"
                       },
                       {
                           "id":  "c4595911",
@@ -6275,7 +6647,73 @@
                           "codigo":  "CARRO-313",
                           "autos":  [
                                         "Audi|A3|2017|2020"
-                                    ]
+                                    ],
+                          "uso":  "performance"
+                      },
+                      {
+                          "id":  "c2436768",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Ventilas laterales del bumper delantero – Subaru WRX / STI",
+                          "desc":  "Van en las esquinas del bumper delantero y le dan el look del STI.",
+                          "vehiculo":  "Subaru Impreza WRX y STI (2008–2014)",
+                          "detalle":  "Se hacen en par, izquierda y derecha. Mándenos una foto de su bumper para confirmar. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-314",
+                          "autos":  [
+                                        "Subaru|WRX / STI|2008|2014",
+                                        "Subaru|Impreza|2008|2014"
+                                    ],
+                          "uso":  "performance"
+                      },
+                      {
+                          "id":  "c2510022",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Ventilas con aletas para enfriar los frenos – Subaru Impreza",
+                          "desc":  "Ventilas de estilo rally para el bumper, que llevan aire hacia los frenos.",
+                          "vehiculo":  "Subaru Impreza (se adaptan a otros carros)",
+                          "detalle":  "Mándenos una foto de su bumper para confirmar dónde van. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-315",
+                          "autos":  [
+                                        "Subaru|Impreza||"
+                                    ],
+                          "uso":  "performance"
+                      },
+                      {
+                          "id":  "c2921247",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Spoiler ducktail con espacio para el emblema – BMW E46",
+                          "desc":  "Alerón de cola de pato de lado a lado del baúl, que deja libre el emblema.",
+                          "vehiculo":  "BMW Serie 3 E46 (1998–2006)",
+                          "detalle":  "Se entrega listo para ponerle pintura; no lleva acabado final. Díganos si su carro es sedán o coupé para confirmar. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-316",
+                          "autos":  [
+                                        "BMW|Serie 3|1998|2006"
+                                    ],
+                          "uso":  "performance"
+                      },
+                      {
+                          "id":  "c4648911",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Marco de la manija interior izquierda – Lexus LX450",
+                          "desc":  "Repone el marco de la manija de adentro cuando se quiebra.",
+                          "vehiculo":  "Lexus LX450 (1996–1997)",
+                          "detalle":  "Es el del lado izquierdo, número de pieza 69278-60010. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-317",
+                          "autos":  [
+                                        "Lexus|LX450|1996|1997"
+                                    ],
+                          "uso":  "repuesto"
                       }
                   ],
     "destacadas":  [
@@ -6290,7 +6728,7 @@
                    ],
     "ultimoCodigo":  {
                          "CAM":  8,
-                         "CARRO":  313,
+                         "CARRO":  317,
                          "COC":  13,
                          "GAME":  17,
                          "HOG":  10,

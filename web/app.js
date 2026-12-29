@@ -13,7 +13,7 @@
   document.querySelectorAll(".js-wa").forEach(a => { a.href = general; a.target = "_blank"; a.rel = "noopener"; });
 
   // Estado de la vista
-  const S = { area: AREAS[0].id, cat: "todo", q: "", tema: "", tipo: "", marca: "", modelo: "", anio: "", n: POR_PAGINA };
+  const S = { area: AREAS[0].id, cat: "todo", q: "", tema: "", tipo: "", marca: "", modelo: "", anio: "", uso: "", n: POR_PAGINA };
   const filtrando = () => !!(S.q.trim() || S.tema || S.marca);
 
   // ---------- Precios ----------
@@ -86,6 +86,10 @@
   ITEMS.forEach(p => p.autosL.forEach(v => { v.tipo = CAT_TIPO[p.cat] || (DE_MOTO.has(claveV(v)) ? "moto" : "carro"); }));
   const fTipos = [...document.querySelectorAll("#fTipo button")];
   const deVehiculo = (marca, modelo, anio, tipo = S.tipo) => ITEMS.filter(p => p.autosL.some(v => v.marca === marca && (!tipo || v.tipo === tipo) && (!modelo || v.modelo === modelo) && (!anio || enRango(v, +anio))));
+  // Repuestos o performance: sale cuando ya hay marca. Las piezas sin "uso" (accesorios) solo salen en Todo.
+  const USOS = [["", "Todo"], ["repuesto", "Repuestos"], ["performance", "Performance"]];
+  const elegidas = (uso = S.uso) => deVehiculo(S.marca, S.modelo, S.anio).filter(p => !uso || p.uso === uso);
+  const usosHtml = () => USOS.map(([u, t]) => { const n = elegidas(u).length; return `<button type="button" data-uso="${u}" aria-pressed="${S.uso === u}"${n ? "" : " disabled"}>${t}<small>${n}</small></button>`; }).join("");
   const opciones = (l, vacio) => `<option value="">${vacio}</option>` + l.map(([v, n]) => `<option value="${esc(v)}">${esc(v)}${n ? ` (${n})` : ""}</option>`).join("");
   const marcasDe = tipo => [...new Set(ITEMS.flatMap(p => p.autosL.filter(v => !tipo || v.tipo === tipo).map(v => v.marca)))].map(m => [m, deVehiculo(m, "", "", tipo).length]).sort((a, b) => a[0].localeCompare(b[0], "es"));
   const MARCAS = marcasDe("");
@@ -101,11 +105,14 @@
       if (vs.length) { const hoy = new Date().getFullYear(), a = Math.min(...vs.map(v => v.de)), b = Math.max(...vs.map(v => v.a || hoy)); for (let y = b; y >= a; y--) anios.push([String(y), 0]); }
     }
     fAnio.innerHTML = opciones(anios, modelo ? "Todos" : "—"); fAnio.disabled = !anios.length; fAnio.value = anio;
-    const n = marca ? deVehiculo(marca, modelo, anio).length : 0;
+    if (S.uso && (!marca || !elegidas().length)) S.uso = "";
+    $("fUso").hidden = !marca || !elegidas("").length; $("fUso").innerHTML = marca ? usosHtml() : "";
+    const n = marca ? elegidas().length : 0;
     fVer.disabled = !marca; fVer.textContent = !tipo ? "Elige carro o moto" : !marca ? "Elige una marca" : n ? `Ver ${n} pieza${n === 1 ? "" : "s"}` : "Pedirla a medida";
   }
   const vehTexto = () => [S.marca, S.modelo, S.anio].filter(Boolean).join(" ");
   fTipos.forEach(b => b.onclick = () => { if (S.tipo === b.dataset.tipo) return; Object.assign(S, { tipo: b.dataset.tipo, marca: "", modelo: "", anio: "", n: POR_PAGINA }); pintar(); });
+  document.addEventListener("click", e => { const b = e.target.closest("[data-uso]"); if (!b) return; const donde = b.closest("#fUso") ? "#fUso" : "#lista"; S.uso = b.dataset.uso; S.n = POR_PAGINA; pintar(); document.querySelector(`${donde} [data-uso="${S.uso}"]`)?.focus({ preventScroll: true }); });
   fMarca.onchange = () => { Object.assign(S, { marca: fMarca.value, modelo: "", anio: "", q: "", tema: "", n: POR_PAGINA }); $("q").value = ""; pintar(); };
   fModelo.onchange = () => { S.modelo = fModelo.value; S.anio = ""; S.n = POR_PAGINA; pintar(); };
   fAnio.onchange = () => { S.anio = fAnio.value; S.n = POR_PAGINA; pintar(); };
@@ -136,10 +143,10 @@
     $("clearBtn").hidden = !f;
     let h = "";
     if (f) {
-      const l = S.marca ? deVehiculo(S.marca, S.modelo, S.anio) : S.tema ? conTema(S.tema) : buscar(S.q);
-      const que = S.marca ? `para ${vehTexto()}` : S.tema ? `de ${S.tema}` : `para «${S.q.trim()}»`;
+      const l = S.marca ? elegidas() : S.tema ? conTema(S.tema) : buscar(S.q);
+      const que = S.marca ? `${{ repuesto: "de repuesto ", performance: "de performance " }[S.uso] || ""}para ${vehTexto()}` : S.tema ? `de ${S.tema}` : `para «${S.q.trim()}»`;
       const dudosas = S.anio && l.some(p => p.autosL.some(v => v.marca === S.marca && v.modelo === S.modelo && v.de === null));
-      h = `<div class="result" role="status"><div><h2>${l.length ? `${l.length} pieza${l.length === 1 ? "" : "s"} ${esc(que)}` : `No tenemos piezas ${esc(que)} en el catálogo`}</h2>${dudosas ? "<p>Algunas no indican el año: te lo confirmamos con una foto de tu pieza.</p>" : ""}</div></div>
+      h = `<div class="result" role="status"><div><h2>${l.length ? `${l.length} pieza${l.length === 1 ? "" : "s"} ${esc(que)}` : `No tenemos piezas ${esc(que)} en el catálogo`}</h2>${dudosas ? "<p>Algunas no indican el año: te lo confirmamos con una foto de tu pieza.</p>" : ""}</div></div>${S.marca && l.length ? `<div class="uso" role="group" aria-label="Tipo de pieza">${usosHtml()}</div>` : ""}
         ${l.length ? `<div class="grid">${l.slice(0, S.n).map(tarjeta).join("")}</div>${masBoton(l.length)}` : ""}${aMedida(l.length ? "¿No es la pieza que buscas?" : "Te la hacemos a la medida")}`;
     } else if (S.cat === "todo") {
       const dest = S.area === AREAS[0].id ? (D.destacadas || []).map(c => POR[c]).filter(Boolean) : [];
@@ -266,7 +273,7 @@
   if (u.get("marca") && MARCAS.some(m => m[0] === u.get("marca"))) {
     const m = u.get("marca"), mod = u.get("modelo") || "", hay = t => deVehiculo(m, mod, "", t).length;
     const tipo = ["carro", "moto"].includes(u.get("tipo")) ? u.get("tipo") : hay("carro") >= hay("moto") ? "carro" : "moto";
-    Object.assign(S, { tipo, marca: m, modelo: mod, anio: u.get("anio") || "" }); pintar();
+    Object.assign(S, { tipo, marca: m, modelo: mod, anio: u.get("anio") || "", uso: ["repuesto", "performance"].includes(u.get("uso")) ? u.get("uso") : "" }); pintar();
   }
   else if (u.get("q")) { S.q = $("q").value = u.get("q"); pintar(); }
   if (u.toString()) document.querySelector(".filters").scrollIntoView();

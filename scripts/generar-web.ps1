@@ -105,7 +105,7 @@ $($i = 0; ($M.opciones | ForEach-Object { "          <label><input type=`"radio`
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=DM+Sans:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="../web/estilo.css?v=3">
+<link rel="stylesheet" href="../web/estilo.css?v=4">
 </head>
 <body>
 <header class="band"><div class="wrap top"><a class="mark" href="../" aria-label="HC Customs, ver el catálogo"><img class="logo-h" src="../img/logo-horizontal.png" alt="HC Customs, impresión 3D" width="199" height="54"></a><a class="btn" href="../">Ver catálogo</a></div></header>
