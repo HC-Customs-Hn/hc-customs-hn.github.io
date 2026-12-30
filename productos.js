@@ -5302,22 +5302,6 @@ window.HCC = {
                           "uso":  "performance"
                       },
                       {
-                          "id":  3360460,
-                          "cat":  "piezas-para-carro",
-                          "fotos":  3,
-                          "nombre":  "Lip delantero – Honda Civic EK / EJ facelift (1999–2000)",
-                          "desc":  "Labio completo para el bumper delantero que baja la línea del carro.",
-                          "vehiculo":  "Honda Civic EK / EJ facelift (1999–2000)",
-                          "detalle":  "Se entrega armado, masillado y lijado, listo para ponerle pintura; no lleva acabado final. Imágenes de muestra.",
-                          "asa":  true,
-                          "codigo":  "CARRO-234",
-                          "autos":  [
-                                        "Honda|Civic|1999|2000"
-                                    ],
-                          "ext":  "jpg",
-                          "uso":  "performance"
-                      },
-                      {
                           "id":  3527344,
                           "cat":  "piezas-para-carro",
                           "fotos":  11,
