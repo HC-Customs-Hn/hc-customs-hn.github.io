@@ -119,7 +119,7 @@ $($i = 0; ($M.opciones | ForEach-Object { "          <label><input type=`"radio`
       $(if ($x.detalle) { "<p>$(Esc $x.detalle)</p>" })
 $mat
       <div class="acts"><a class="wa pedir" href="$href" target="_blank" rel="noopener">${wa}Pedir por WhatsApp</a><button class="btn compartir" type="button">Compartir</button></div>
-      <p class="fine">$(if ($x.vehiculo) { 'Antes de imprimir confirmamos contigo el modelo y el año. ' })$(if ($x.asa) { 'En ASA, el color lo eliges tú.' } else { 'El color lo eliges tú.' }) 30 % de anticipo; lista en 1 a 3 días hábiles según el tamaño. <a href="../#terminos">Ver términos</a></p>
+      <p class="fine">$(if ($x.vehiculo) { 'Antes de imprimir confirmamos contigo el modelo y el año. ' })$(if ($x.asa) { 'En ASA, el color lo eliges tú.' } else { 'El color lo eliges tú.' }) 50 % de anticipo; lista en 1 a 3 días hábiles según el tamaño. <a href="../#terminos">Ver términos</a></p>
       <p><a href="../#$($x.cat)">Ver más: $(Esc $cats[$x.cat].nombre)</a></p>
     </div>
   </div>

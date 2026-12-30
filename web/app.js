@@ -210,7 +210,7 @@
           ${p.desc ? `<p>${esc(p.desc)}</p>` : ""}${p.detalle ? `<p>${esc(p.detalle)}</p>` : ""}
           ${p.asa ? MATERIALES : ""}
           <div class="acts"><a class="wa pedir" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa-i"/></svg>Pedir por WhatsApp</a><button class="btn compartir" type="button">Compartir</button></div>
-          <p class="fine">${p.vehiculo ? "Antes de imprimir confirmamos contigo el modelo y el año. " : ""}${p.asa ? "En ASA, el color lo eliges tú." : "El color lo eliges tú."} 30 % de anticipo; lista en 1 a 3 días hábiles según el tamaño.</p>
+          <p class="fine">${p.vehiculo ? "Antes de imprimir confirmamos contigo el modelo y el año. " : ""}${p.asa ? "En ASA, el color lo eliges tú." : "El color lo eliges tú."} 50 % de anticipo; lista en 1 a 3 días hábiles según el tamaño.</p>
         </div>
       </div>`;
     document.body.appendChild(lb); document.body.style.overflow = "hidden"; $("fab").hidden = true;
