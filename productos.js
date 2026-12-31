@@ -8523,6 +8523,35 @@ window.HCC = {
                                         "Mitsubishi|Lancer|2008|2014"
                                     ],
                           "uso":  "repuesto"
+                      },
+                      {
+                          "id":  "c5002697",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Tapas de neblinera – Toyota Corolla (2000–2002)",
+                          "desc":  "Tapan el hueco de la neblinera y dejan el bumper como nuevo.",
+                          "vehiculo":  "Toyota Corolla (2000–2002)",
+                          "detalle":  "Para bumper sin neblineras. Mándenos una foto del suyo para confirmar la versión.",
+                          "asa":  true,
+                          "codigo":  "CARRO-346",
+                          "uso":  "repuesto",
+                          "autos":  [
+                                        "Toyota|Corolla|2000|2002"
+                                    ]
+                      },
+                      {
+                          "id":  "c5582548",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Tapa de espejo – Mazda 3",
+                          "desc":  "Repone la tapa de atrás del espejo cuando se quiebra o se cae.",
+                          "vehiculo":  "Mazda 3",
+                          "detalle":  "Se puede pintar del color de su carro. Díganos qué lado ocupa: izquierdo, derecho o los dos. Mándenos una foto de su espejo para confirmar el año.",
+                          "asa":  true,
+                          "codigo":  "CARRO-349",
+                          "uso":  "repuesto"
                       }
                   ],
     "destacadas":  [
@@ -8537,7 +8566,7 @@ window.HCC = {
                    ],
     "ultimoCodigo":  {
                          "CAM":  8,
-                         "CARRO":  344,
+                         "CARRO":  349,
                          "COC":  13,
                          "GAME":  17,
                          "HOG":  10,
