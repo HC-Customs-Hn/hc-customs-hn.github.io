@@ -8155,6 +8155,54 @@
                                     ],
                           "uso":  "performance",
                           "codigo":  "CARRO-321"
+                      },
+                      {
+                          "id":  "hc-lipf-s197-a",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Lip delantero discreto – Ford Mustang (2013–2014)",
+                          "desc":  "Una faja delgada que sigue toda la orilla de abajo del bumper. El más discreto de los tres.",
+                          "vehiculo":  "Ford Mustang S197 (2013–2014)",
+                          "detalle":  "Baja unos 3.5 cm y sale unos 2.5 cm. Va de llanta a llanta y se atornilla por debajo del bumper. Se entrega armado y lijado, listo para pintar; no lleva acabado final. Es rígido: un golpe fuerte contra un túmulo o una cuneta lo puede quebrar. Solo para el bumper de 2013–2014. Diseño propio de HC Customs. Imágenes ilustrativas.",
+                          "asa":  true,
+                          "autos":  [
+                                        "Ford|Mustang S197|2013|2014"
+                                    ],
+                          "uso":  "performance",
+                          "codigo":  "CARRO-322"
+                      },
+                      {
+                          "id":  "hc-lipf-s197-b",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Splitter delantero – Ford Mustang (2013–2014)",
+                          "desc":  "Una pala plana y delgada que sale por debajo de todo el bumper, al estilo de pista.",
+                          "vehiculo":  "Ford Mustang S197 (2013–2014)",
+                          "detalle":  "Sale unos 6.5 cm al centro y unos 3 cm junto a la llanta. Va de llanta a llanta y se atornilla por debajo del bumper. Se entrega armado y lijado, listo para pintar; no lleva acabado final. Es rígido: un golpe fuerte contra un túmulo o una cuneta lo puede quebrar. Solo para el bumper de 2013–2014. Diseño propio de HC Customs. Imágenes ilustrativas.",
+                          "asa":  true,
+                          "autos":  [
+                                        "Ford|Mustang S197|2013|2014"
+                                    ],
+                          "uso":  "performance",
+                          "codigo":  "CARRO-323"
+                      },
+                      {
+                          "id":  "hc-lipf-s197-c",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Splitter de puntas altas – Ford Mustang (2013–2014)",
+                          "desc":  "Pala delgada al frente que se levanta en las dos puntas, junto a las llantas. El más agresivo de los tres.",
+                          "vehiculo":  "Ford Mustang S197 (2013–2014)",
+                          "detalle":  "Sale entre 3 y 5 cm; las puntas suben unos 5 cm. Va de llanta a llanta y se atornilla por debajo del bumper. Se entrega armado y lijado, listo para pintar; no lleva acabado final. Es rígido: un golpe fuerte contra un túmulo o una cuneta lo puede quebrar. Solo para el bumper de 2013–2014. Diseño propio de HC Customs. Imágenes ilustrativas.",
+                          "asa":  true,
+                          "autos":  [
+                                        "Ford|Mustang S197|2013|2014"
+                                    ],
+                          "uso":  "performance",
+                          "codigo":  "CARRO-324"
                       }
                   ],
     "destacadas":  [
@@ -8169,7 +8217,7 @@
                    ],
     "ultimoCodigo":  {
                          "CAM":  8,
-                         "CARRO":  321,
+                         "CARRO":  324,
                          "COC":  13,
                          "GAME":  17,
                          "HOG":  10,
