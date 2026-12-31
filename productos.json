@@ -8315,6 +8315,22 @@
                                     ],
                           "uso":  "performance",
                           "codigo":  "CARRO-331"
+                      },
+                      {
+                          "id":  "hc-marco-stop-hilux-21",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Marcos negros para stops – Toyota Hilux (2021–2025)",
+                          "desc":  "Cambian la cara de los stops sin tocar un cable: negro mate, con aletas, y dejan libres las luces.",
+                          "vehiculo":  "Toyota Hilux (2021–2025)",
+                          "detalle":  "Incluye los dos lados, izquierdo y derecho. Van pegados con cinta de doble cara sobre el costado del stop, sin perforar. Solo para el stop LED 2021–2025: mándenos una foto del stop para confirmar. Diseño propio de HC Customs. Imágenes ilustrativas.",
+                          "asa":  true,
+                          "autos":  [
+                                        "Toyota|Hilux|2021|2025"
+                                    ],
+                          "uso":  "performance",
+                          "codigo":  "CARRO-332"
                       }
                   ],
     "destacadas":  [
@@ -8329,7 +8345,7 @@
                    ],
     "ultimoCodigo":  {
                          "CAM":  8,
-                         "CARRO":  331,
+                         "CARRO":  332,
                          "COC":  13,
                          "GAME":  17,
                          "HOG":  10,
