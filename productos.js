@@ -8219,6 +8219,22 @@ window.HCC = {
                                     ],
                           "uso":  "performance",
                           "codigo":  "CARRO-332"
+                      },
+                      {
+                          "id":  "hc-marco-compuerta-hilux-21",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Marco negro de compuerta – Toyota Hilux (2021–2025)",
+                          "desc":  "Negro mate, con aletas: rodea la luz de freno y la manija, y la compuerta se abre igual que siempre.",
+                          "vehiculo":  "Toyota Hilux (2021–2025)",
+                          "detalle":  "Va pegado con cinta de doble cara, sin perforar. Solo para la Hilux 2021–2025 con la luz de freno en la compuerta. Si la suya lleva protector de paila (liner) que dobla sobre la compuerta, mándenos una foto antes de pedirlo. Hace juego con los marcos negros para stops. Diseño propio de HC Customs. Imágenes ilustrativas.",
+                          "asa":  true,
+                          "autos":  [
+                                        "Toyota|Hilux|2021|2025"
+                                    ],
+                          "uso":  "performance",
+                          "codigo":  "CARRO-333"
                       }
                   ],
     "destacadas":  [
@@ -8233,7 +8249,7 @@ window.HCC = {
                    ],
     "ultimoCodigo":  {
                          "CAM":  8,
-                         "CARRO":  332,
+                         "CARRO":  333,
                          "COC":  13,
                          "GAME":  17,
                          "HOG":  10,
