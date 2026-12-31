@@ -8379,6 +8379,150 @@ window.HCC = {
                                     ],
                           "uso":  "performance",
                           "codigo":  "CARRO-335"
+                      },
+                      {
+                          "id":  "c5428684",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  1,
+                          "ext":  "jpg",
+                          "nombre":  "Marco de neblinera – Honda Civic (2019–2021)",
+                          "desc":  "Repone el marco negro de la neblinera cuando se quiebra o se pierde.",
+                          "vehiculo":  "Honda Civic sedán y coupé (2019–2021)",
+                          "detalle":  "Para sedán y coupé con neblinera redonda; no le queda al hatchback. Díganos qué lado ocupa: izquierdo, derecho o los dos.",
+                          "asa":  true,
+                          "codigo":  "CARRO-336",
+                          "autos":  [
+                                        "Honda|Civic|2019|2021"
+                                    ],
+                          "uso":  "repuesto"
+                      },
+                      {
+                          "id":  "c5173267",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Tapa de espejo – Honda Civic (2012–2015)",
+                          "desc":  "Repone la tapa de atrás del espejo cuando se quiebra o se cae.",
+                          "vehiculo":  "Honda Civic (2012–2015)",
+                          "detalle":  "Se puede pintar del color de su carro. Díganos qué lado ocupa: izquierdo, derecho o los dos.",
+                          "asa":  true,
+                          "codigo":  "CARRO-337",
+                          "autos":  [
+                                        "Honda|Civic|2012|2015"
+                                    ],
+                          "uso":  "repuesto"
+                      },
+                      {
+                          "id":  "c4135689",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Moldura de esquina del guardafango – Honda Civic (2012–2015)",
+                          "desc":  "El triángulo negro entre el guardafango y la puerta, para reponer el quebrado.",
+                          "vehiculo":  "Honda Civic (2012–2015)",
+                          "detalle":  "Díganos qué lado ocupa y mándenos una foto para confirmar.",
+                          "asa":  true,
+                          "codigo":  "CARRO-338",
+                          "autos":  [
+                                        "Honda|Civic|2012|2015"
+                                    ],
+                          "uso":  "repuesto"
+                      },
+                      {
+                          "id":  "c4747659",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Marco de la manija interior – Honda Civic (1996–1998)",
+                          "desc":  "Repone el marco de la manija de adentro cuando se quiebra.",
+                          "vehiculo":  "Honda Civic (1996–1998)",
+                          "detalle":  "Mándenos una foto de su puerta para confirmar la versión y el lado.",
+                          "asa":  true,
+                          "codigo":  "CARRO-339",
+                          "autos":  [
+                                        "Honda|Civic|1996|1998"
+                                    ],
+                          "uso":  "repuesto"
+                      },
+                      {
+                          "id":  "c5009866",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Palanca para abrir el baúl – Honda Civic (1996–1998)",
+                          "desc":  "Repone la palanca que abre el baúl desde adentro.",
+                          "vehiculo":  "Honda Civic (1996–1998)",
+                          "detalle":  "Mándenos una foto de la suya para confirmar el lado.",
+                          "asa":  true,
+                          "codigo":  "CARRO-340",
+                          "autos":  [
+                                        "Honda|Civic|1996|1998"
+                                    ],
+                          "uso":  "repuesto"
+                      },
+                      {
+                          "id":  "c4445021",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Marco de la manija interior – Honda Civic hatchback y coupé (1996–2000)",
+                          "desc":  "Repone el marco de la manija de adentro cuando se quiebra.",
+                          "vehiculo":  "Honda Civic hatchback y coupé (1996–2000)",
+                          "detalle":  "Mándenos una foto de su puerta para confirmar la versión y el lado.",
+                          "asa":  true,
+                          "codigo":  "CARRO-341",
+                          "autos":  [
+                                        "Honda|Civic|1996|2000"
+                                    ],
+                          "uso":  "repuesto"
+                      },
+                      {
+                          "id":  "c4387263",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Marco de la manija interior – Honda Civic (1992–1995)",
+                          "desc":  "Repone el marco de la manija de adentro cuando se quiebra.",
+                          "vehiculo":  "Honda Civic (1992–1995)",
+                          "detalle":  "Mándenos una foto de su puerta para confirmar la versión y el lado.",
+                          "asa":  true,
+                          "codigo":  "CARRO-342",
+                          "autos":  [
+                                        "Honda|Civic|1992|1995"
+                                    ],
+                          "uso":  "repuesto"
+                      },
+                      {
+                          "id":  "c5523851",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  3,
+                          "ext":  "jpg",
+                          "nombre":  "Manija de la guantera – Honda Civic (1992–1995)",
+                          "desc":  "Repone la manija de la guantera cuando se quiebra.",
+                          "vehiculo":  "Honda Civic (1992–1995)",
+                          "detalle":  "Mándenos una foto de la suya para confirmar.",
+                          "asa":  true,
+                          "codigo":  "CARRO-343",
+                          "autos":  [
+                                        "Honda|Civic|1992|1995"
+                                    ],
+                          "uso":  "repuesto"
+                      },
+                      {
+                          "id":  "c5474765",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  9,
+                          "ext":  "jpg",
+                          "nombre":  "Tapa de espejo – Mitsubishi Lancer (2008–2014)",
+                          "desc":  "Repone la tapa de atrás del espejo cuando se quiebra o se cae.",
+                          "vehiculo":  "Mitsubishi Lancer (2008–2014)",
+                          "detalle":  "Se puede pintar del color de su carro. Díganos qué lado ocupa: izquierdo, derecho o los dos.",
+                          "asa":  true,
+                          "codigo":  "CARRO-344",
+                          "autos":  [
+                                        "Mitsubishi|Lancer|2008|2014"
+                                    ],
+                          "uso":  "repuesto"
                       }
                   ],
     "destacadas":  [
@@ -8393,7 +8537,7 @@ window.HCC = {
                    ],
     "ultimoCodigo":  {
                          "CAM":  8,
-                         "CARRO":  335,
+                         "CARRO":  344,
                          "COC":  13,
                          "GAME":  17,
                          "HOG":  10,
