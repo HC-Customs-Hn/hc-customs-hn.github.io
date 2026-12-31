@@ -8203,6 +8203,118 @@ window.HCC = {
                                     ],
                           "uso":  "performance",
                           "codigo":  "CARRO-324"
+                      },
+                      {
+                          "id":  "hc-lip-s550-b",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Alerón cola de pato – Ford Mustang (2015–2023)",
+                          "desc":  "Sube al centro, baja hacia las puntas y llega hasta las dos esquinas del carro. Va pegado, sin perforar.",
+                          "vehiculo":  "Ford Mustang S550 (2015–2023)",
+                          "detalle":  "Mide unos 148 cm de punta a punta y unos 5 cm de alto al centro. Va pegado con cinta de doble cara, sin tornillos, y es para baúl sin alerón de fábrica: mándenos una foto del baúl para confirmar. Se entrega armado y lijado, listo para pintar; no lleva acabado final. Diseño propio de HC Customs. Imágenes ilustrativas.",
+                          "asa":  true,
+                          "autos":  [
+                                        "Ford|Mustang S550|2015|2023"
+                                    ],
+                          "uso":  "performance",
+                          "codigo":  "CARRO-325"
+                      },
+                      {
+                          "id":  "hc-lipf-s550-15-a",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Lip delantero discreto – Ford Mustang (2015–2017)",
+                          "desc":  "Una faja delgada que sigue toda la orilla de abajo del bumper. El más discreto de los tres.",
+                          "vehiculo":  "Ford Mustang S550 (2015–2017)",
+                          "detalle":  "Va de llanta a llanta y se atornilla por debajo del bumper. Se entrega armado y lijado, listo para pintar; no lleva acabado final. Es rígido: un golpe fuerte contra un túmulo o una cuneta lo puede quebrar. Solo para el bumper de 2015–2017. Diseño propio de HC Customs. Imágenes ilustrativas.",
+                          "asa":  true,
+                          "autos":  [
+                                        "Ford|Mustang S550|2015|2017"
+                                    ],
+                          "uso":  "performance",
+                          "codigo":  "CARRO-326"
+                      },
+                      {
+                          "id":  "hc-lipf-s550-15-b",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Splitter delantero – Ford Mustang (2015–2017)",
+                          "desc":  "Una pala plana y delgada que sale por debajo de todo el bumper, al estilo de pista.",
+                          "vehiculo":  "Ford Mustang S550 (2015–2017)",
+                          "detalle":  "Va de llanta a llanta y se atornilla por debajo del bumper. Se entrega armado y lijado, listo para pintar; no lleva acabado final. Es rígido: un golpe fuerte contra un túmulo o una cuneta lo puede quebrar. Solo para el bumper de 2015–2017. Diseño propio de HC Customs. Imágenes ilustrativas.",
+                          "asa":  true,
+                          "autos":  [
+                                        "Ford|Mustang S550|2015|2017"
+                                    ],
+                          "uso":  "performance",
+                          "codigo":  "CARRO-327"
+                      },
+                      {
+                          "id":  "hc-lipf-s550-15-c",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Splitter de puntas altas – Ford Mustang (2015–2017)",
+                          "desc":  "Pala delgada al frente que se levanta en las dos puntas, junto a las llantas. El más agresivo de los tres.",
+                          "vehiculo":  "Ford Mustang S550 (2015–2017)",
+                          "detalle":  "Va de llanta a llanta y se atornilla por debajo del bumper. Se entrega armado y lijado, listo para pintar; no lleva acabado final. Es rígido: un golpe fuerte contra un túmulo o una cuneta lo puede quebrar. Solo para el bumper de 2015–2017. Diseño propio de HC Customs. Imágenes ilustrativas.",
+                          "asa":  true,
+                          "autos":  [
+                                        "Ford|Mustang S550|2015|2017"
+                                    ],
+                          "uso":  "performance",
+                          "codigo":  "CARRO-328"
+                      },
+                      {
+                          "id":  "hc-lipf-s550-18-a",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Lip delantero discreto – Ford Mustang (2018–2023)",
+                          "desc":  "Una faja delgada que sigue toda la orilla de abajo del bumper. El más discreto de los tres.",
+                          "vehiculo":  "Ford Mustang S550 (2018–2023)",
+                          "detalle":  "Va de llanta a llanta y se atornilla por debajo del bumper. Se entrega armado y lijado, listo para pintar; no lleva acabado final. Es rígido: un golpe fuerte contra un túmulo o una cuneta lo puede quebrar. Solo para el bumper de 2018–2023. Diseño propio de HC Customs. Imágenes ilustrativas.",
+                          "asa":  true,
+                          "autos":  [
+                                        "Ford|Mustang S550|2018|2023"
+                                    ],
+                          "uso":  "performance",
+                          "codigo":  "CARRO-329"
+                      },
+                      {
+                          "id":  "hc-lipf-s550-18-b",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Splitter delantero – Ford Mustang (2018–2023)",
+                          "desc":  "Una pala plana y delgada que sale por debajo de todo el bumper, al estilo de pista.",
+                          "vehiculo":  "Ford Mustang S550 (2018–2023)",
+                          "detalle":  "Va de llanta a llanta y se atornilla por debajo del bumper. Se entrega armado y lijado, listo para pintar; no lleva acabado final. Es rígido: un golpe fuerte contra un túmulo o una cuneta lo puede quebrar. Solo para el bumper de 2018–2023. Diseño propio de HC Customs. Imágenes ilustrativas.",
+                          "asa":  true,
+                          "autos":  [
+                                        "Ford|Mustang S550|2018|2023"
+                                    ],
+                          "uso":  "performance",
+                          "codigo":  "CARRO-330"
+                      },
+                      {
+                          "id":  "hc-lipf-s550-18-c",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Splitter de puntas altas – Ford Mustang (2018–2023)",
+                          "desc":  "Pala delgada al frente que se levanta en las dos puntas, junto a las llantas. El más agresivo de los tres.",
+                          "vehiculo":  "Ford Mustang S550 (2018–2023)",
+                          "detalle":  "Va de llanta a llanta y se atornilla por debajo del bumper. Se entrega armado y lijado, listo para pintar; no lleva acabado final. Es rígido: un golpe fuerte contra un túmulo o una cuneta lo puede quebrar. Solo para el bumper de 2018–2023. Diseño propio de HC Customs. Imágenes ilustrativas.",
+                          "asa":  true,
+                          "autos":  [
+                                        "Ford|Mustang S550|2018|2023"
+                                    ],
+                          "uso":  "performance",
+                          "codigo":  "CARRO-331"
                       }
                   ],
     "destacadas":  [
@@ -8217,7 +8329,7 @@ window.HCC = {
                    ],
     "ultimoCodigo":  {
                          "CAM":  8,
-                         "CARRO":  324,
+                         "CARRO":  331,
                          "COC":  13,
                          "GAME":  17,
                          "HOG":  10,
