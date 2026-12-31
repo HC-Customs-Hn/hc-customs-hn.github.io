@@ -8235,6 +8235,22 @@
                                     ],
                           "uso":  "performance",
                           "codigo":  "CARRO-333"
+                      },
+                      {
+                          "id":  "hc-tapa-combustible-hilux-16",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Tapa negra de combustible – Toyota Hilux 4x4 (2016–2025)",
+                          "desc":  "Negro mate, con aletas: cubre la tapa original de orilla a orilla y se abre igual que siempre.",
+                          "vehiculo":  "Toyota Hilux 4x4 (2016–2025)",
+                          "detalle":  "Va pegada con cinta de doble cara sobre la tapa de combustible original, sin perforar. Solo para la Hilux 4x4 (la alta): la 4x2 baja trae otra tapa. Mándenos una foto de la suya con las medidas para confirmar. Hace juego con los marcos negros para stops. Diseño propio de HC Customs. Imágenes ilustrativas.",
+                          "asa":  true,
+                          "autos":  [
+                                        "Toyota|Hilux|2016|2025"
+                                    ],
+                          "uso":  "performance",
+                          "codigo":  "CARRO-334"
                       }
                   ],
     "destacadas":  [
@@ -8249,7 +8265,7 @@
                    ],
     "ultimoCodigo":  {
                          "CAM":  8,
-                         "CARRO":  333,
+                         "CARRO":  334,
                          "COC":  13,
                          "GAME":  17,
                          "HOG":  10,
