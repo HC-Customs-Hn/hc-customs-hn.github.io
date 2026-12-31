@@ -8363,6 +8363,22 @@
                                     ],
                           "uso":  "performance",
                           "codigo":  "CARRO-334"
+                      },
+                      {
+                          "id":  "hc-cejas-faro-civic-10",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Cejas para faros – Honda Civic (2016–2021), par",
+                          "desc":  "Negro mate y delgadas: le cambian la mirada al Civic y dejan libre la luz diurna.",
+                          "vehiculo":  "Honda Civic (2016–2021)",
+                          "detalle":  "Van pegadas con cinta de doble cara en la orilla de arriba del faro, sin perforar. Para el Civic de décima generación. Mándenos una foto de sus faros para confirmar si son LED o halógenos antes de hacerlas. También se pueden pintar del color de su carro. Diseño propio de HC Customs. Imágenes ilustrativas.",
+                          "asa":  true,
+                          "autos":  [
+                                        "Honda|Civic|2016|2021"
+                                    ],
+                          "uso":  "performance",
+                          "codigo":  "CARRO-335"
                       }
                   ],
     "destacadas":  [
@@ -8377,7 +8393,7 @@
                    ],
     "ultimoCodigo":  {
                          "CAM":  8,
-                         "CARRO":  334,
+                         "CARRO":  335,
                          "COC":  13,
                          "GAME":  17,
                          "HOG":  10,
