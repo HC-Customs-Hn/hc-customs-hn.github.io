@@ -8091,6 +8091,70 @@ window.HCC = {
                           "autos":  [
                                         "Bajaj|Pulsar NS||"
                                     ]
+                      },
+                      {
+                          "id":  "hc-lip-s197-a",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Lip trasero al ras – Ford Mustang (2010–2014)",
+                          "desc":  "Lip delgado que sigue la orilla del baúl de lado a lado. El más discreto de los cuatro; va pegado, sin perforar.",
+                          "vehiculo":  "Ford Mustang S197 (2010–2014)",
+                          "detalle":  "Mide unos 2 cm de alto. Se entrega armado y lijado, listo para pintar; no lleva acabado final. Diseño propio de HC Customs. Es para baúl sin alerón de fábrica: mándenos una foto del suyo para confirmar. Imágenes ilustrativas.",
+                          "asa":  true,
+                          "autos":  [
+                                        "Ford|Mustang S197|2010|2014"
+                                    ],
+                          "uso":  "performance",
+                          "codigo":  "CARRO-318"
+                      },
+                      {
+                          "id":  "hc-lip-s197-b",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Alerón cola de pato – Ford Mustang (2010–2014)",
+                          "desc":  "Cola de pato que sube al centro y baja hacia las puntas. Va pegada en la orilla del baúl, sin perforar.",
+                          "vehiculo":  "Ford Mustang S197 (2010–2014)",
+                          "detalle":  "Mide unos 5 cm de alto al centro. Se entrega armado y lijado, listo para pintar; no lleva acabado final. Diseño propio de HC Customs. Es para baúl sin alerón de fábrica: mándenos una foto del suyo para confirmar. Imágenes ilustrativas.",
+                          "asa":  true,
+                          "autos":  [
+                                        "Ford|Mustang S197|2010|2014"
+                                    ],
+                          "uso":  "performance",
+                          "codigo":  "CARRO-319"
+                      },
+                      {
+                          "id":  "hc-lip-s197-c",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Alerón de puntas altas – Ford Mustang (2010–2014)",
+                          "desc":  "Bajito al centro y con las dos puntas levantadas. Va pegado en la orilla del baúl, sin perforar.",
+                          "vehiculo":  "Ford Mustang S197 (2010–2014)",
+                          "detalle":  "Mide menos de 2 cm al centro y unos 4.5 cm en las puntas. Se entrega armado y lijado, listo para pintar; no lleva acabado final. Diseño propio de HC Customs. Es para baúl sin alerón de fábrica: mándenos una foto del suyo para confirmar. Imágenes ilustrativas.",
+                          "asa":  true,
+                          "autos":  [
+                                        "Ford|Mustang S197|2010|2014"
+                                    ],
+                          "uso":  "performance",
+                          "codigo":  "CARRO-320"
+                      },
+                      {
+                          "id":  "hc-lip-s197-d",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "nombre":  "Alerón con aleta – Ford Mustang (2010–2014)",
+                          "desc":  "Parejo de lado a lado, con una aleta delgada parada en la orilla. Va pegado en el baúl, sin perforar.",
+                          "vehiculo":  "Ford Mustang S197 (2010–2014)",
+                          "detalle":  "Mide unos 4 cm de alto al centro. Se entrega armado y lijado, listo para pintar; no lleva acabado final. Diseño propio de HC Customs. Es para baúl sin alerón de fábrica: mándenos una foto del suyo para confirmar. Imágenes ilustrativas.",
+                          "asa":  true,
+                          "autos":  [
+                                        "Ford|Mustang S197|2010|2014"
+                                    ],
+                          "uso":  "performance",
+                          "codigo":  "CARRO-321"
                       }
                   ],
     "destacadas":  [
@@ -8105,7 +8169,7 @@ window.HCC = {
                    ],
     "ultimoCodigo":  {
                          "CAM":  8,
-                         "CARRO":  317,
+                         "CARRO":  321,
                          "COC":  13,
                          "GAME":  17,
                          "HOG":  10,
