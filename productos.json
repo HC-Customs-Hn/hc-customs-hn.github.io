@@ -8600,6 +8600,38 @@
                           "autos":  [
                                         "Hyundai|Elantra|2021|2023"
                                     ]
+                      },
+                      {
+                          "id":  "hc-aleron-gp-r3-v1",
+                          "nombre":  "Alerón frontal estilo GP – Yamaha R3 (2015–2018)",
+                          "desc":  "Una sola curva lisa a cada lado, con el estilo de las motos de carrera.",
+                          "detalle":  "Son tres piezas, las dos alas y el puente que las une, con un tornillo por lado. Va pegado con cinta de doble cara debajo de los faros, sin perforar, y las direccionales se quedan en su lugar. Solo para la R3 2015–2018; la 2019 en adelante lleva otro carenado. Antes de hacerlo, mándenos una foto del frente de su moto para confirmar. Diseño propio de HC Customs. Imágenes ilustrativas; la moto de muestra parte del modelo 3D de Nieve5677 (CC BY 4.0).",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "vehiculo":  "Yamaha R3 2015–2018 (V1)",
+                          "asa":  true,
+                          "autos":  [
+                                        "Yamaha|R3|2015|2018"
+                                    ],
+                          "uso":  "performance",
+                          "codigo":  "MOTO-179"
+                      },
+                      {
+                          "id":  "hc-aleron-racing-r3-v1",
+                          "nombre":  "Alerón frontal racing – Yamaha R3 (2015–2018)",
+                          "desc":  "Líneas rectas y un quiebre marcado a cada lado, para un frente más agresivo.",
+                          "detalle":  "Son tres piezas, las dos alas y el puente que las une, con un tornillo por lado. Va pegado con cinta de doble cara debajo de los faros, sin perforar, y las direccionales se quedan en su lugar. Solo para la R3 2015–2018; la 2019 en adelante lleva otro carenado. Antes de hacerlo, mándenos una foto del frente de su moto para confirmar. Diseño propio de HC Customs. Imágenes ilustrativas; la moto de muestra parte del modelo 3D de Nieve5677 (CC BY 4.0).",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  4,
+                          "ext":  "jpg",
+                          "vehiculo":  "Yamaha R3 2015–2018 (V1)",
+                          "asa":  true,
+                          "autos":  [
+                                        "Yamaha|R3|2015|2018"
+                                    ],
+                          "uso":  "performance",
+                          "codigo":  "MOTO-180"
                       }
                   ],
     "destacadas":  [
@@ -8619,7 +8651,7 @@
                          "GAME":  17,
                          "HOG":  10,
                          "LIB":  6,
-                         "MOTO":  178,
+                         "MOTO":  180,
                          "NAV":  13,
                          "REG":  27,
                          "TALLER":  3
