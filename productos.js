@@ -7093,16 +7093,16 @@ window.HCC = {
                           "cat":  "piezas-para-moto",
                           "fotos":  6,
                           "ext":  "jpg",
-                          "nombre":  "Winglets estilo M1000RR – Yamaha R3 / R25",
+                          "nombre":  "Winglets estilo M1000RR – Yamaha R3 / R25 (2015–2018)",
                           "desc":  "Alerones con el estilo de la BMW M1000RR.",
-                          "vehiculo":  "Yamaha R3 y R25",
-                          "detalle":  "Se hacen en par, izquierdo y derecho. Díganos el año para confirmar. La foto en la moto es de muestra; las demás son de la pieza que imprimimos en ASA.",
+                          "vehiculo":  "Yamaha R3 y R25 2015–2018 (V1)",
+                          "detalle":  "Se hacen en par, izquierdo y derecho. Ya los probamos en una R3 de esta generación. No son para la R3 2019 en adelante, que lleva otro carenado. La foto en la moto es de muestra; las demás son de la pieza que imprimimos en ASA.",
                           "uso":  "performance",
                           "asa":  true,
                           "codigo":  "MOTO-116",
                           "autos":  [
-                                        "Yamaha|R3||",
-                                        "Yamaha|R25||"
+                                        "Yamaha|R3|2015|2018",
+                                        "Yamaha|R25|2015|2018"
                                     ]
                       },
                       {
