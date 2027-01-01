@@ -8552,6 +8552,54 @@
                           "asa":  true,
                           "codigo":  "CARRO-349",
                           "uso":  "repuesto"
+                      },
+                      {
+                          "id":  "c5031437",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Parrilla delantera – Honda Civic (1996–1998)",
+                          "desc":  "Le cambia el frente a su Civic y repone la parrilla quebrada.",
+                          "vehiculo":  "Honda Civic (1996–1998)",
+                          "detalle":  "Se hace en tres partes pegadas y se puede pintar del color que quiera. Solo para el frente 1996–1998. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-345",
+                          "uso":  "repuesto",
+                          "autos":  [
+                                        "Honda|Civic|1996|1998"
+                                    ]
+                      },
+                      {
+                          "id":  "c4234627",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Tapa de espejo – Toyota Corolla (2008)",
+                          "desc":  "Repone la tapa de atrás del espejo cuando se quiebra o se cae.",
+                          "vehiculo":  "Toyota Corolla (2008)",
+                          "detalle":  "Se puede pintar del color de su carro. Díganos qué lado ocupa: izquierdo, derecho o los dos. Mándenos una foto de su espejo para confirmar la versión. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-347",
+                          "uso":  "repuesto",
+                          "autos":  [
+                                        "Toyota|Corolla|2008|2008"
+                                    ]
+                      },
+                      {
+                          "id":  "c3944809",
+                          "cat":  "piezas-para-carro",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "nombre":  "Tapa de espejo – Hyundai Elantra (2021–2023)",
+                          "desc":  "Repone la tapa de atrás del espejo cuando se quiebra o se cae.",
+                          "vehiculo":  "Hyundai Elantra (2021–2023)",
+                          "detalle":  "Se puede pintar del color de su carro. Díganos qué lado ocupa: izquierdo, derecho o los dos. Imágenes de muestra.",
+                          "asa":  true,
+                          "codigo":  "CARRO-348",
+                          "uso":  "repuesto",
+                          "autos":  [
+                                        "Hyundai|Elantra|2021|2023"
+                                    ]
                       }
                   ],
     "destacadas":  [
