@@ -8619,6 +8619,38 @@
                                     ],
                           "uso":  "performance",
                           "codigo":  "MOTO-180"
+                      },
+                      {
+                          "id":  "c4621400",
+                          "nombre":  "Alerón frontal – Honda CBR600RR (2013–2020)",
+                          "desc":  "Un arco por debajo de los faros, de un costado al otro, con el estilo de las motos de carrera.",
+                          "detalle":  "Pasa por debajo de los faros y termina en los dos costados del carenado. Solo para la CBR600RR 2013–2020; la versión que trae alerones de fábrica lleva otro carenado. Antes de hacerlo, mándenos una foto del frente de su moto para confirmar. Imágenes de muestra.",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "vehiculo":  "Honda CBR600RR 2013–2020",
+                          "asa":  true,
+                          "autos":  [
+                                        "Honda|CBR600RR|2013|2020"
+                                    ],
+                          "uso":  "performance",
+                          "codigo":  "MOTO-181"
+                      },
+                      {
+                          "id":  "c3610312",
+                          "nombre":  "Winglets laterales – Honda CBR600RR (2013–2020)",
+                          "desc":  "Par de aletas pequeñas para los costados del carenado.",
+                          "detalle":  "Se hacen en par, izquierda y derecha. Van en los costados, entre el faro y la direccional. Son para el carenado de la CBR600RR 2013–2020; la versión que trae alerones de fábrica lleva otro. Antes de hacerlas, mándenos una foto del costado de su moto para confirmar. Imágenes de muestra.",
+                          "cat":  "piezas-para-moto",
+                          "fotos":  2,
+                          "ext":  "jpg",
+                          "vehiculo":  "Honda CBR600RR 2013–2020",
+                          "asa":  true,
+                          "autos":  [
+                                        "Honda|CBR600RR|2013|2020"
+                                    ],
+                          "uso":  "performance",
+                          "codigo":  "MOTO-182"
                       }
                   ],
     "destacadas":  [
@@ -8638,7 +8670,7 @@
                          "GAME":  17,
                          "HOG":  10,
                          "LIB":  6,
-                         "MOTO":  180,
+                         "MOTO":  182,
                          "NAV":  13,
                          "REG":  27,
                          "TALLER":  3
